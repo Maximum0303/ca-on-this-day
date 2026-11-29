@@ -1,5 +1,5 @@
 {
-  "version": "3.9.12-2.4.1",
+  "version": "3.9.12-2.4.3",
   "updated": "2026-11-29",
   "coverage": [
     "北海道",
@@ -979,10 +979,11 @@
         "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1005606.html",
         "https://www.zenkoubun.jp/search/hall_0050164.html",
         "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1013725.html",
-        "https://ja.dbpedia.org/page/%E6%A8%AA%E6%89%8B%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8"
+        "https://ja.dbpedia.org/page/%E6%A8%AA%E6%89%8B%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8",
+        "https://maps.gsi.go.jp/#18/39.304060000/140.568440000/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m"
       ],
       "verification": "confirmed",
-      "note": "所在地：横手市南町13-1。1968年6月1日開館（全国公立文化施設協会）。市の施設案内は928席（車いすスペース2人との記載）、協会は930席。両資料の数え方の差は未確認。新市民会館整備事業は2024年11月に一時中断。市は現施設を2028年4月1日から休館すると案内。代表位置（概略）：北緯39.30406、東経140.56844（DBpedia、二次資料）。"
+      "note": "所在地：横手市南町13-1。1968年6月1日開館（全国公立文化施設協会）。市の施設案内は928席（車いすスペース2人との記載）、協会は930席。両資料の数え方の差は未確認。新市民会館整備事業は2024年11月に一時中断。市は現施設を2028年4月1日から休館すると案内。代表位置（概略）：北緯39.30406、東経140.56844（DBpedia、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.304060, 140.568440の十字が横手市民会館本体の屋根上に位置することを確認。施設の建物代表位置として既存値を維持。"
     },
     {
       "id": "jp-tohoku-akita-shi",
@@ -1038,10 +1039,11 @@
         "https://www.city-yuzawa.jp/uploaded/attachment/33490.pdf",
         "https://www.city-yuzawa.jp/soshiki/6/5874.html",
         "https://www.city-yuzawa.jp/soshiki/84/6192.html",
-        "https://arealog.net/672712/"
+        "https://arealog.net/672712/",
+        "https://maps.gsi.go.jp/#18/39.173280000/140.480320000/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m"
       ],
       "verification": "confirmed",
-      "note": "所在地：湯沢市字沖鶴103番地1。1979年11月2日開館（全国公立文化施設協会）。2023年12月～2025年3月の大規模改修休館を経て2025年4月1日再開。市の改修後資料は大ホール1,200席、中ホール最大320席。協会掲載は大1,303席・中400席で、掲載時点や座席構成の差は未確認。2026年6月19日～2029年3月31日の愛称「秋田エプソンゆざわホール」。代表位置（概略）：北緯39.17328、東経140.48032（AreaNote GO、二次資料）。"
+      "note": "所在地：湯沢市字沖鶴103番地1。1979年11月2日開館（全国公立文化施設協会）。2023年12月～2025年3月の大規模改修休館を経て2025年4月1日再開。市の改修後資料は大ホール1,200席、中ホール最大320席。協会掲載は大1,303席・中400席で、掲載時点や座席構成の差は未確認。2026年6月19日～2029年3月31日の愛称「秋田エプソンゆざわホール」。代表位置（概略）：北緯39.17328、東経140.48032（AreaNote GO、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.173280, 140.480320の十字が湯沢文化会館（現愛称：秋田エプソンゆざわホール）本体の屋根上に位置することを確認。建物代表位置として既存値を維持。"
     },
     {
       "id": "jp-tohoku-noshiro",
@@ -1092,10 +1094,13 @@
         "https://www.pref.akita.lg.jp/uploads/public/archive_0000000388_00/%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B4%E5%BA%A6%E5%8C%85%E6%8B%AC%E5%A4%96%E9%83%A8%E7%9B%A3%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
         "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=3_%E4%BA%8B%E5%AE%9F%E8%AA%BF%E6%9F%BB&id=1000384455&lsmp=1&mcbt=200&mcmd=200&mcup=200&oldasc=desc&oldmc=25&oldst=update&page=ref_view&rnk=1&st=update",
         "https://www.fnn.jp/articles/AKT/1141716",
-        "https://arch.hilo-ba.com/buildings/akita-prefectural-gymnasium"
+        "https://arch.hilo-ba.com/buildings/akita-prefectural-gymnasium",
+        "https://maps.gsi.go.jp/#18/39.719440000/140.093890000/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m",
+        "https://www.pref.akita.lg.jp/uploads/public/archive_0000083724_00/%E3%82%AB%E3%83%AB%E3%83%86%E6%9C%AC%E4%BD%93/04_%E8%A6%B3%E3%82%B9%E3%83%9D_%E6%96%BD%E8%A8%AD%E3%82%AB%E3%83%AB%E3%83%86.pdf",
+        "https://maps.gsi.go.jp/#18/39.720005110/140.093931770/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m"
       ],
       "verification": "confirmed",
-      "note": "所在地：秋田市八橋運動公園1-12。1968年10月開設（県監査報告書の公開テキスト）。国立国会図書館レファレンス協同DBが紹介する当時の新聞には10月8日の落成式予定が記載されるが、実施日・開館日原典は未確認。大体育場約3,500人（運営者案内）。同じ公園内の新県立体育館は2028年10月開業予定と報道。現施設と新施設、秋田市立体育館（CNAアリーナ★あきた）は区別する。代表位置（概略）：北緯39.71944、東経140.09389（建築資料サイト、二次資料）。"
+      "note": "所在地：秋田市八橋運動公園1-12。1968年10月開設（県監査報告書の公開テキスト）。国立国会図書館レファレンス協同DBが紹介する当時の新聞には10月8日の落成式予定が記載されるが、実施日・開館日原典は未確認。大体育場約3,500人（運営者案内）。同じ公園内の新県立体育館は2028年10月開業予定と報道。現施設と新施設、秋田市立体育館（CNAアリーナ★あきた）は区別する。代表位置（概略）：北緯39.71944、東経140.09389（建築資料サイト、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.719440, 140.093890の十字が秋田県立体育館本体の屋根上に位置することを確認。秋田県公共施設カルテの39.7200051102456, 140.09393176978517は約63m北側の緑地付近で、建物屋根上ではないことを比較画像で確認。建物代表位置として現行値を維持。"
     },
     {
       "id": "jp-tohoku-akita-jido",
@@ -1110,10 +1115,13 @@
         "https://akita-jidoukaikan.com/gaiyo/",
         "https://akita-jidoukaikan.com/overview/",
         "https://www.zenkoubun.jp/search/hall_0050177.html",
-        "https://www.event-tenki.com/sannonakajimamachi-akita/"
+        "https://www.event-tenki.com/sannonakajimamachi-akita/",
+        "https://maps.gsi.go.jp/#18/39.717876000/140.092512000/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m",
+        "https://www.pref.akita.lg.jp/uploads/public/archive_0000083724_00/%E3%82%AB%E3%83%AB%E3%83%86%E6%9C%AC%E4%BD%93/03_%E6%9C%AA%E6%9D%A5_%E6%96%BD%E8%A8%AD%E3%82%AB%E3%83%AB%E3%83%86.pdf",
+        "https://maps.gsi.go.jp/#18/39.718446298/140.094544255/&base=std&ls=std%7Cseamlessphoto&blend=0&disp=11&lcd=seamlessphoto&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1&d=m"
       ],
       "verification": "confirmed",
-      "note": "所在地：秋田市山王中島町1-2。施設愛称は「みらいあ」。前身施設は1950年8月1日開設（県資料公開テキスト）、現所在地に1980年4月移転。現建物1980年3月25日竣工、4月25日開館（運営者・全国公立文化施設協会）。子ども劇場の愛称は「けやきシアター」。運営者は778席、協会は782席と掲載。登録公演の室名を一律に断定しない。代表位置（暫定）：北緯39.717876、東経140.092512（イベント会場お天気ナビ、二次資料）。"
+      "note": "所在地：秋田市山王中島町1-2。施設愛称は「みらいあ」。前身施設は1950年8月1日開設（県資料公開テキスト）、現所在地に1980年4月移転。現建物1980年3月25日竣工、4月25日開館（運営者・全国公立文化施設協会）。子ども劇場の愛称は「けやきシアター」。運営者は778席、協会は782席と掲載。登録公演の室名を一律に断定しない。代表位置（暫定）：北緯39.717876、東経140.092512（イベント会場お天気ナビ、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.717876, 140.092512の十字が施設建物の屋根上に位置することを確認。秋田県公共施設カルテ（令和6年4月1日現在）の掲載座標39.71844629754917, 140.09454425483202も追加で航空写真照合したところ、十字は幹線道路南側の駐車場・道路沿いの敷地付近に位置し、施設建物本体には重ならないことを確認。県カルテ座標は施設建物の代表位置として不採用とし、現行値を維持する。"
     },
     {
       "id": "jp-tohoku-swindle",
