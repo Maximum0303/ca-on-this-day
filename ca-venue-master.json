@@ -1,6 +1,6 @@
 {
-  "version": "4.0.0",
-  "updated": "2026-11-29",
+  "version": "4.1",
+  "updated": "2026-11-30",
   "coverage": [
     "北海道",
     "青森県",
@@ -69,77 +69,113 @@
       "verification": "confirmed",
       "note": "2007年閉館・解体。後継の札幌市民ホールとは別施設。\n1958年竣工。2007年3月閉館、同年解体。跡地の札幌市民ホールは別建物であり、同一施設として集計しない。\n旧所在地：札幌市中央区北1条西1丁目。1958年開館。跡地には現在の札幌市民ホール（カナモトホール）が立地するが、別建物として扱う。\n新札幌市史によると1958年7月開館、開館当時の客席1,592席。後継施設の客席数とは区別する。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "closed",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
           "value": "札幌市中央区北1条西1丁目",
-          "label": "旧所在地",
-          "verification": "listed_waiting_recheck"
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.sapporo.jp/somu/koho-shi/200611/documents/p32_1.pdf",
+            "https://www.city.sapporo.jp/city/mayor/interview/text/2007/20070907/documents/shiminkaikan.pdf"
+          ],
+          "note": "旧施設所在地。後継の札幌市民ホールも同街区だが別施設として扱う。"
         },
         "timeline": [
           {
-            "text": "2007年閉館・解体。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1958年竣工。",
+            "text": "【竣工・完成】1958年：竣工年。市史は新築・同年7月開館を記載し、建築年表資料は1958年竣工と記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://adeac.jp/sapporo-lib/texthtml/d100050/mp000050-100050/ht016020",
+              "https://sapporowalk.sakura.ne.jp/kochizu/1958/20231022/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1958",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2007年3月閉館、同年解体。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1958年開館。",
+            "text": "【開館・開業】1958年7月：開館。市史および札幌交響楽団の沿革資料で1958年7月を確認。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://adeac.jp/sapporo-lib/texthtml/d100050/mp000050-100050/ht016020",
+              "https://60th.sso.or.jp/history/%E6%9C%AD%E9%9F%BFhistory01%EF%BC%BB1961-1968%EF%BC%BD/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1958-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】2007年3月：2007年3月閉館。札幌市の基本計画および市長記者会見資料で確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/toshokan/infolibrary/documents/seibikihon.pdf",
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2007/20070907/documents/shiminkaikan.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2007-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】2007年：2007年中に解体。市資料は2007年9月時点で解体作業中・10月中旬までの予定とし、完了年は建築史資料で補足。完了時点の一次資料は未取得。",
+            "type": "closure",
+            "verification": "provisional",
+            "sources": [
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2007/20070907/documents/shiminkaikan.pdf",
+              "https://sapporowalk.sakura.ne.jp/lost/2007/20071001/"
+            ],
+            "eventCode": "demolished",
+            "date": "2007",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "新札幌市史によると1958年7月開館、開館当時の客席1,592席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "後継施設の客席数とは区別する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,592席（旧札幌市民会館の客席数。札幌市の2013年基本計画に1,592席と記載。後継施設の席数ではない。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/toshokan/infolibrary/documents/seibikihon.pdf",
+              "https://adeac.jp/sapporo-lib/texthtml/d100050/mp000050-100050/ht016020"
+            ],
+            "spaceName": "大ホール",
+            "value": 1592,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "後継の札幌市民ホールとは別施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：札幌市の2007年9月資料で解体作業中、2008年12月資料で同地の代替施設開館、2013年基本計画で旧施設閉館後の代替施設整備を確認。旧建物は現存しない。解体完了の年月日は別途扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2007/20070907/documents/shiminkaikan.pdf",
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2008/20081126/index.html",
+              "https://www.city.sapporo.jp/toshokan/infolibrary/documents/seibikihon.pdf"
+            ]
           },
           {
-            "text": "跡地の札幌市民ホールは別建物であり、同一施設として集計しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "旧所在地：札幌市中央区北1条西1丁目。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "跡地には現在の札幌市民ホール（カナモトホール）が立地するが、別建物として扱う。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：旧施設所在地。後継の札幌市民ホールも同街区だが別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/somu/koho-shi/200611/documents/p32_1.pdf",
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2007/20070907/documents/shiminkaikan.pdf"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -168,111 +204,133 @@
       "verification": "confirmed",
       "note": "旧所在地：札幌市中央区北1条西12丁目街区。1971年から立地。2009年12月1日に施設全体を「さっぽろ芸術文化の館」に改称。2010年4月1日からホール部分の愛称は「ニトリ文化ホール」（閉館時の最終愛称）。客席2,300席。2018年9月末閉館、2020年1月から2022年6月まで解体工事。現存しない。札幌文化芸術劇場 hitaruとは別施設。登録表記「札幌厚生年金会館」はサイト管理者の確認に基づき同一施設として集計（2026-11-28）。\n跡地について札幌市は定期借地権による土地利用の公募プロポーザルを案内している。新施設の完成・開業は今回未確認。\n1971年9月開業（会計検査院の施設一覧）。北海道地方労働委員会命令書の公開テキストには1971年9月18日の開業と記載されるが、原本画像の再照合は保留。\n札幌市公表によれば、2023年10月20日締切の跡地利用公募では応募予定者登録なし。再公募に向けた対応を検討するとされている。最新の工事・土地利用実態は未確認。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：43.060701, 141.338403（旧北海道厚生年金会館／さっぽろ芸術文化の館の座標候補（Wikipedia掲載値）；旧建物の大ホール屋根上（建物代表位置候補））／43.0605221311, 141.3383415451（北1条西12丁目の住所代表点（MapFan）；住所代表点（会館建物の代表点とは限らない））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "primary_confirmed",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "closed",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区北1条西12丁目街区",
-          "label": "旧所在地",
-          "verification": "listed_waiting_recheck"
+          "value": "北海道札幌市中央区北1条西12丁目",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+          ],
+          "note": "旧北海道厚生年金会館／さっぽろ芸術文化の館の所在地。"
         },
         "timeline": [
           {
-            "text": "1971年から立地。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【開館・開業】1971年9月18日：北海道厚生年金会館として開設。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-09-18",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2009年12月1日に施設全体を「さっぽろ芸術文化の館」に改称。",
+            "text": "【閉館・営業終了】2018年9月30日：さっぽろ芸術文化の館（ホール愛称：ニトリ文化ホール）として閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2018-09-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】2022年6月17日：札幌市の事業評価調書に令和4年6月17日解体完了と記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/suishinshitsu/r4hyoka/documents/20221038088.pdf",
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "demolished",
+            "date": "2022-06-17",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改称】2009年12月1日（北海道厚生年金会館 → さっぽろ芸術文化の館）：札幌市所管施設として改称。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "renamed",
+            "date": "2009-12-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2010年4月1日からホール部分の愛称は「ニトリ文化ホール」（閉館時の最終愛称）。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【命名権期間】2010年4月1日 ～ 2016年3月31日（さっぽろ芸術文化の館ホール → ニトリ文化ホール）：札幌市公表の当初協賛期間は6年間。市の文化行政資料では閉館時点もニトリ文化ホールの愛称で記載されるが、2016年以降の契約延長期間を示す一次資料は未取得。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/city/mayor/interview/documents/naming-rights.pdf",
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2010-04-01",
+            "datePrecision": "day",
+            "endDate": "2016-03-31",
+            "endDatePrecision": "day"
           },
           {
-            "text": "2018年9月末閉館、2020年1月から2022年6月まで解体工事。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "新施設の完成・開業は今回未確認。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1971年9月開業（会計検査院の施設一覧）。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "北海道地方労働委員会命令書の公開テキストには1971年9月18日の開業と記載されるが、原本画像の再照合は保留。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "札幌市公表によれば、2023年10月20日締切の跡地利用公募では応募予定者登録なし。",
+            "text": "【その他】2018年9月30日：札幌市の文化行政資料は閉館する施設を「ニトリ文化ホール」の愛称で記載。2016年以降の命名権契約更新期間とは区別。",
             "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2018-09-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "客席2,300席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ホール（大ホール）：固定席 2,300席（北海道厚生年金会館／さっぽろ芸術文化の館のホール客席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ],
+            "spaceName": "ホール（大ホール）",
+            "value": 2300,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "旧所在地：札幌市中央区北1条西12丁目街区。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：2018年9月30日閉館。札幌市の事業評価調書で2022年6月17日の解体完了を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf",
+              "https://www.city.sapporo.jp/suishinshitsu/r4hyoka/documents/20221038088.pdf"
+            ]
           },
           {
-            "text": "現存しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "札幌文化芸術劇場 hitaruとは別施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "登録表記「札幌厚生年金会館」はサイト管理者の確認に基づき同一施設として集計（2026-11-28）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "跡地について札幌市は定期借地権による土地利用の公募プロポーザルを案内している。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "再公募に向けた対応を検討するとされている。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "最新の工事・土地利用実態は未確認。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：旧北海道厚生年金会館／さっぽろ芸術文化の館の所在地。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/gaiyo/documents/r4bunkagyousei3.pdf"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -291,54 +349,124 @@
       "verification": "confirmed",
       "note": "所在地：旭川市常磐公園。1958年11月3日開館。旭川市民文化会館とは別施設。\n客席：一般717席・車いす席5席。車いす席を使用しない場合は最大725席（旭川市の施設案内）。\n地図上の施設代表位置（概略）：北緯43.77556、東経142.36058（地図資料・度分秒から換算）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.77556, 142.36058。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "outdoor",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "旭川市常磐公園",
+          "value": "北海道旭川市常磐公園",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d053480.html",
+            "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1958年11月3日開館。",
+            "text": "【竣工・完成】1958年10月30日：旭川市教育資料に竣工日として記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1958-10-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1958年11月3日：旭川市教育資料に開館日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1958-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【再開】2013年4月1日：リニューアルオープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2013-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【その他】1975年2月2日：旭川市民文化会館の別館となる。公会堂自体は別施設として維持。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "other",
+            "date": "1975-02-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2013年4月1日：リニューアルオープン。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2013-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "客席：一般717席・車いす席5席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ホール：固定席 717席（一般座席717席。車いす席5席は別枠。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d053480.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "spaceName": "ホール",
+            "value": 717,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "車いす席を使用しない場合は最大725席（旭川市の施設案内）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ホール：最大収容人数 725席（車いす席を利用しない場合の最大座席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d053480.html"
+            ],
+            "spaceName": "ホール",
+            "value": 725,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：旭川市常磐公園。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "旭川市民文化会館とは別施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：旭川市公式の現行施設案内・教育資料に掲載され、利用案内が継続。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d053480.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -361,62 +489,148 @@
       "verification": "confirmed",
       "note": "愛称：函館サーモン・まるなまホール。\n1970年7月1日開館。耐震等改修のため2017年11月1日から休館し、2020年4月1日再開。\n所在地：函館市湯川町1丁目32番1号。大ホール固定席1,370席（車いす席12席を含む）。愛称契約期間：2026年2月1日～2030年3月31日。\n地図上の施設代表位置（概略）：北緯41.78296、東経140.78413（防災地図の二次資料）。測量点・客席・入口の厳密な位置ではない。\n第19巡・航空写真照合（2026-11-29、全国最新写真（シームレス）・2024年6月）：既存座標41.782960, 140.784130の十字が函館市民会館（函館サーモン・まるなまホール）の建物屋根上に位置することを確認。南側に隣接する函館アリーナの楕円形屋根とは別の建物であり、市民会館の位置として整合するため既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "arena",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
           "value": "函館市湯川町1丁目32番1号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hakodate.hokkaido.jp/docs/2020021500011/file_contents/2020021500011_hk_docs_2020021500011_files_2019-zen.pdf",
+            "https://www.zaidan-hakodate.com/kaikan/gaiyou.html"
+          ],
+          "note": "函館市の施設資料および現行施設概要で確認。"
         },
         "timeline": [
           {
-            "text": "愛称：函館サーモン・まるなまホール。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1970年7月1日開館。",
+            "text": "【開館・開業】1970年7月1日：函館市教育委員会資料「函館の教育2019」に設立日として記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2020021500011/file_contents/2020021500011_hk_docs_2020021500011_files_2019-zen.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "耐震等改修のため2017年11月1日から休館し、2020年4月1日再開。",
+            "text": "【再開】2020年4月1日：耐震等改修工事後の再開日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2014010800107/"
+            ],
+            "eventCode": "reopened",
+            "date": "2020-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館・休業】2017年11月1日：耐震等改修工事のため休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2014010800107/"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2017-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2017年11月1日 ～ 2020年4月1日：耐震補強、電気・空調・給排水、舞台・音響設備等の改修。再開日を期間終端として記録。",
             "type": "renovation",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2014010800107/"
+            ],
+            "eventCode": "renovated",
+            "date": "2017-11-01",
+            "datePrecision": "day",
+            "endDate": "2020-04-01",
+            "endDatePrecision": "day"
           },
           {
-            "text": "愛称契約期間：2026年2月1日～2030年3月31日。",
+            "text": "【命名権期間】2026年2月1日 ～ 2030年3月31日（函館市民会館 → 函館サーモン・まるなまホール）：函館市が公表したネーミングライツ契約期間。条例上の施設名変更ではなく愛称。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2025080800058/"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2026-02-01",
+            "datePrecision": "day",
+            "endDate": "2030-03-31",
+            "endDatePrecision": "day"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール固定席1,370席（車いす席12席を含む）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,370席（固定席1,370席。車いす使用席12席を含む。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2020021500011/file_contents/2020021500011_hk_docs_2020021500011_files_2019-zen.pdf",
+              "https://www.zaidan-hakodate.com/kaikan/gaiyou.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1370,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "小ホール：最大収容人数 500席（改修前の施設概要（函館の教育2019）に「椅子500席」と記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2020021500011/file_contents/2020021500011_hk_docs_2020021500011_files_2019-zen.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 500,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：最大収容人数 450席（現行の指定管理者施設概要に「椅子のみの場合：最大450席」と記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zaidan-hakodate.com/kaikan/gaiyou.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 450,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：函館市湯川町1丁目32番1号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "小ホール：改修前資料の500席と現行案内の最大450席を時点・条件別に併記。改修による変更か、配置条件の差かは未確認。",
+            "verification": "partial",
+            "sources": []
+          },
+          {
+            "text": "施設状態：函館市の再開案内および現行の指定管理者施設概要で供用中を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2014010800107/",
+              "https://www.zaidan-hakodate.com/kaikan/gaiyou.html"
+            ]
+          },
+          {
+            "text": "所在地に関する注記：函館市の施設資料および現行施設概要で確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hakodate.hokkaido.jp/docs/2020021500011/file_contents/2020021500011_hk_docs_2020021500011_files_2019-zen.pdf",
+              "https://www.zaidan-hakodate.com/kaikan/gaiyou.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -438,71 +652,116 @@
       "verification": "confirmed",
       "note": "室ガス文化センター。室蘭市市民会館とは別。\n所在地：室蘭市幸町6番23号。1964年11月3日開館。愛称スワン、室ガス文化センター。\n現命名権契約期間：2023年4月1日～2027年3月31日。\n大ホール客席数1,307席（移動席11席を含む）。\n地図上の施設代表位置（概略）：北緯42.31541、東経140.97066（室蘭市指定緊急避難場所資料・施設代表位置）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29・第18巡）：地理院地図の全国最新写真（シームレス、2009年9月）で、既存座標42.315410, 140.970660の十字が室ガス文化センター敷地内の建物屋根上に位置することを確認。北海道オープンデータ掲載の室蘭市文化センター施設位置42.315406, 140.970656とほぼ一致。施設敷地内の建物代表位置として既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "室蘭市幸町6番23号",
+          "value": "北海道室蘭市幸町6番23号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.muroran.lg.jp/culture/?content=1481",
+            "https://www.kujiran.net/culture/info/shisetsu01.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1964年11月3日開館。",
+            "text": "【開館・開業】1964年11月3日：室蘭市の1964年市政だよりに11月3日開館と掲載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.muroran.lg.jp/administration/?content=302",
+              "https://www.city.muroran.lg.jp/culture/?content=1481"
+            ],
+            "eventCode": "public_opening",
+            "date": "1964-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "愛称スワン、室ガス文化センター。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【その他】2027年3月：室蘭市は文化センター大ホールを令和8年度末（2027年3月）を目途に廃止する方針。管理棟・リハーサル室・市民美術館の施設全体閉館を意味しない。計画であり、廃止実施済みではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.muroran.lg.jp/content/?content=2447"
+            ],
+            "eventCode": "other",
+            "date": "2027-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "現命名権契約期間：2023年4月1日～2027年3月31日。",
+            "text": "【命名権期間】2023年4月1日 ～ 2027年3月31日（室蘭市文化センター → 室ガス文化センター）：室蘭ガス株式会社との命名権契約更新期間。法的な施設名変更ではなく愛称。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.muroran.lg.jp/culture/?content=2004"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2023-04-01",
+            "datePrecision": "day",
+            "endDate": "2027-03-31",
+            "endDatePrecision": "day"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール客席数1,307席（移動席11席を含む）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,296席（固定席。北海道教育委員会資料の会場規模表に記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.dokyoi.pref.hokkaido.lg.jp/fs/9/8/5/4/2/6/1/_/%E7%AC%AC4%E5%9B%9E%E7%B7%8F%E4%BC%9A%E8%B3%87%E6%96%99%E5%88%A5%E5%86%8A%28%E8%A1%A8%E7%B4%99~P.39%29.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1296,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：可動席・椅子配置 11席（移動席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.dokyoi.pref.hokkaido.lg.jp/fs/9/8/5/4/2/6/1/_/%E7%AC%AC4%E5%9B%9E%E7%B7%8F%E4%BC%9A%E8%B3%87%E6%96%99%E5%88%A5%E5%86%8A%28%E8%A1%A8%E7%B4%99~P.39%29.pdf",
+              "https://www.kujiran.net/culture/info/shisetsu01.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 11,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "大ホール：最大収容人数 1,307席（移動席11席を含む客席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kujiran.net/culture/info/shisetsu01.html",
+              "https://www.city.muroran.lg.jp/culture/?content=1481"
+            ],
+            "spaceName": "大ホール",
+            "value": 1307,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "室ガス文化センター。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：室蘭市の方針では2027年3月を目途に大ホール廃止予定。施設管理棟等は存続方針。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "室蘭市市民会館とは別。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：室蘭市幸町6番23号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "北海道オープンデータ掲載の室蘭市文化センター施設位置42.315406, 140.970656とほぼ一致。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：建物全体は供用中。大ホールは2027年3月を目途に廃止方針だが、管理棟（リハーサル室含む）・市民美術館は存続方針。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.muroran.lg.jp/culture/?content=1481",
+              "https://www.city.muroran.lg.jp/content/?content=2447"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -524,67 +783,146 @@
       "verification": "confirmed",
       "note": "愛称：コーチャンフォー釧路文化ホール。 登録表記「釧路市文化会館」はサイト管理者の確認に基づき同一施設として集計（2026-11-28）。\n1979年11月3日開館。2018年9月に愛称「コーチャンフォー釧路文化ホール」を導入。\n所在地：釧路市治水町12番10号。大ホール1,524席、小ホール372席。現愛称使用期間：2022年4月1日～2027年3月31日。\n地図上の施設代表位置（概略）：北緯43.01011、東経144.37258（防災地図の二次資料）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.01011, 144.37258。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "釧路市治水町12番10号",
+          "value": "北海道釧路市治水町12番10号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf",
+            "https://kushiro-bunka.or.jp/hall/overview.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "愛称：コーチャンフォー釧路文化ホール。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1979年11月3日開館。",
+            "text": "【竣工・完成】1979年9月：昭和54年9月竣工。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf",
+              "https://kushiro-bunka.or.jp/hall/overview.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1979-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2018年9月に愛称「コーチャンフォー釧路文化ホール」を導入。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【開館・開業】1979年11月3日：昭和54年11月3日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "現愛称使用期間：2022年4月1日～2027年3月31日。",
+            "text": "【その他】2018年9月1日：釧路市資料にネーミングライツ事業導入日として記載。初回契約の終了日は未確認。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2018-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2022年4月1日 ～ 2027年3月31日（釧路市民文化会館 → コーチャンフォー釧路文化ホール）：現行のネーミングライツ愛称使用期間。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kushiro-bunka.or.jp/hall/overview.html"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2022-04-01",
+            "datePrecision": "day",
+            "endDate": "2027-03-31",
+            "endDatePrecision": "day"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール1,524席、小ホール372席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,396席（固定席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1396,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：可動席・椅子配置 120席（移動席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 120,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "大ホール：最大収容人数 1,524席（総収容人員1,524席（固定1,396席、移動120席、車いす用8席）。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf",
+              "https://kushiro-bunka.or.jp/hall/overview.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1524,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：固定席 364席（固定席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 364,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：最大収容人数 372席（総収容人員372席（固定364席、車いす用8席）。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf",
+              "https://kushiro-bunka.or.jp/hall/overview.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 372,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "登録表記「釧路市文化会館」はサイト管理者の確認に基づき同一施設として集計（2026-11-28）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：釧路市治水町12番10号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：現行の指定管理者施設概要・行事案内が継続。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kushiro-bunka.or.jp/hall/overview.html",
+              "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000182408.pdf"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -612,96 +950,112 @@
       "verification": "confirmed",
       "note": "屋内競技場。屋外スタジアムとは別。\n北海道真駒内屋内競技場（真駒内セキスイハイムアイスアリーナ）。屋内スケート場としても使用される施設。\n所在地：札幌市南区真駒内公園1-1。施設案内上の名称は真駒内セキスイハイムアイスアリーナ。北海道の命名権契約案内（2025年4月1日～2028年3月31日）には「真駒内セキスイハイムアリーナ」と表記されるが、屋内競技場の同一施設。\n公式座席案内によるスタンド席6,024席。アリーナ仮設席等を含む公演時の収容人数とは区別する。\n1972年札幌冬季オリンピックに向けて整備された施設。札幌市南区年表は1970年完成、施工会社の実績は1971年竣工と記載。完成・竣工の厳密な日付は保留する。\n地図上の施設代表位置（概略）：北緯42.99941、東経141.34730（地図資料・屋内競技場）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29・第18巡）：地理院地図の全国最新写真（シームレス、2021年10月）で、既存座標42.999410, 141.347300の十字が真駒内セキスイハイムアイスアリーナ本体の円形屋根の中央付近に位置することを確認。屋内アリーナの建物代表位置として既存座標を維持。隣接する屋外スタジアムとは区別する。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "conflict",
         "category": "temporary",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市南区真駒内公園1-1",
+          "value": "〒005-0017 北海道札幌市南区真駒内公園1-1",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://makomanai-park.jp/icearena/access/",
+            "https://www.pref.hokkaido.lg.jp/hf/feg/bmap/11/137348.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "北海道の命名権契約案内（2025年4月1日～2028年3月31日）には「真駒内セキスイハイムアリーナ」と表記されるが、屋内競技場の同一施設。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1972年札幌冬季オリンピックに向けて整備された施設。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "札幌市南区年表は1970年完成、施工会社の実績は1971年竣工と記載。",
+            "text": "【竣工・完成】1970年：札幌市南区略年表は真駒内屋内・屋外競技場が1970年に完成と記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/minami/ishibumi/nenpyou.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1970",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【竣工・完成】1971年：施工担当会社の施工実績は竣工年を1971年と記載。札幌市の1970年完成記録との年差は未解消。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimz.co.jp/works/jp_lei_197101_makomanai.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1971",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1970年12月：日本スケート連盟の全国スケートリンク一覧では開設年月日を昭和45年12月とする。一次資料で日単位の開館日は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.skatingjapan.or.jp/rink/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2025年4月1日 ～ 2028年3月31日（None → 真駒内セキスイハイムアイスアリーナ）：北海道セキスイハイム株式会社との現行命名権契約。愛称「真駒内セキスイハイムアイスアリーナ」。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.hokkaido.lg.jp/kn/tkn/kgs/homepage/makomanai-namingrights.html"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【その他】2007年：北海道の資料では道立真駒内公園のネーミングライツを平成19年度から導入と説明。初回契約の正確な開始日は今回未確認。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.hokkaido.lg.jp/kn/tkn/kgs/homepage/makomanai-namingrights.html"
+            ],
+            "eventCode": "other",
+            "date": "2007",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "公式座席案内によるスタンド席6,024席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "アリーナ仮設席等を含む公演時の収容人数とは区別する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "スタンド席：固定席 6,024席（公式座席案内のスタンド席合計。アリーナ部分に設置する公演別の仮設席等は含まない。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://makomanai-park.jp/icearena/seats/"
+            ],
+            "spaceName": "スタンド席",
+            "value": 6024,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "屋内競技場。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "屋外スタジアムとは別。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "北海道真駒内屋内競技場（真駒内セキスイハイムアイスアリーナ）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "屋内スケート場としても使用される施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：札幌市南区真駒内公園1-1。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "施設案内上の名称は真駒内セキスイハイムアイスアリーナ。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "完成・竣工の厳密な日付は保留する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "隣接する屋外スタジアムとは区別する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：現行の施設案内・営業情報を確認。過去の長期休館・閉館履歴は今回未調査。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://makomanai-park.jp/icearena/access/",
+              "https://www.pref.hokkaido.lg.jp/hf/feg/bmap/11/137348.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -723,44 +1077,144 @@
       "verification": "confirmed",
       "note": "1989年1月10日開館。\n所在地：帯広市西5条南11丁目48番地2。大ホール1,540席、小ホール512席。\n地図上の施設代表位置（概略）：北緯42.91902、東経143.19845（帯広市公共施設一覧）。測量点・客席・入口の厳密な位置ではない。\n第19巡・航空写真照合（2026-11-29、全国最新写真（シームレス）・2023年7月〜11月）：既存座標42.919020, 143.198450の十字が帯広市民文化ホール本体の屋根上に位置することを確認。北海道オープンデータ掲載の施設位置42.9190233, 143.1984471とほぼ一致するため、建物代表位置として既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "帯広市西5条南11丁目48番地2",
+          "value": "〒080-0015 北海道帯広市西5条南11丁目48番地2",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.obihiro-foundation.jp/shisetsu/bunkahall/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1989年1月10日開館。",
+            "text": "【竣工・完成】1988年11月28日：施設運営者公式沿革に竣工日を記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1988-11-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1989年1月10日：全国公立文化施設協会の登録日。施設運営者公式沿革は1989年1月開館までを確認でき、日単位の一次資料は今回未取得。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0010036.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1989-01-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館・休業】2027年3月1日 ～ 2027年3月10日：館内照明設備LED改修に伴う大ホールの臨時休館予定。小ホール等は休館対象外。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/bunka/bunka/1018422/1005143.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2027-03-01",
+            "datePrecision": "day",
+            "endDate": "2027-03-10",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【一時休館・休業】2027年3月11日 ～ 2027年3月19日：館内照明設備LED改修に伴う全館休館予定。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/bunka/bunka/1018422/1005143.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2027-03-11",
+            "datePrecision": "day",
+            "endDate": "2027-03-19",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【一時休館・休業】2027年3月23日 ～ 2027年3月30日：館内照明設備LED改修に伴う小ホールの臨時休館予定。大ホール等は休館対象外。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/bunka/bunka/1018422/1005143.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2027-03-23",
+            "datePrecision": "day",
+            "endDate": "2027-03-30",
+            "endDatePrecision": "day"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール1,540席、小ホール512席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,540席（固定席。車椅子用スペース14席分は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/shousai/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1540,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：車いす席 14席（車椅子用スペース14席分。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/shousai/"
+            ],
+            "spaceName": "大ホール",
+            "value": 14,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：固定席 512席（固定席。車椅子用スペース12席分は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/shousai/"
+            ],
+            "spaceName": "小ホール",
+            "value": 512,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：車いす席 12席（車椅子用スペース12席分。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/shousai/"
+            ],
+            "spaceName": "小ホール",
+            "value": 12,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：帯広市西5条南11丁目48番地2。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：現行施設案内と今後の施設利用・休館予定を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.obihiro-foundation.jp/shisetsu/bunkahall/",
+              "https://www.city.obihiro.hokkaido.jp/bunka/bunka/1018422/1005143.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -780,50 +1234,124 @@
       "verification": "confirmed",
       "note": "所在地：旭川市7条通9丁目。1975年2月2日開館。市は老朽化に伴う建替えを検討中（2026年11月28日確認）。\n大ホール1,546席・車いす席2席。\n地図上の施設代表位置（概略）：北緯43.77211、東経142.36522（二次資料）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.77211, 142.36522。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "旭川市7条通9丁目",
+          "value": "〒070-0037 北海道旭川市7条通9丁目",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d000000.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1975年2月2日開館。",
+            "text": "【その他】1973年3月14日：旭川市教育委員会資料の沿革に着工日として記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "other",
+            "date": "1973-03-14",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "市は老朽化に伴う建替えを検討中（2026年11月28日確認）。",
+            "text": "【竣工・完成】1974年12月16日：旭川市教育委員会資料の沿革に竣工日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1974-12-16",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1975年2月2日：旭川市教育委員会資料および市の整備検討資料で開館日を確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/329/348/355/d080271.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1975-02-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【その他】2026年10月：（仮称）新文化ホール整備基本計画（案）骨子を公開。現施設の建替えに向けた検討段階であり、現施設の閉館日・解体時期の決定を示すものではない。",
             "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/329/348/355/d084655.html"
+            ],
+            "eventCode": "other",
+            "date": "2026-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "大ホール1,546席・車いす席2席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,546席（市公式案内の座席数。車いす席2席は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d000000.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1546,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：車いす席 2席（市公式案内の車いす席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d000000.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 2,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：固定席 318席",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d000000.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/218/251/257/p005003_d/fil/07kyo2025.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 318,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：旭川市7条通9丁目。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：現行施設案内が利用案内を掲載。建替え検討中だが、現施設は現行案内上供用中。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d000000.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/329/348/355/d080271.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -841,39 +1369,64 @@
       "verification": "multi-municipality",
       "note": "主催者は両市を会場所在地として案内。2003年会場は主催者の沿革で現会場へ戻ったと確認。個別ステージの市境は未特定。複合地域1件として集計。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "primary_confirmed",
         "category": "temporary",
-        "operatingStatus": "unknown",
+        "operatingStatus": "temporary",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "operatingStatusVerification": "not_applicable",
+        "address": {
+          "value": "北海道石狩市新港中央1丁目／小樽市銭函5丁目",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://rsr.wess.co.jp/2026/access/accessguide/"
+          ],
+          "note": "主催者の2026年公式アクセス案内に記載された会場住所。2市にまたがる表記であり、ステージの厳密な位置・座標を示すものではない。"
+        },
         "timeline": [
           {
-            "text": "2003年会場は主催者の沿革で現会場へ戻ったと確認。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【移転】2002年：主催者沿革では、2002年に会場を近隣へ移し規模を拡大したと記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://rsr.wess.co.jp/2016/guideline/history/"
+            ],
+            "eventCode": "relocated",
+            "date": "2002",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【会場が元の場所に復帰】2003年：主催者沿革では、2002年に移動した会場を現在の場所に戻して開催したと記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://rsr.wess.co.jp/2016/guideline/history/"
+            ],
+            "eventCode": "venue_returned_to_site",
+            "date": "2003",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [],
         "otherFacts": [
           {
-            "text": "主催者は両市を会場所在地として案内。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：恒久建物ではなく、イベント開催時に使用する野外特設会場のため、建物の現存・閉館状態は対象外。",
+            "verification": "not_applicable",
+            "sources": []
           },
           {
-            "text": "個別ステージの市境は未特定。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "複合地域1件として集計。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：主催者の2026年公式アクセス案内に記載された会場住所。2市にまたがる表記であり、ステージの厳密な位置・座標を示すものではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://rsr.wess.co.jp/2026/access/accessguide/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -894,55 +1447,70 @@
       "verification": "confirmed",
       "note": "1998年4月、Zeppの第1号施設として開業。\n収容人数：スタンディング時2,009人、椅子使用時723人（施設案内の標準構成。公演時の実際の収容人数とは別）。\n所在地：札幌市中央区南9条西4-4。\n運営者が2018年4月12日を開業20周年当日と案内していることから、開業日は1998年4月12日。\n地図上の施設代表位置（概略）：北緯43.04935、東経141.35319（地図資料）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.04935, 141.35319。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "unknown",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区南9条西4-4",
+          "value": "〒064-0809 北海道札幌市中央区南9条西4丁目4",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zepp.co.jp/hall/sapporo/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1998年4月、Zeppの第1号施設として開業。",
+            "text": "【開館・開業】1998年4月12日：運営者は2018年4月12日をZepp Sapporoの20周年当日と案内。また、1998年4月にZeppはZepp Sapporoからスタートと説明。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "運営者が2018年4月12日を開業20周年当日と案内していることから、開業日は1998年4月12日。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2565/",
+              "https://www.zepp.co.jp/news/4586/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-04-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "収容人数：スタンディング時2,009人、椅子使用時723人（施設案内の標準構成。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ホール（1階・2階）：スタンディング 2,009people（スタンディング時の標準収容人数：1階1,800人、2階99人のスタンディング＋2階座席110席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/sapporo/"
+            ],
+            "spaceName": "ホール（1階・2階）",
+            "value": 2009,
+            "unit": "people",
+            "capacityType": "standing_capacity"
           },
           {
-            "text": "公演時の実際の収容人数とは別）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ホール（1階・2階）：コンサート時の定員 723席（椅子使用時の標準構成：1階613席＋2階110席。座席・フロアーの組み合わせにより変動。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/sapporo/"
+            ],
+            "spaceName": "ホール（1階・2階）",
+            "value": 723,
+            "unit": "seats",
+            "capacityType": "concert_layout_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：札幌市中央区南9条西4-4。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：運営者公式ページに現行ホール情報・公演スケジュール・問い合わせ先を掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/sapporo/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -966,71 +1534,141 @@
       "verification": "confirmed",
       "note": "大和ハウス プレミストドーム。\n2001年6月2日開業。2024年8月1日から愛称「大和ハウス プレミストドーム」。\n命名権契約期間：2024年8月1日～2028年7月31日。札幌ドームは正式施設名。\n施設の最大収容人数53,820人。イベントごとに客席配置と収容人数は異なる。\n所在地：札幌市豊平区羊ケ丘1番地。\n地図上の施設代表位置（概略）：北緯43.01520、東経141.40971（地図資料）。測量点・客席・入口の厳密な位置ではない。\n第19巡・航空写真照合（2026-11-29、全国最新写真（シームレス）・2020年8月〜9月）：既存座標43.015200, 141.409710の十字が大和ハウス プレミストドーム（札幌ドーム）の大屋根上、中央付近に位置することを確認。施設本体の建物代表位置として整合するため、既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "conflict",
         "category": "arena",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市豊平区羊ケ丘1番地",
+          "value": "北海道札幌市豊平区羊ケ丘1番地",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.sapporo-dome.co.jp/dome/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "2001年6月2日開業。",
+            "text": "【竣工・完成】2001年5月26日：竣工日。施設公式概要に記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2001-05-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2024年8月1日から愛称「大和ハウス プレミストドーム」。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【開館・開業】2001年6月2日：開業日。施設公式概要および命名権契約発表に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/",
+              "https://www.sapporo-dome.co.jp/information/2024/07/19/14012/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2001-06-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "命名権契約期間：2024年8月1日～2028年7月31日。",
+            "text": "【命名権期間】2024年8月1日 ～ 2028年7月31日（札幌ドーム → 大和ハウス プレミストドーム）：命名権により愛称を「札幌ドーム」から「大和ハウス プレミストドーム」に変更。契約期間は2024年8月1日～2028年7月31日。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/information/2024/07/19/14012/"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2024-08-01",
+            "datePrecision": "day",
+            "endDate": "2028-07-31",
+            "endDatePrecision": "day"
           }
         ],
         "capacity": [
           {
-            "text": "施設の最大収容人数53,820人。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ドーム（スタンド・アリーナ）：固定席 41,566席（固定客席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 41566,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "イベントごとに客席配置と収容人数は異なる。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ドーム（スタンド・アリーナ）：最大収容人数 53,820people（最大収容人数。イベントの座席配置やアリーナ席等により実際の収容人数は変動。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 53820,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ドーム（スタンド・アリーナ）：その他の定員 42,072people（現行の施設公式ページは42,072人。2024年版の同社ネーミングライツ資料は42,274人とし、資料差がある。）",
+            "verification": "conflict",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/",
+              "https://www.sapporo-dome.co.jp/cms/wp-content/uploads/2024/01/4_sapporodome_namingrights_goannnai-1.pdf"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 42072,
+            "unit": "people",
+            "capacityType": "other"
+          },
+          {
+            "text": "ドーム（スタンド・アリーナ）：その他の定員 42,065people（サッカー時収容人数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 42065,
+            "unit": "people",
+            "capacityType": "other"
+          },
+          {
+            "text": "ドーム（スタンド・アリーナ）：その他の定員 42,274people（2024年版の株式会社札幌ドーム公式ネーミングライツ資料に記載。現行施設公式ページの42,072人と一致しない。）",
+            "verification": "conflict",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/cms/wp-content/uploads/2024/01/4_sapporodome_namingrights_goannnai-1.pdf"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 42274,
+            "unit": "people",
+            "capacityType": "other"
+          },
+          {
+            "text": "ドーム（スタンド・アリーナ）：車いす席 199席（施設公式ページに記載された車いす用席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ],
+            "spaceName": "ドーム（スタンド・アリーナ）",
+            "value": 199,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "大和ハウス プレミストドーム。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "札幌ドームは正式施設名。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：札幌市豊平区羊ケ丘1番地。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：現行の施設公式サイトで施設概要・利用案内を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sapporo-dome.co.jp/dome/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1052,61 +1690,155 @@
       "verification": "confirmed",
       "note": "愛称：北ガス市民ホール。\n1972年開館。北見芸術文化ホールとは別施設。\n所在地：北見市常盤町2丁目1-10。命名権契約期間：2025年6月1日～2031年3月31日。\n大ホール固定1,323席、立見127人、定員1,450人。\n地図上の施設代表位置（概略）：北緯43.79827、東経143.89000（北見市AED一覧・施設代表位置）。測量点・客席・入口の厳密な位置ではない。\n第19巡・航空写真照合（2026-11-29、全国最新写真（シームレス）・2024年7月〜9月）：既存座標43.798270, 143.890000の十字が北ガス市民ホール（北見市民会館）の建物屋根上に位置することを確認。施設本体の建物代表位置として整合するため、既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "北見市常盤町2丁目1-10",
+          "value": "北海道北見市常盤町2丁目1番10号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kitami-hall.jp/shimin-hall/wp-content/uploads/2025/03/siminkaikan_gaiyo.pdf",
+            "https://www.hokkaido-gas.co.jp/news/20250523"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "愛称：北ガス市民ホール。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "1972年開館。",
+            "text": "【開館・開業】1972年9月1日：北見市民会館の開館年月日。施設概要PDFに昭和47年9月1日と記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/wp-content/uploads/2025/03/siminkaikan_gaiyo.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "命名権契約期間：2025年6月1日～2031年3月31日。",
+            "text": "【改修】1990年：平成2年度に調光・音響関係を整備。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/wp-content/uploads/2025/03/siminkaikan_gaiyo.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "1990",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】1992年：平成4年度に客席を全面改修。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/wp-content/uploads/2025/03/siminkaikan_gaiyo.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "1992",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2012年：平成24年度に耐震工事、調光・音響関係および反響板の一部を改修。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/wp-content/uploads/2025/03/siminkaikan_gaiyo.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2012",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2025年6月1日 ～ 2031年3月（北見市民会館 → 北ガス市民ホール）：ネーミングライツにより愛称を「北見市民会館」から「北ガス市民ホール」に変更。契約期間は2025年6月1日～2031年3月末日。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hokkaido-gas.co.jp/news/20250523"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2025-06-01",
+            "datePrecision": "day",
+            "endDate": "2031-03",
+            "endDatePrecision": "month"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール固定1,323席、立見127人、定員1,450人。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 1,323席（固定座席数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/s_facility/s_hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1323,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：スタンディング 127people（立見可能人数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/s_facility/s_hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 127,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "大ホール：最大収容人数 1,450people（固定席1,323席と立見127人を合わせた定員。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/s_facility/s_hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1450,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "大ホール：車いす席 6席（車いす対応6席。客席9席を取り外して車いすスペースに変更可能。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/s_facility/s_hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：最大収容人数 250席（椅子250脚、定員250席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/s_facility/s_hall/"
+            ],
+            "spaceName": "小ホール",
+            "value": 250,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "北見芸術文化ホールとは別施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：北見市常盤町2丁目1-10。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：施設運営者の現行案内・催事情報を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitami-hall.jp/shimin-hall/cityhall/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1129,105 +1861,178 @@
       "verification": "secondary",
       "note": "北海道立産業共進会場。旧施設。\n旧所在地：札幌市豊平区月寒東3条11丁目1-1（二次資料）。月寒グリーンドームなどの旧愛称があり、2016年3月31日閉鎖。現存しない。\n二次資料による最終愛称：ケーズデンキ月寒ドーム（2014年4月21日～2016年3月31日）。北翔クロテック月寒ドームなどの愛称も使用された。正式施設名は北海道立産業共進会場。\n解体工事の施工実績は2018年11月竣工。跡地に複合商業施設「ブランチ札幌月寒」が2019年10月23日グランドオープンした。命名権の詳細は従来の二次資料確認区分を維持。\n2016年1月の報道資料によると、1972年7月に建物が設置され、2階固定席3,331人・1階仮設席2,500人。公演ごとの実収容人数ではない。施設の開業日・座席数は一次資料による確認待ち。\n旧施設の地図上の代表位置（概略）：北緯43.02742、東経141.41251（旧施設名で登録された二次地図資料）。現在の商業施設の座標とは区別する。歴史航空写真による建物範囲の照合は未実施。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.02742, 141.41251。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "conflict",
         "category": "temporary",
-        "operatingStatus": "unknown",
+        "operatingStatus": "closed",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市豊平区月寒東3条11丁目1-1（二次資料）",
-          "label": "旧所在地",
-          "verification": "listed_waiting_recheck"
+          "value": "北海道札幌市豊平区月寒東3条11丁目",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.sapporo.jp/keikaku/info/tokeishin/documents/gijiroku90.pdf"
+          ],
+          "note": "札幌市の審議会議事録に所在地の丁目まで記載。二次資料には「1-1」まで記すものもあるが、今回は自治体資料で直接確認できた範囲を採用。"
         },
         "timeline": [
           {
-            "text": "月寒グリーンドームなどの旧愛称があり、2016年3月31日閉鎖。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "二次資料による最終愛称：ケーズデンキ月寒ドーム（2014年4月21日～2016年3月31日）。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "北翔クロテック月寒ドームなどの愛称も使用された。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "解体工事の施工実績は2018年11月竣工。",
-            "type": "closure",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "跡地に複合商業施設「ブランチ札幌月寒」が2019年10月23日グランドオープンした。",
+            "text": "【その他】1972年：札幌市の審議会議事録に昭和47年に共進会場を設置したと記載。開館日・一般利用開始日の月日は未確認。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/keikaku/info/tokeishin/documents/gijiroku90.pdf"
+            ],
+            "eventCode": "other",
+            "date": "1972",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "命名権の詳細は従来の二次資料確認区分を維持。",
+            "text": "【閉館・営業終了】2016年3月31日：屋外展示場等を含む施設全体を閉鎖。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/keikaku/info/tokeishin/documents/gijiroku90.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2016-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】2018年：北海道の工事実績資料で解体工事1・2工区とも平成30年度完成を確認。伊藤組土建の担当工区は2018年11月竣工。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.hokkaido.lg.jp/fs/7/7/8/7/1/2/6/_/04_%E8%B3%87%E6%96%99.pdf",
+              "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00615"
+            ],
+            "eventCode": "demolished",
+            "date": "2018",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2007年9月1日 ～ 2010年3月31日（北海道立産業共進会場 → 月寒アルファコートドーム）：二次資料では愛称「月寒アルファコートドーム」の契約期間を2007年9月1日～2010年3月31日とする。期間の一次資料は未取得。",
             "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "provisional",
+            "sources": [
+              "https://tokukita.jp/naming-rights/hokkaido-naming-rights.html",
+              "https://hre-net.com/keizai/keizaisougou/17487/"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2007-09-01",
+            "datePrecision": "day",
+            "endDate": "2010-03-31",
+            "endDatePrecision": "day"
           },
           {
-            "text": "施設の開業日・座席数は一次資料による確認待ち。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【命名権期間】2010年4月1日 ～ 2012年12月10日（北海道立産業共進会場 → 北翔クロテック月寒ドーム）：二次資料では愛称「北翔クロテック月寒ドーム」の契約期間を2010年4月1日～2012年12月10日とする。期間の一次資料は未取得。",
+            "type": "renaming",
+            "verification": "provisional",
+            "sources": [
+              "https://tokukita.jp/naming-rights/hokkaido-naming-rights.html",
+              "https://hre-net.com/keizai/keizaisougou/17487/"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2010-04-01",
+            "datePrecision": "day",
+            "endDate": "2012-12-10",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【命名権期間】2014年4月21日 ～ 2016年3月31日（北海道立産業共進会場 → ケーズデンキ月寒ドーム）：二次資料で愛称「ケーズデンキ月寒ドーム」の使用と2016年3月末の契約終了を照合。開始日の一次資料は未取得。",
+            "type": "renaming",
+            "verification": "provisional",
+            "sources": [
+              "https://tokukita.jp/naming-rights/hokkaido-naming-rights.html",
+              "https://hre-net.com/keizai/keizaisougou/17487/"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2014-04-21",
+            "datePrecision": "day",
+            "endDate": "2016-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【その他】2019年10月23日：旧共進会場跡地に複合商業施設「ブランチ札幌月寒」がグランドオープン。旧会場の後継ホールではなく、跡地利用として記録。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.daiwalease.co.jp/press/191017_sapporo.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2019-10-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "2016年1月の報道資料によると、1972年7月に建物が設置され、2階固定席3,331人・1階仮設席2,500人。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "中央ホール：固定席 3,331席（2階固定席。複数の施設紹介資料で3,331席。）",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hre-net.com/keizai/keizaisougou/17487/",
+              "https://event21.co.jp/event_type_kaijou_gekkangreen.htm",
+              "https://paperzz.com/doc/5777013/%E6%9C%AD%E5%B9%8C%E3%82%B3%E3%83%B3%E3%83%99%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E6%96%BD%E8%A8%AD%E3%82%AC%E3%82%A4%E3%83%89-2015---sapporo-convention-bureau"
+            ],
+            "spaceName": "中央ホール",
+            "value": 3331,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "公演ごとの実収容人数ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "中央ホール：可動席・椅子配置 2,500席（仮設席数。2016年の報道およびイベント施工会社の会場案内では2,500席。）",
+            "verification": "conflict",
+            "sources": [
+              "https://hre-net.com/keizai/keizaisougou/17487/",
+              "https://event21.co.jp/event_type_kaijou_gekkangreen.htm"
+            ],
+            "spaceName": "中央ホール",
+            "value": 2500,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "中央ホール：可動席・椅子配置 3,000席（2015年版札幌コンベンション施設ガイドの検索可能な本文では、折りたたみ椅子による仮設席を3,000席可と記載。原本の直接URLは未取得。）",
+            "verification": "conflict",
+            "sources": [
+              "https://paperzz.com/doc/5777013/%E6%9C%AD%E5%B9%8C%E3%82%B3%E3%83%B3%E3%83%99%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E6%96%BD%E8%A8%AD%E3%82%AC%E3%82%A4%E3%83%89-2015---sapporo-convention-bureau"
+            ],
+            "spaceName": "中央ホール",
+            "value": 3000,
+            "unit": "seats",
+            "capacityType": "movable_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "北海道立産業共進会場。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "中央ホール：仮設席数は資料により2,500席と3,000席の差がある。配置・催事条件の違いによるものか未確認のため、合算した総収容人数は採用しない。",
+            "verification": "conflict",
+            "sources": []
           },
           {
-            "text": "旧施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：2016年3月31日閉鎖。北海道の工事実績資料で解体工事1・2工区とも平成30年度完成を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/keikaku/info/tokeishin/documents/gijiroku90.pdf",
+              "https://www.pref.hokkaido.lg.jp/fs/7/7/8/7/1/2/6/_/04_%E8%B3%87%E6%96%99.pdf"
+            ]
           },
           {
-            "text": "旧所在地：札幌市豊平区月寒東3条11丁目1-1（二次資料）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "現存しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "正式施設名は北海道立産業共進会場。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "歴史航空写真による建物範囲の照合は未実施。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：札幌市の審議会議事録に所在地の丁目まで記載。二次資料には「1-1」まで記すものもあるが、今回は自治体資料で直接確認できた範囲を採用。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/keikaku/info/tokeishin/documents/gijiroku90.pdf"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1248,54 +2053,82 @@
       "verification": "confirmed",
       "note": "所在地：旭川市神楽3条7丁目。1993年9月開館。音楽堂、国際会議場、博物館からなる複合施設。公演記録で室名が不明な場合は断定しない。\n音楽堂コンサート室：597席。\n地図上の施設代表位置（概略）：北緯43.76013、東経142.35103（二次資料・音楽堂付近）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.76013, 142.35103。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "complex",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "旭川市神楽3条7丁目",
+          "value": "北海道旭川市神楽3条7丁目",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d052998.html",
+            "https://www.city.asahikawa.hokkaido.jp/700/723/729/d078995_d/fil/0219-04.pdf"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1993年9月開館。",
+            "text": "【開館・開業】1993年9月1日：旭川市の施設整備資料に平成5年9月1日開館と記載。現行市公式紹介は1993年9月開館と記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/700/723/729/d078995_d/fil/0219-04.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "音楽堂コンサート室：597席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "音楽堂コンサート室：固定席 597席（客席597席（1階523席、2階74席）。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/700/723/729/d078995_d/fil/0219-04.pdf"
+            ],
+            "spaceName": "音楽堂コンサート室",
+            "value": 597,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "国際会議場・大会議室：最大収容人数 300people（シアター形式300人。スクール形式180人。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/700/723/729/d078995_d/fil/0219-04.pdf"
+            ],
+            "spaceName": "国際会議場・大会議室",
+            "value": 300,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "国際会議場・レセプション室：最大収容人数 150people（シアター形式150人。スクール形式90人、立食形式100人。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/700/723/729/d078995_d/fil/0219-04.pdf"
+            ],
+            "spaceName": "国際会議場・レセプション室",
+            "value": 150,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：旭川市神楽3条7丁目。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "音楽堂、国際会議場、博物館からなる複合施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "公演記録で室名が不明な場合は断定しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：旭川市の現行施設案内・利用案内を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.asahikawa.hokkaido.jp/facility00/facility04/d052998.html",
+              "https://www.city.asahikawa.hokkaido.jp/kurashi/329/348/crystalhall/about/d082604.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1315,60 +2148,65 @@
       "verification": "confirmed",
       "note": "1972年建設。中央公民館併設の文化施設。開館の正確な月日は未確認。\n大ホール収容人員：880席（市の施設案内）。\n所在地：紋別市潮見町1丁目4番3号。\n地図上の施設代表位置（概略）：北緯44.35668、東経143.35258（地図資料・施設代表位置）。測量点・客席・入口の厳密な位置ではない。\n第20巡・地理院地図航空写真照合（2026-11-29、全国最新写真シームレス・2023年9月撮影）：座標44.356680, 143.352580の十字が、紋別市民会館（中央公民館併設施設）の建物屋根上に位置することを確認。紋別市公式施設案内の所在地（紋別市潮見町1丁目4番3号）と整合。既存座標を施設代表位置として維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "紋別市潮見町1丁目4番3号",
+          "value": "北海道紋別市潮見町1丁目4番3号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://mombetsu.jp/education/?content=283",
+            "https://mombetsu.jp/reiki/reiki_honbun/a020RG00000375.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1972年建設。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【竣工・完成】1972年：紋別市公式施設案内は昭和47年に建設と記載。竣工日の記載はない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mombetsu.jp/education/?content=283"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1972",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "開館の正確な月日は未確認。",
+            "text": "【開館・開業】1972年10月9日：紋別市公式施設案内および全国公立文化施設協会の開館年月日。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mombetsu.jp/education/?content=283",
+              "https://www.zenkoubun.jp/search/hall_0010029.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972-10-09",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "大ホール収容人員：880席（市の施設案内）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：最大収容人数 880席（全国公立文化施設協会の座席数880席。固定席・移動席・車いすスペースの内訳は未確認。）",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0010029.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 880,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           }
         ],
-        "otherFacts": [
-          {
-            "text": "中央公民館併設の文化施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：紋別市潮見町1丁目4番3号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "紋別市公式施設案内の所在地（紋別市潮見町1丁目4番3号）と整合。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          }
-        ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "otherFacts": [],
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1390,49 +2228,143 @@
       "verification": "confirmed",
       "note": "所在地：帯広市西4条南13丁目1。1995年11月1日開館。レインボーホールは施設内の2階。\nレインボーホール：350席。\n地図上の施設代表位置（概略）：北緯42.91729、東経143.20056（帯広市公共施設一覧・建物全体）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：42.91729, 143.20056。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "帯広市西4条南13丁目1",
+          "value": "北海道帯広市西4条南13丁目1番地",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.obihiro.hokkaido.jp/bunka/tokachi/1005444.html",
+            "https://okamotopbc.jp/tokachi-plaza/guide/about/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1995年11月1日開館。",
+            "text": "【開館・開業】1995年11月1日：全国公立文化施設協会の開館年月日。帯広市施設シートは設置年度を平成7年度（1995年度）と記載。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0010055.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【その他】1995年：帯広市施設シートに設置年度「H7」と記載。開館日そのものではなく設置年度。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "other",
+            "date": "1995",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2008年：平成20年度：舞台吊物装置ワイヤー交換。帯広市施設シートの施設全体の改修履歴。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2008",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2010年：平成22年度：外壁漏水修理。帯広市施設シートの施設全体の改修履歴。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2010",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2011年：平成23年度：アトリウム屋上防水補修。帯広市施設シートの施設全体の改修履歴。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2011",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2016年：平成28年度：1階女子トイレ5基の洋式化修繕。帯広市施設シートの施設全体の改修履歴。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2016",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2017年：平成29年度：オストメイト設置工事。帯広市施設シートの施設全体の改修履歴。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/sheet_all30.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2017",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "レインボーホール：350席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "レインボーホール：最大収容人数 350席（帯広市は定員350人、指定管理者は350席と記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/bunka/tokachi/1005448.html",
+              "https://okamotopbc.jp/tokachi-plaza/floor/2-rainbowhall/",
+              "https://www.zenkoubun.jp/search/hall_0010055.html"
+            ],
+            "spaceName": "レインボーホール",
+            "value": 350,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "レインボーホール：車いす席 4席（車いす席4席可。350席の内数・外数は公式案内に明記なし。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.obihiro.hokkaido.jp/bunka/tokachi/1005448.html",
+              "https://okamotopbc.jp/tokachi-plaza/floor/2-rainbowhall/"
+            ],
+            "spaceName": "レインボーホール",
+            "value": 4,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
           }
         ],
-        "otherFacts": [
-          {
-            "text": "所在地：帯広市西4条南13丁目1。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "レインボーホールは施設内の2階。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          }
-        ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "otherFacts": [],
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1453,54 +2385,78 @@
       "verification": "confirmed",
       "note": "1995年4月28日開館。市民センター内のマリンホール。\n所在地：小樽市色内2丁目13番5号。マリンホール：453席。\n地図上の施設代表位置（概略）：北緯43.19971、東経140.99797（小樽市避難所資料・施設代表位置）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29・第18巡）：地理院地図の全国最新写真（シームレス、2025年5〜6月）で、既存座標43.199710, 140.997970の十字が小樽市民センター（マリンホールを含む施設）の建物屋根上に位置することを確認。北海道オープンデータ掲載の施設位置43.199709, 140.997967とほぼ一致。既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "conflict",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "小樽市色内2丁目13番5号",
+          "value": "北海道小樽市色内2丁目13番5号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.otarushiminkaikan.jp/center/facility/",
+            "https://www1.g-reiki.net/city.otaru/reiki_honbun/a004RG00000337.html"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1995年4月28日開館。",
+            "text": "【竣工・完成】1995年：小樽市の年表は1995年に市民センター完成と記載。開館日とは区別。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.otaru.lg.jp/docs/2020120900033/file_contents/R5huroku1.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1995",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1995年4月28日：全国公立文化施設協会の開館年月日。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0010051.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-04-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1997年4月：小樽市広報「市制施行100周年」年表は1997年4月開館と記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.otaru.lg.jp/docs/2022072100011/file_contents/otaru2022-08-012.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "マリンホール：453席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "マリンホール：固定席 453席（現行施設案内および公文協の座席数。車いすスペースが453席に含まれるかは該当ページに明記なし。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.otarushiminkaikan.jp/center/facility/",
+              "https://www.zenkoubun.jp/search/hall_0010051.html"
+            ],
+            "spaceName": "マリンホール",
+            "value": 453,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
-        "otherFacts": [
-          {
-            "text": "市民センター内のマリンホール。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：小樽市色内2丁目13番5号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "北海道オープンデータ掲載の施設位置43.199709, 140.997967とほぼ一致。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          }
-        ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "otherFacts": [],
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1524,54 +2480,115 @@
       "verification": "confirmed",
       "note": "施設単位の集計。ホール不明記録を大ホールと断定しない。\n1997年7月4日、中島公園内に開館。\n所在地：札幌市中央区中島公園1番15号。大ホール2,008席、小ホール固定453席。\n地図上の施設代表位置（概略）：北緯43.04428、東経141.35263（地図資料・建物全体）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.04428, 141.35263。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "outdoor",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区中島公園1番15号",
+          "value": "北海道札幌市中央区中島公園1番15号",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kitara-sapporo.or.jp/access/",
+            "https://www.kitara-sapporo.or.jp/25th/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "1997年7月4日、中島公園内に開館。",
+            "text": "【開館・開業】1997年7月4日：札幌コンサートホール公式の施設紹介・25周年記念ページに開館日を明記。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/about/",
+              "https://www.kitara-sapporo.or.jp/25th/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-07-04",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【その他】2028年9月11日 ～ 2030年6月：大規模改修工事に伴う全館休館予定。休館開始日は決定済み。終了は2030年6月頃の予定で確定日ではない。大・小ホール、リハーサル室、チケットセンター、レストラン、エントランス等が対象。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/renovation_closure.html"
+            ],
+            "eventCode": "other",
+            "date": "2028-09-11",
+            "datePrecision": "day",
+            "endDate": "2030-06",
+            "endDatePrecision": "month"
           }
         ],
         "capacity": [
           {
-            "text": "大ホール2,008席、小ホール固定453席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：固定席 2,008席（公式座席表の座席数2,008席。車いすスペース12席は別項目として記録し、合算しない。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/facility/mainhall.html",
+              "https://www.kitara-sapporo.or.jp/facility/seat.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2008,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "大ホール：車いす席 12席（車いすスペース12席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/facility/mainhall.html",
+              "https://www.kitara-sapporo.or.jp/facility/seat.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 12,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：固定席 453席（固定座席数453席（1階343席・2階110席）。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/facility/seat.html",
+              "https://www.kitara-sapporo.or.jp/rental/promoter_structure_smallhall.html",
+              "https://www.kitara-sapporo.or.jp/facility/facility_smallhall.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 453,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：車いす席 6席（車いす専用席6席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/facility/seat.html",
+              "https://www.kitara-sapporo.or.jp/rental/promoter_structure_smallhall.html",
+              "https://www.kitara-sapporo.or.jp/facility/facility_smallhall.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：その他の定員 20席（補助席20席設置可。固定453席とは別の追加可能席。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kitara-sapporo.or.jp/facility/facility_smallhall.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 20,
+            "unit": "seats",
+            "capacityType": "other"
           }
         ],
-        "otherFacts": [
-          {
-            "text": "施設単位の集計。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "ホール不明記録を大ホールと断定しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：札幌市中央区中島公園1番15号。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          }
-        ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "otherFacts": [],
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1592,78 +2609,111 @@
       "verification": "confirmed",
       "note": "所在地：札幌市南区芸術の森2丁目75（園内施設の住所）。園内の野外ステージ。施設専用の座標は未確認。\n野外ステージの最大収容人数：5,000人。芝生客席を含む施設の最大値。\n運営者の沿革では野外ステージは1990年6月開設。2004年3月に新野外ステージが完成（音響設計担当者の報告）。1986年7月27日の芸術の森全体の開園日とは区別する。\n運営者告知の野外ステージ改修・休館期間：2025年7月29日～2026年7月20日。2026年7月21日利用分からの受付再開を案内。実際の工事完了日・再開日は未確認。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "outdoor",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市南区芸術の森2丁目75（園内施設の住所）",
+          "value": "〒005-0864 北海道札幌市南区芸術の森2丁目75番地",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://artpark.or.jp/shisetsu/shisetsu-category/outdoor-stage/"
+          ],
+          "note": "園内の野外ステージ。住所は札幌芸術の森の施設所在地であり、ステージの厳密な座標・敷地境界を示すものではない。"
         },
         "timeline": [
           {
-            "text": "運営者の沿革では野外ステージは1990年6月開設。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "2004年3月に新野外ステージが完成（音響設計担当者の報告）。",
+            "text": "【開館・開業】1990年6月：札幌芸術の森公式沿革の第2期整備内容に「野外ステージの建設（平成2年6月オープン）」と記載。芸術の森全体の1986年開園とは区別。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1990-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "1986年7月27日の芸術の森全体の開園日とは区別する。",
-            "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【一時休館・休業】2025年7月29日 ～ 2026年7月20日：老朽化に伴う外部・内部、電気・機械設備、舞台機構等の改修工事に伴う休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/info/2024121119994/"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2025-07-29",
+            "datePrecision": "day",
+            "endDate": "2026-07-20",
+            "endDatePrecision": "day"
           },
           {
-            "text": "運営者告知の野外ステージ改修・休館期間：2025年7月29日～2026年7月20日。",
+            "text": "【建替え】2004年3月：旧ステージ（鉄骨・テント張り）の全面建替え。札幌市長記者会見は2004年3月完成予定と説明し、施設公式沿革は平成16年3月完成と記録。",
             "type": "renovation",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/about/",
+              "https://www.city.sapporo.jp/city/mayor/interview/text/2003/20040105/index.html"
+            ],
+            "eventCode": "rebuilt",
+            "date": "2004-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "2026年7月21日利用分からの受付再開を案内。",
+            "text": "【その他】2026年8月29日：改修工事後のリニューアル記念公演「North JAM Session」を開催。2026年8月29・30日の会場利用を確認。工事完了日・最初の利用日そのものとは区別。",
             "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/tenrankai-event/north-jam-session/"
+            ],
+            "eventCode": "other",
+            "date": "2026-08-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "野外ステージの最大収容人数：5,000人。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "芝生客席を含む施設の最大値。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "野外ステージ：最大収容人数 5,000people（施設公式の最大収容人数。内訳は屋根付きレンガブロック部分500人、天然芝部分4,500人。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/shisetsu/yagai/"
+            ],
+            "spaceName": "野外ステージ",
+            "value": 5000,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：札幌市南区芸術の森2丁目75（園内施設の住所）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "野外ステージ：舞台面積348㎡（舞台袖含まず）。楽屋9室。客席は屋根付き部分と天然芝部分。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "園内の野外ステージ。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：2026年8月29・30日のリニューアル記念公演を施設公式ページで確認。改修後に利用再開している。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/shisetsu/yagai/",
+              "https://artpark.or.jp/tenrankai-event/north-jam-session/"
+            ]
           },
           {
-            "text": "実際の工事完了日・再開日は未確認。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：園内の野外ステージ。住所は札幌芸術の森の施設所在地であり、ステージの厳密な座標・敷地境界を示すものではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://artpark.or.jp/shisetsu/shisetsu-category/outdoor-stage/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1685,55 +2735,107 @@
       "verification": "confirmed",
       "note": "所在地：札幌市西区二十四軒4条5丁目5-21 W’Sビル。1982年にすすきので前身のPENNY LANEが開業。1990年に二十四軒へ移転しPENNY LANE24へ改称（店長インタビュー）。2018年の同記事では収容人数500人と案内。現在の公演ごとの定員は別途確認が必要。\n地図上の施設代表位置（概略）：北緯43.07391、東経141.30649（地図資料・建物代表位置）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.07391, 141.30649。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "unknown",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市西区二十四軒4条5丁目5-21 W’Sビル",
+          "value": "北海道札幌市西区二十四軒4条5丁目5-21 W'Sビル",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pl24.jp/info.html"
+          ],
+          "note": "現行の運営者公式ページの住所を採用。2018年のぴあ記事は郵便番号を別表記しているため、郵便番号は住所値に含めず、番地・建物表記で照合。"
         },
         "timeline": [
           {
-            "text": "1982年にすすきので前身のPENNY LANEが開業。",
+            "text": "【開館・開業】1990年：店長インタビューによると、前身PENNY LANEが1990年に札幌市西区二十四軒へ移転し、PENNY LANE24に改称。月日までは記載なし。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://lp.p.pia.jp/article/news/25884/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1990",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "1990年に二十四軒へ移転しPENNY LANE24へ改称（店長インタビュー）。",
-            "type": "renaming",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【その他】1982年：店長インタビューによると、前身のライブハウス「PENNY LANE」が札幌市すすきのエリアに開店。現施設の開業日ではない。",
+            "type": "history",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://lp.p.pia.jp/article/news/25884/index.html"
+            ],
+            "eventCode": "other",
+            "date": "1982",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【移転】1990年：前身のPENNY LANEが札幌市中央区すすきのエリアから札幌市西区二十四軒へ移転し、PENNY LANE24に改称。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://lp.p.pia.jp/article/news/25884/index.html"
+            ],
+            "eventCode": "relocated",
+            "date": "1990",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "2018年の同記事では収容人数500人と案内。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ライブホール：スタンディング 500people（運営者公式ガイドライン（Ver.2023/03/13）にスタンディング時の最大収容人数500名と記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pl24.jp/pdf/pl24_guideline_v20230313.pdf"
+            ],
+            "spaceName": "ライブホール",
+            "value": 500,
+            "unit": "people",
+            "capacityType": "standing_capacity"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ライブホール：可動席・椅子配置 203席（運営者公式ガイドライン（Ver.2023/03/13）に座席配置時の最大収容人数203席と記載。固定常設席数とは限らない。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pl24.jp/pdf/pl24_guideline_v20230313.pdf"
+            ],
+            "spaceName": "ライブホール",
+            "value": 203,
+            "unit": "seats",
+            "capacityType": "movable_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：札幌市西区二十四軒4条5丁目5-21 W’Sビル。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ライブホール：立見時と座席配置時の数値を分けて記録。2018年の店長インタビューは座席時を約200席と表現しており、運営者公式図面の203席を詳細値として採用。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "現在の公演ごとの定員は別途確認が必要。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：運営者公式サイトに現行の来場案内・住所・連絡先を掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pl24.jp/info.html"
+            ]
+          },
+          {
+            "text": "所在地に関する注記：現行の運営者公式ページの住所を採用。2018年のぴあ記事は郵便番号を別表記しているため、郵便番号は住所値に含めず、番地・建物表記で照合。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pl24.jp/info.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1754,40 +2856,70 @@
       "note": "てっし名寄まつりの記録に限定して照合。別の河川敷イベントには適用しない。\n2019年7月28日のChage公式告知および地元観光団体の当年告知では、名寄曙橋の下流側河川敷が会場。仮設会場のため固定席数・建物開館日を設定しない。ステージの座標は未確認。",
       "titleContains": "てっし名寄まつり",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "temporary",
-        "operatingStatus": "unknown",
+        "operatingStatus": "temporary",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "operatingStatusVerification": "not_applicable",
+        "address": {
+          "value": "北海道名寄市曙（曙橋下流側・天塩川河川敷特設会場）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.nayoro-kankou.com/nayorokankou_event_news/index.php/view/13",
+            "https://chage.jp/information/live/detail-330.php",
+            "https://www.japan47go.travel/ja/detail/3644369e-a143-42b6-8a5f-ab93ff94fcd4"
+          ],
+          "note": "2019年の実行委員会事務局告知・Chage公式告知は「名寄曙橋下流河川敷特設会場」と記載。Japan47Goは所在地を北海道名寄市曙と記載。番地やステージの厳密な位置・座標は未確認。"
+        },
         "timeline": [
           {
-            "text": "2019年7月28日のChage公式告知および地元観光団体の当年告知では、名寄曙橋の下流側河川敷が会場。",
+            "text": "【その他】2019年7月28日：2019年てっし名寄まつり・Chage出演の開催予定として公式告知。会場名は確認できるが、実際の開催・公演実施を示す事後資料は未取得。",
             "type": "history",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "recorded_pending_recheck",
+            "sources": [
+              "https://www.nayoro-kankou.com/nayorokankou_event_news/index.php/view/13",
+              "https://chage.jp/information/live/detail-330.php"
+            ],
+            "eventCode": "other",
+            "date": "2019-07-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           },
           {
-            "text": "仮設会場のため固定席数・建物開館日を設定しない。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "【その他】2026年7月26日：2026年度本祭の開催予定として公式告知。開催日と会場エリアは照合できるが、実際の開催実績を示す事後資料は未取得。",
+            "type": "history",
+            "verification": "recorded_pending_recheck",
+            "sources": [
+              "https://nayoro-kankou.com/top/event/tesshi-festival/",
+              "https://www.japan47go.travel/ja/detail/3644369e-a143-42b6-8a5f-ab93ff94fcd4"
+            ],
+            "eventCode": "other",
+            "date": "2026-07-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [],
         "otherFacts": [
           {
-            "text": "てっし名寄まつりの記録に限定して照合。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：常設建物ではなく、てっし名寄まつり等の開催時に設けられる河川敷特設会場。建物の現存・閉館状態は対象外。",
+            "verification": "not_applicable",
+            "sources": []
           },
           {
-            "text": "別の河川敷イベントには適用しない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "所在地に関する注記：2019年の実行委員会事務局告知・Chage公式告知は「名寄曙橋下流河川敷特設会場」と記載。Japan47Goは所在地を北海道名寄市曙と記載。番地やステージの厳密な位置・座標は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nayoro-kankou.com/nayorokankou_event_news/index.php/view/13",
+              "https://chage.jp/information/live/detail-330.php",
+              "https://www.japan47go.travel/ja/detail/3644369e-a143-42b6-8a5f-ab93ff94fcd4"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1811,54 +2943,107 @@
       "verification": "confirmed",
       "note": "2018年10月7日、オペラ「アイーダ」のこけら落とし公演で開館。ニトリ文化ホール（旧北海道厚生年金会館）とは別施設。\n所在地：札幌市中央区北1条西1丁目（札幌市民交流プラザ）。劇場客席数2,302席。舞台・客席構成により使用可能席数は変動する。\n地図上の施設代表位置（概略）：北緯43.06329、東経141.35560（地図資料・複合建物内の劇場の代表位置）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29・第18巡）：地理院地図の全国最新写真（シームレス、2020年8〜9月）で、既存座標43.063290, 141.355600の十字が札幌市民交流プラザ（hitaruを含む複合建物）の屋根上に位置することを確認。複合建物の施設代表位置として既存座標を維持。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "complex",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区北1条西1丁目（札幌市民交流プラザ）",
+          "value": "〒060-0001 北海道札幌市中央区北1条西1丁目",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://sapporo-community-plaza.jp/about.html",
+            "https://www.city.sapporo.jp/shimin/bunka/fukugou/fukugou.html"
+          ],
+          "note": "hitaruは札幌市民交流プラザ内の劇場。住所は複合施設の所在地。"
         },
         "timeline": [
           {
-            "text": "2018年10月7日、オペラ「アイーダ」のこけら落とし公演で開館。",
+            "text": "【開館・開業】2018年10月7日：札幌市民交流プラザの開業日。hitaruは同日のオープニングシリーズで、こけら落とし公演オペラ「アイーダ」を開催。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/fukugou/fukugou.html",
+              "https://www.sapporo-community-plaza.jp/event_openingseries.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2018-10-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "劇場客席数2,302席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "札幌文化芸術劇場 hitaru（劇場）：固定席 2,302席（1～4階席を利用する全席利用パターン。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sapporo-community-plaza.jp/facility_theater.html"
+            ],
+            "spaceName": "札幌文化芸術劇場 hitaru（劇場）",
+            "value": 2302,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "舞台・客席構成により使用可能席数は変動する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "札幌文化芸術劇場 hitaru（劇場）：固定席 2,051席（1～3階席を利用する座席パターン。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sapporo-community-plaza.jp/facility_theater.html"
+            ],
+            "spaceName": "札幌文化芸術劇場 hitaru（劇場）",
+            "value": 2051,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "札幌文化芸術劇場 hitaru（劇場）：固定席 1,686席（1～2階席を利用する座席パターン。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sapporo-community-plaza.jp/facility_theater.html"
+            ],
+            "spaceName": "札幌文化芸術劇場 hitaru（劇場）",
+            "value": 1686,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "札幌文化芸術劇場 hitaru（劇場）：車いす席 24席（車いす席として最大24席設置可。設置数・客席構成により有効席数は変動。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sapporo-community-plaza.jp/facility_theater.html"
+            ],
+            "spaceName": "札幌文化芸術劇場 hitaru（劇場）",
+            "value": 24,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "ニトリ文化ホール（旧北海道厚生年金会館）とは別施設。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "札幌文化芸術劇場 hitaru（劇場）：オーケストラピット利用時は最大175席減。車いす席最大24席は固定席2,302席に単純加算しない。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "所在地：札幌市中央区北1条西1丁目（札幌市民交流プラザ）。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：札幌市・施設運営者の現行案内および施設貸出情報を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sapporo.jp/shimin/bunka/fukugou/fukugou.html",
+              "https://sapporo-community-plaza.jp/facility_theater.html"
+            ]
+          },
+          {
+            "text": "所在地に関する注記：hitaruは札幌市民交流プラザ内の劇場。住所は複合施設の所在地。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sapporo-community-plaza.jp/about.html",
+              "https://www.city.sapporo.jp/shimin/bunka/fukugou/fukugou.html"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1875,59 +3060,49 @@
       "verification": "confirmed",
       "note": "帯広市内のライブハウス。運営者による施設案内あり。開業日・移転履歴は未確認。\n所在地：帯広市東6条南5丁目14。\n運営者の現行施設案内では約350人規模。過去の公演時の収容人数とは区別する。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：42.9277644768, 143.2130959774（公式アクセス地図の表示中心；地図表示中心（ピン位置・建物範囲未照合））。\n判定：保留。画像上の位置関係に問題または施設建物との同定未了があり、座標は採用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "live_house",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "帯広市東6条南5丁目14",
+          "value": "北海道帯広市東六条南5丁目14",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://wow-st.jp/megastone/"
+          ],
+          "note": ""
         },
-        "timeline": [
-          {
-            "text": "開業日・移転履歴は未確認。",
-            "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          }
-        ],
+        "timeline": [],
         "capacity": [
           {
-            "text": "運営者の現行施設案内では約350人規模。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "過去の公演時の収容人数とは区別する。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ライブホール：最大収容人数 350people（運営者公式案内の「約350人規模」。厳密な定員ではなく概数。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://wow-st.jp/megastone/"
+            ],
+            "spaceName": "ライブホール",
+            "value": 350,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
           }
         ],
         "otherFacts": [
           {
-            "text": "帯広市内のライブハウス。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "ライブホール：運営者公式サイトの表現は「約350人規模」。正確な最大収容人数・座席配置別の定員は未確認。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "運営者による施設案内あり。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "所在地：帯広市東6条南5丁目14。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "判定：保留。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：公式サイトに2026年11月の公演予定・公演案内が掲載され、現行営業を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://wow-st.jp/megastone/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -1948,44 +3123,90 @@
       "verification": "confirmed",
       "note": "所在地：札幌市中央区北2条東3丁目2-5。二次資料では2008年10月開業、スタンディング約350人・椅子席218席とされる。正確な開業日と現行定員の公式資料は未確認。\n地図上の施設代表位置（概略）：北緯43.06508、東経141.36015（二次資料・建物代表位置）。測量点・客席・入口の厳密な位置ではない。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：43.06508, 141.36015。\n判定：既存座標を建物代表位置として維持。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "unknown",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区北2条東3丁目2-5",
+          "value": "北海道札幌市中央区北2条東3丁目2-5",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.cube-garden.com/access.php"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "正確な開業日と現行定員の公式資料は未確認。",
+            "text": "【開館・開業】2008年10月：二次資料に2008年10月開業との記載。正確な開業日は未確認。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "provisional",
+            "sources": [
+              "https://www.pilotfree.com/shop/shop_other/cube-garden/",
+              "https://www.livewalker.com/web/detail/8645"
+            ],
+            "eventCode": "public_opening",
+            "date": "2008-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "二次資料では2008年10月開業、スタンディング約350人・椅子席218席とされる。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "cube garden ホール：スタンディング 350people（二次資料では約350人または約350～400人。数値は参考値で、公式の確定定員ではない。）",
+            "verification": "provisional",
+            "sources": [
+              "https://www.livewalker.com/web/detail/8645",
+              "https://yadokoi.com/sapporo-cube-garden/"
+            ],
+            "spaceName": "cube garden ホール",
+            "value": 350,
+            "unit": "people",
+            "capacityType": "standing_capacity"
           },
           {
-            "text": "測量点・客席・入口の厳密な位置ではない。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "cube garden ホール：その他の定員 218席（二次資料に着席配置218席との記載。2階固定席49席を含むかは未確認。）",
+            "verification": "provisional",
+            "sources": [
+              "https://www.livewalker.com/web/detail/8645",
+              "https://yadokoi.com/sapporo-cube-garden/"
+            ],
+            "spaceName": "cube garden ホール",
+            "value": 218,
+            "unit": "seats",
+            "capacityType": "other"
+          },
+          {
+            "text": "cube garden ホール：固定席 49席（二次資料に2階固定席49席との記載。着席218席との包含関係は未確認。）",
+            "verification": "provisional",
+            "sources": [
+              "https://www.livewalker.com/web/detail/8645",
+              "https://yadokoi.com/sapporo-cube-garden/"
+            ],
+            "spaceName": "cube garden ホール",
+            "value": 49,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：札幌市中央区北2条東3丁目2-5。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "cube garden ホール：公式フロアマップで2階ライブフロア・3階ロフトの構成を確認。公式サイトでは数値定員を確認できず、席数・立見人数は二次資料に基づく暫定値。2階固定席49席と着席218席の包含関係は未確認。",
+            "verification": "provisional",
+            "sources": []
+          },
+          {
+            "text": "施設状態：公式サイトに2026年の公演情報・設備休業案内・ホール予約状況が掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.cube-garden.com/",
+              "https://www.cube-garden.com/rental.php"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
@@ -2005,54 +3226,67 @@
       "verification": "confirmed",
       "note": "所在地：札幌市中央区北4条西6丁目3-3 六花亭札幌本店10階。6階のふきのとうホールとは別会場。\nきたこぶしホール120席。\n六花亭の公式沿革では札幌本店は2015年7月5日開業。2015年7月4日の開業前報道にも10階のきたこぶしホール（120席）の記載がある。ホール単独の利用開始日は未確認。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：43.0659401, 141.3465738（六花亭札幌本店の建物代表位置；建物代表位置（10階ホールを含む建物））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "listed_waiting_recheck",
+        "reviewStatus": "partial",
         "category": "hall",
-        "operatingStatus": "unknown",
+        "operatingStatus": "open",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "operatingStatusVerification": "primary_confirmed",
         "address": {
-          "value": "札幌市中央区北4条西6丁目3-3 六花亭札幌本店10階",
+          "value": "北海道札幌市中央区北4条西6丁目3-3 六花亭札幌本店10階",
           "label": "所在地",
-          "verification": "listed_waiting_recheck"
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rokkatei.co.jp/facilities/%E6%9C%AD%E5%B9%8C%E6%9C%AC%E5%BA%97-9/",
+            "https://www.rokkatei.co.jp/hall/ticket/"
+          ],
+          "note": ""
         },
         "timeline": [
           {
-            "text": "六花亭の公式沿革では札幌本店は2015年7月5日開業。",
+            "text": "【その他】2015年7月5日：六花亭札幌本店の開業日。開業前報道で同ビル10階にきたこぶしホール（120席）が設置されることを確認。ホール単独の初使用日・利用開始日は未確認。",
             "type": "opening",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.rokkatei.co.jp/recruitment/outline/history/",
+              "https://hre-net.com/jinbutsu/tanshin/15584/"
+            ],
+            "eventCode": "other",
+            "date": "2015-07-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
           {
-            "text": "きたこぶしホール120席。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "2015年7月4日の開業前報道にも10階のきたこぶしホール（120席）の記載がある。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "きたこぶしホール（10階）：可動席・椅子配置 120席（公式座席図に可動椅子120席と記載。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rokkatei.co.jp/hall/ticket/",
+              "https://www.rokkatei.co.jp/assets/pdf/007.pdf"
+            ],
+            "spaceName": "きたこぶしホール（10階）",
+            "value": 120,
+            "unit": "seats",
+            "capacityType": "movable_seats"
           }
         ],
         "otherFacts": [
           {
-            "text": "所在地：札幌市中央区北4条西6丁目3-3 六花亭札幌本店10階。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "きたこぶしホール（10階）：六花亭札幌本店内の10階ホール。6階のふきのとうホールとは別施設。",
+            "verification": "primary_confirmed",
+            "sources": []
           },
           {
-            "text": "6階のふきのとうホールとは別会場。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
-          },
-          {
-            "text": "ホール単独の利用開始日は未確認。",
-            "verification": "listed_waiting_recheck",
-            "sourceIndexes": []
+            "text": "施設状態：公式施設案内・チケット案内にきたこぶしホールの現行案内が掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rokkatei.co.jp/facilities/%E6%9C%AD%E5%B9%8C%E6%9C%AC%E5%BA%97-9/",
+              "https://www.rokkatei.co.jp/hall/ticket/"
+            ]
           }
         ],
-        "sourceNote": "既存のsourcesを参考資料として継承。各項目と個別URLの対応関係は未照合のため、項目別sourceIndexesは空欄。既存備考からの機械的な初期整理であり、原典確認済みを意味しない。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
       }
     },
     {
