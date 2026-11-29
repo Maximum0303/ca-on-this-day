@@ -1,0 +1,21 @@
+(function(){'use strict';
+const $=id=>document.getElementById(id),txt=v=>String(v??'').trim();
+const reviews={listed_waiting_recheck:'記載あり・再照合待ち',uninspected:'未点検'};
+const cats={hall:'ホール・会館',arena:'アリーナ・競技場',live_house:'ライブハウス',outdoor:'野外会場',temporary:'仮設会場',complex:'複合施設',other:'その他',unknown:'未分類'};
+const states={open:'現存・営業中（確認済み）',closed:'閉館・現存しない',temporary:'仮設会場',unknown:'状態未確定'};
+const types={opening:'開館・開業',closure:'閉館・解体',renovation:'改修・休館・再開',renaming:'名称・愛称・命名権',history:'沿革'};
+const verEl=$('va-version');if(verEl&&window.MutationObserver){const mo=new MutationObserver(()=>{mo.disconnect();verEl.textContent=verEl.textContent.replace(/^画面 Ver\.[^／]+/,'画面 Ver.4.0.0');});mo.observe(verEl,{childList:true,subtree:true,characterData:true});}
+const el=(t,c,s)=>{let x=document.createElement(t);if(c)x.className=c;if(s!==undefined)x.textContent=s;return x;};
+const pair=(h,k,v)=>h.append(el('dt','',k),el('dd','',v));
+function list(id,a,empty){let h=$(id);h.replaceChildren();if(!Array.isArray(a)||!a.length){h.append(el('p','v400-empty',empty));return;}
+for(let x of a){let c=el('article','v400-fact');c.append(el('p','',typeof x==='string'?x:x.text||''));if(x.type)c.append(el('span','v400-type',types[x.type]||x.type));if(x.verification)c.append(el('span','v400-review',reviews[x.verification]||x.verification));h.append(c);}}
+async function init(){let p=$('va-facility-v400');if(!p)return;let id=new URLSearchParams(location.search).get('venue');if(!id){p.hidden=true;return;}
+try{let r=await fetch('ca-venue-master.json',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);let m=await r.json(),v=Array.isArray(m.entries)?m.entries.find(x=>x.id===id):null;if(!v)throw Error('会場IDが見つかりません');let f=v.facility;if(!f)throw Error('施設情報データがありません');
+$('v400-status').textContent=reviews[f.reviewStatus]||'確認状況未設定';
+$('v400-summary').textContent=f.reviewStatus==='uninspected'?'この会場の施設情報はまだ点検していません。既存の備考・出典は従来欄で確認できます。':'既存の会場備考から施設情報を整理した初期登録です。原典との項目別再照合は今後の点検対象です。';
+let b=$('v400-basic');b.replaceChildren();pair(b,'施設区分',cats[f.category]||'未分類');pair(b,'施設状態',states[f.operatingStatus]||'状態未確定');pair(b,'施設情報の確認状況',reviews[f.reviewStatus]||'未設定');pair(b,'施設区分の確認状況',f.categoryVerification==='uninspected'?'未点検':'未設定');pair(b,'施設状態の確認状況',f.operatingStatusVerification==='uninspected'?'未点検':'未設定');
+let a=$('v400-address');a.replaceChildren();if(f.address)a.append(el('p','',f.address.value),el('span','v400-review',(f.address.label||'所在地')+' ／ '+(reviews[f.address.verification]||f.address.verification)));else a.append(el('p','v400-empty',f.reviewStatus==='uninspected'?'未点検':'所在地の記載なし'));
+list('v400-timeline',f.timeline,'沿革情報は未登録です。');list('v400-capacity',f.capacity,'客席・収容情報は未登録です。');list('v400-other',f.otherFacts,'その他の施設情報はありません。');$('v400-source-note').textContent=txt(f.sourceNote);
+}catch(e){$('v400-status').textContent='読込エラー';$('v400-summary').textContent='施設情報を表示できませんでした：'+e.message;}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
