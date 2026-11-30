@@ -4297,16 +4297,99 @@
       "verification": "confirmed",
       "note": "所在地：盛岡市盛岡駅西通2-9-1（盛岡駅西口、マリオス内）。全国公立文化施設協会では1998年4月1日開館。運営者案内の大ホールは固定1,510席、車いす席6席（計1,516席）。小ホールは別室で固定350席、車いす席6席。地図上の施設代表位置（概略）：北緯39.70116、東経141.13360（Mapcarta掲載位置、地図画像未取得）。建物内の客席・入口の厳密な位置ではない。岩手県民会館とは別施設。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：39.70116, 141.1336。\n判定：画像上の位置関係は確認したが、施設建物との最終同定または代表点の採否は未判断。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岩手県盛岡市盛岡駅西通二丁目9番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.mfca.jp/shiminbunka/top/information",
+            "https://www.city.morioka.iwate.jp/geijutubunka/facilities/2000260.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【建物完成】1997年10月23日：施設運営者公式の施設沿革に完成年月日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mfca.jp/shiminbunka/top/information"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1997-10-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1998年4月1日：施設運営者公式の施設沿革に開館年月日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mfca.jp/shiminbunka/top/information",
+              "https://www.zenkoubun.jp/search/hall_0030121.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,510席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mfca.jp/shiminbunka/guidance"
+            ],
+            "spaceName": "大ホール",
+            "value": 1510,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車椅子席6席。固定席1,510席とは別に案内されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mfca.jp/shiminbunka/guidance"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "盛岡市民文化ホールはマリオス内に所在するが、運営者FAQはビルの愛称「マリオス」ではなく「盛岡市民文化ホール」と表記するよう案内している。マリオスをホールの別名・旧称として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mfca.jp/faq.html",
+              "https://www.mfca.jp/shiminbunka/top/information"
+            ]
+          },
+          {
+            "text": "2026年10月5日更新の盛岡市公式ネーミングライツ一覧では、盛岡市民文化ホールが2026年10月1日～12月25日の募集対象として掲載されている。2026年11月30日時点では募集期間中。今回確認した資料から契約成立・愛称使用開始は確認できないため、正式名称・愛称は変更しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/shisei/zaisei/naming_rights/1010823.html",
+              "https://www.city.morioka.iwate.jp/kanko_sports_bunka/geijutsu/shisaku/1049369.html"
+            ]
+          },
+          {
+            "text": "2026年に大ホール内・小ホール内・搬入用エレベーターの更新工事が案内されている。大ホール内エレベーターは4月～5月中旬、搬入用エレベーターは9月14日～12月20日（予定）。この案内は設備更新に関するもので、大ホール全体の休館・改修とは区別する。工事完了実績は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hellomorioka.jp/conv/facility/meeting/1327/"
+            ]
+          }
+        ],
+        "sourceNote": "岩手県 第3番・施設情報初回点検 Round 2（2026-11-30）。所在地・建物完成日・開館日・大ホール固定席数・車椅子席数は施設運営者公式資料で確認。ネーミングライツは盛岡市公式の2026年10月更新募集一覧を確認したが、契約成立・愛称使用開始は確認できない。マリオスは建物愛称でありホール名称ではないことを運営者FAQで確認。2026年のエレベーター更新は予定・案内情報として扱い、完了実績は未確認。"
       }
     },
     {
