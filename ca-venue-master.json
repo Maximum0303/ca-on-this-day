@@ -5425,16 +5425,72 @@
       "verification": "confirmed",
       "note": "所在地：横手市南町13-1。1968年6月1日開館（全国公立文化施設協会）。市の施設案内は928席（車いすスペース2人との記載）、協会は930席。両資料の数え方の差は未確認。新市民会館整備事業は2024年11月に一時中断。市は現施設を2028年4月1日から休館すると案内。代表位置（概略）：北緯39.30406、東経140.56844（DBpedia、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.304060, 140.568440の十字が横手市民会館本体の屋根上に位置することを確認。施設の建物代表位置として既存値を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "横手市南町13-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1005606.html"
+          ],
+          "note": "横手市公式施設案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1968年6月1日：全国公立文化施設協会の施設情報に開館日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050164.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【休館予定】2028年4月1日：横手市が同日から休館すると公表。新市民会館の建設までの間の休館予定であり、永久閉館とは扱わない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1013725.html"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2028-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール：928席（車いすスペース2席を含む）。公文協掲載値930席との相違があるため、市公式値を記録し、相違を保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1005606.html"
+            ],
+            "spaceName": "ホール",
+            "value": 928,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "席数相違：横手市公式は928席（車いすスペース2席）、全国公立文化施設協会は930席。対象時点・席数の算定範囲の違いは未解明。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.city.yokote.lg.jp/kurashi/1001140/1001242/1001248/1005606.html",
+              "https://www.zenkoubun.jp/search/hall_0050164.html"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。開館日は公文協情報、所在地・現行席数・2028-04-01休館予定は横手市公式。928/930席の差は未解決。"
       }
     },
     {
@@ -5457,16 +5513,108 @@
       "verification": "confirmed",
       "note": "ミルハスとは別施設。\n旧所在地：秋田市山王7丁目3-1（二次資料）。県議会資料によれば1980年4月30日竣工、6月28日開館。大ホール1,188席（1階884席、2階304席）、小ホール400席。2022年9月30日閉館（閉館記念公演の主催者資料）。市は2024年9月～2026年12月の解体工事を案内。完了日・跡地利用は未確認。旧施設の座標は北緯39.718555、東経140.097995（旧文化会館の避難所データを掲載した二次資料、暫定）。 地理院地図画像照合（2026-11-29）：全国最新写真（シームレス、撮影期間2024年4月〜5月）と時系列比較写真（2009年）を照合。座標39.718555, 140.097995の十字が、両時点の秋田市文化会館旧建物の屋根上に位置することを確認。2024年写真は市が案内する解体工事の開始前に撮影された画像であり、解体工事中・後の状態を示すものではない。旧施設の建物代表位置として既存座標を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "秋田市山王7-3-1",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+          ],
+          "note": "旧秋田市文化会館の所在地。後継施設とは別建物。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工・完成】1980年4月30日：秋田市の施設資料に竣工年月日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1980-04-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1980年6月28日：秋田市の施設資料に開館日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980-06-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】2022年9月30日：旧施設の閉館日。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2022-09-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】2024年度に解体工事着手、2026年12月完了目標。2026年11月30日時点で完了確認資料は未取得。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/034/860/dai8jitaikou-r8jissikeikaku.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2024",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,188席。小ホール：400席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1188,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：400席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/916/soan.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 400,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "解体工事は2026年12月完了目標として秋田市資料に記載。予定であり、完了実績は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/034/860/dai8jitaikou-r8jissikeikaku.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。竣工・開館・席数は秋田市資料。閉館日および解体の開始・完了時期は別管理。"
       }
     },
     {
@@ -5491,16 +5639,84 @@
       "verification": "confirmed",
       "note": "ミルハスとは別施設。 登録表記「秋田県民文化会館」はサイト管理者の判断に基づき同一施設として集計（2026-11-28）。別表記の一次資料による同一性確認は未実施。\n旧所在地：秋田市千秋明徳町2-52（二次資料）。県議会資料によれば1961年9月30日竣工、11月6日開館。大ホール1,839席（1階1,192席、2階647席）。2018年5月31日閉館（旧運営者告知）。2018年11月時点で解体工事中と報じられた。跡地に2022年6月1日、あきた芸術劇場ミルハスが開館。別建物として集計する。旧施設名の二次地図資料の座標：北緯39.71969、東経140.12186（暫定、歴史航空写真による旧建物範囲照合は未実施）。 地理院地図画像照合（2026-11-29）：全国最新写真（シームレス、撮影期間2024年4月〜5月）および時系列比較写真（2009年）を照合。現行座標39.719690, 140.121860の十字は、2009年写真で閉館前の秋田県民会館旧建物の屋根上に位置することを確認。2024年写真では同じ敷地に建つあきた芸術劇場ミルハスの建物が確認できるが、旧会館とミルハスは別建物として扱う。現行座標は旧会館の建物代表位置として維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "秋田市千秋明徳町2-52",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.akita.lg.jp/uploads/public/archive_0000019086_00/28.11.21%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88%E5%88%A5%E5%86%8A%EF%BC%89.pdf"
+          ],
+          "note": "旧秋田県民会館の所在地。後継のミルハスとは別建物。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工・完成】1961年9月30日：秋田県の委員会資料に竣工日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000019086_00/28.11.21%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88%E5%88%A5%E5%86%8A%EF%BC%89.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1961-09-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1961年11月6日：秋田県の委員会資料に開館日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000019086_00/28.11.21%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88%E5%88%A5%E5%86%8A%EF%BC%89.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1961-11-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】2018年5月31日：旧秋田県民会館の閉館日。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000000388_00/H21houkokusho.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2018-05-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,839席（1階1,192席、2階647席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000019086_00/28.11.21%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88%E5%88%A5%E5%86%8A%EF%BC%89.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1839,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "跡地にはあきた芸術劇場ミルハスが整備された。ミルハスは別建物・別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/about/"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。竣工・開館・客席数は秋田県資料。閉館日については旧施設の閉館記録を二次照合。"
       }
     },
     {
@@ -5523,16 +5739,111 @@
       "verification": "confirmed",
       "note": "所在地：湯沢市字沖鶴103番地1。1979年11月2日開館（全国公立文化施設協会）。2023年12月～2025年3月の大規模改修休館を経て2025年4月1日再開。市の改修後資料は大ホール1,200席、中ホール最大320席。協会掲載は大1,303席・中400席で、掲載時点や座席構成の差は未確認。2026年6月19日～2029年3月31日の愛称「秋田エプソンゆざわホール」。代表位置（概略）：北緯39.17328、東経140.48032（AreaNote GO、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.173280, 140.480320の十字が湯沢文化会館（現愛称：秋田エプソンゆざわホール）本体の屋根上に位置することを確認。建物代表位置として既存値を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "湯沢市字沖鶴103-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city-yuzawa.jp/site/y-bunka/"
+          ],
+          "note": "湯沢市公式施設案内。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1979年11月2日：全国公立文化施設協会の施設情報に開館日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050163.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修休館】2023年12月～2025年3月：大規模改修工事のため休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-yuzawa.jp/uploaded/attachment/33490.pdf",
+              "https://www.city-yuzawa.jp/uploaded/attachment/34579.pdf"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2023-12",
+            "datePrecision": "month",
+            "endDate": "2025-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【再開館】2025年4月1日：大規模改修後にリニューアルオープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-yuzawa.jp/uploaded/attachment/34579.pdf",
+              "https://www.city-yuzawa.jp/site/y-bunka/"
+            ],
+            "eventCode": "reopened",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2026年6月19日～2029年3月31日：愛称「秋田エプソンゆざわホール」。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-yuzawa.jp/soshiki/84/6192.html"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2026-06-19",
+            "datePrecision": "day",
+            "endDate": "2029-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：改修後1,200席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-yuzawa.jp/uploaded/attachment/33490.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1200,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：改修後最大320席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-yuzawa.jp/uploaded/attachment/33490.pdf"
+            ],
+            "spaceName": "中ホール",
+            "value": 320,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "改修前の公文協掲載値は大ホール1,303席・中ホール400席。改修後の湯沢市資料は大ホール1,200席・中ホール最大320席。改修前後の仕様差として併記し、同一時点の資料相違とは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050163.html",
+              "https://www.city-yuzawa.jp/uploaded/attachment/33490.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。開館日は公文協。改修休館・再開館・改修後席数・命名権期間は湯沢市資料。改修前後の席数を区別。"
       }
     },
     {
@@ -5554,16 +5865,68 @@
       "verification": "confirmed",
       "note": "所在地：能代市追分町4-26。1980年9月12日開館（全国公立文化施設協会）。運営者案内の客席数は1,181人（車いすスペース4、母子席5を含む）。2026年9月に市が冷暖房送風装置等改修の監理業務委託結果を公表。工期・休館日は未確認。代表位置（概略）：北緯40.20259、東経140.02805（AreaNote GO、二次資料）。 地理院地図画像照合（2026-11-29）：全国最新写真（シームレス、撮影期間2023年6月）で、座標40.202590, 140.028050の十字が能代市文化会館本体の屋根上に位置することを確認。建物代表位置として既存座標を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "能代市追分町4-26",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.shirakami.or.jp/~noshirobunka/bunka/hall/capacity.html"
+          ],
+          "note": "施設公式案内。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1980年9月12日：全国公立文化施設協会の施設情報に開館日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050166.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980-09-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,181人（固定席1,172席、母子席5席、車いす席4席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shirakami.or.jp/~noshirobunka/bunka/hall/capacity.html",
+              "https://www.city.noshiro.lg.jp/up/files/www/city/kyoiku-iinkai/shi-kyoiku/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E3%80%80%E8%83%BD%E4%BB%A3%E5%B8%82%E3%81%AE%E6%95%99%E8%82%B2%EF%BC%88%E4%B8%A1%E9%9D%A2%E5%8D%B0%E5%88%B7%E7%94%A8%EF%BC%89.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1181,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：400人（全席移動席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shirakami.or.jp/~noshirobunka/bunka/hall/capacity.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 400,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2026年9月時点で空調送風機更新の設計監理に関する市の動きがあるが、工事実施・休館日程は未確認。",
+            "verification": "unconfirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。開館日は公文協、所在地・座席内訳は施設公式および能代市資料。"
       }
     },
     {
@@ -5584,16 +5947,82 @@
       "verification": "confirmed",
       "note": "所在地：大館市字桜町南45-1。1982年6月27日開館（全国公立文化施設協会）。大ホール1,206席、中ホール416席（同協会）。2019年に北鹿が命名権パートナーに決定、愛称「ほくしか鹿鳴ホール」。現契約期間は2025年4月1日～2028年3月31日。代表位置（概略）：北緯40.26843、東経140.56642（AreaNote GO、二次資料）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：40.26843, 140.56642。\n判定：画像上の位置関係は確認したが、施設建物との最終同定または代表点の採否は未判断。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大館市字桜町南45-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0050168.html"
+          ],
+          "note": "全国公立文化施設協会の施設情報。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1982年6月27日：全国公立文化施設協会の施設情報に開館日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050168.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-06-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2025年4月1日～2028年3月31日：愛称「ほくしか鹿鳴ホール」を継続使用。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.odate.lg.jp/uploads/public/pages_0000011738_00/%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E9%80%A3%E7%B5%A1%E4%BA%8B%E9%A0%85.pdf"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,206席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050168.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1206,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：416席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050168.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 416,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "全国公立文化施設協会の現行掲載値は大ホール1,206席・中ホール416席。別の演奏年鑑等には異なる席数が掲載されており、資料の時点・改修前後を含む差異の解消は保留。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050168.html"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。開館日・住所・現行公文協掲載席数を確認。命名権期間は大館市公式資料。"
       }
     },
     {
@@ -5617,16 +6046,83 @@
       "verification": "confirmed",
       "note": "所在地：秋田市八橋運動公園1-12。1968年10月開設（県監査報告書の公開テキスト）。国立国会図書館レファレンス協同DBが紹介する当時の新聞には10月8日の落成式予定が記載されるが、実施日・開館日原典は未確認。大体育場約3,500人（運営者案内）。同じ公園内の新県立体育館は2028年10月開業予定と報道。現施設と新施設、秋田市立体育館（CNAアリーナ★あきた）は区別する。代表位置（概略）：北緯39.71944、東経140.09389（建築資料サイト、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.719440, 140.093890の十字が秋田県立体育館本体の屋根上に位置することを確認。秋田県公共施設カルテの39.7200051102456, 140.09393176978517は約63m北側の緑地付近で、建物屋根上ではないことを比較画像で確認。建物代表位置として現行値を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "秋田市八橋運動公園1-12",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.akita.lg.jp/uploads/public/archive_0000000388_00/%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B4%E5%BA%A6%E5%8C%85%E6%8B%AC%E5%A4%96%E9%83%A8%E7%9B%A3%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+          ],
+          "note": "秋田県立体育館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開設】1968年10月：秋田県資料に開設年月を記載。日付は月までの精度。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000000388_00/%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B4%E5%BA%A6%E5%8C%85%E6%8B%AC%E5%A4%96%E9%83%A8%E7%9B%A3%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000079542_00/241126%E5%AE%9F%E6%96%BD%E6%96%B9%E9%87%9D%E7%AD%89%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E5%8F%82%E8%80%832_%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E4%BD%93%E9%A4%A8%E5%88%A9%E7%94%A8%E5%AE%9F%E7%B8%BE.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【後継施設整備予定】新県立体育館は2028年10月供用開始予定。現体育館の解体時期は未定と施工計画に記載。現施設の閉館日・解体完了日は未確認。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimz.co.jp/construction/ShinAkitaKenritsuTaiikukan/sekou.html"
+            ],
+            "eventCode": "other",
+            "date": "2028-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大体育場：固定観客席2,368席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000079542_00/241126%E5%AE%9F%E6%96%BD%E6%96%B9%E9%87%9D%E7%AD%89%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E5%8F%82%E8%80%832_%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E4%BD%93%E9%A4%A8%E5%88%A9%E7%94%A8%E5%AE%9F%E7%B8%BE.pdf"
+            ],
+            "spaceName": "大体育場",
+            "value": 2368,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大体育場：約3,500人（収容人数としての運営者案内。固定席数とは別の指標）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.akisouko.com/ken_tai/outline.html"
+            ],
+            "spaceName": "大体育場",
+            "value": 3500,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "新体育館の開館は2028年10月予定。施工計画では現体育館の解体時期は未定。新施設の予定を現施設の閉館日とみなさない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimz.co.jp/construction/ShinAkitaKenritsuTaiikukan/sekou.html"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。開設年月は県資料、固定席数は県資料、約3,500人は運営者案内。新体育館の予定と現施設の閉館・解体実績を区別。"
       }
     },
     {
@@ -5650,16 +6146,98 @@
       "verification": "confirmed",
       "note": "所在地：秋田市山王中島町1-2。施設愛称は「みらいあ」。前身施設は1950年8月1日開設（県資料公開テキスト）、現所在地に1980年4月移転。現建物1980年3月25日竣工、4月25日開館（運営者・全国公立文化施設協会）。子ども劇場の愛称は「けやきシアター」。運営者は778席、協会は782席と掲載。登録公演の室名を一律に断定しない。代表位置（暫定）：北緯39.717876、東経140.092512（イベント会場お天気ナビ、二次資料）。 地理院地図画像照合（2026-11-29）：現行座標39.717876, 140.092512の十字が施設建物の屋根上に位置することを確認。秋田県公共施設カルテ（令和6年4月1日現在）の掲載座標39.71844629754917, 140.09454425483202も追加で航空写真照合したところ、十字は幹線道路南側の駐車場・道路沿いの敷地付近に位置し、施設建物本体には重ならないことを確認。県カルテ座標は施設建物の代表位置として不採用とし、現行値を維持する。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "秋田市山王中島町1-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.akita.lg.jp/uploads/public/archive_0000065703_00/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%EF%BC%96%E6%9C%88%E8%AD%B0%E4%BC%9A%EF%BC%89%E4%BA%88%E7%AE%97%E5%8F%8A%E3%81%B3%E4%BB%98%E8%A8%97%E8%AD%B0%E6%A1%88%E5%AF%A9%E6%9F%BB%E9%96%A2%E4%BF%82%E8%B3%87%E6%96%99%EF%BC%88%EF%BC%96%E6%9C%88%EF%BC%92%E6%97%A5%E9%85%8D%E5%B8%83%E5%88%86%EF%BC%89.pdf"
+          ],
+          "note": "秋田県児童会館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【前身施設開設】1950年8月1日：秋田県資料に児童会館の開設日を記載。現所在地の現建物の開館日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000065703_00/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%EF%BC%96%E6%9C%88%E8%AD%B0%E4%BC%9A%EF%BC%89%E4%BA%88%E7%AE%97%E5%8F%8A%E3%81%B3%E4%BB%98%E8%A8%97%E8%AD%B0%E6%A1%88%E5%AF%A9%E6%9F%BB%E9%96%A2%E4%BF%82%E8%B3%87%E6%96%99%EF%BC%88%EF%BC%96%E6%9C%88%EF%BC%92%E6%97%A5%E9%85%8D%E5%B8%83%E5%88%86%EF%BC%89.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1950-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【現所在地への移転】1980年4月：秋田県資料に現所在地への移転年月を記載。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.akita.lg.jp/uploads/public/archive_0000065703_00/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%EF%BC%96%E6%9C%88%E8%AD%B0%E4%BC%9A%EF%BC%89%E4%BA%88%E7%AE%97%E5%8F%8A%E3%81%B3%E4%BB%98%E8%A8%97%E8%AD%B0%E6%A1%88%E5%AF%A9%E6%9F%BB%E9%96%A2%E4%BF%82%E8%B3%87%E6%96%99%EF%BC%88%EF%BC%96%E6%9C%88%EF%BC%92%E6%97%A5%E9%85%8D%E5%B8%83%E5%88%86%EF%BC%89.pdf"
+            ],
+            "eventCode": "relocated",
+            "date": "1980-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【現建物竣工】1980年3月：施設公式概要に竣工年月を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akita-jidoukaikan.com/overview/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1980-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【現施設開館】1980年4月25日：全国公立文化施設協会の施設情報に開館日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0050177.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980-04-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "けやきシアター：778席（車いす用スペース4席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akita-jidoukaikan.com/overview/"
+            ],
+            "spaceName": "けやきシアター",
+            "value": 778,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "全国公立文化施設協会は子ども劇場（けやきシアター）を782席と掲載。施設公式は778席（車いす用スペース4席）。席数の算定差は未解決のため両値を記録。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://akita-jidoukaikan.com/overview/",
+              "https://www.zenkoubun.jp/search/hall_0050177.html"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。前身の1950年開設、1980年移転、現建物竣工・開館を分けて記録。778/782席の差は保留。"
       }
     },
     {
@@ -5683,16 +6261,59 @@
       "verification": "confirmed",
       "note": "所在地：秋田市大町2丁目2-3、ホテルパールシティ秋田竿燈大通り地下1階（イープラス掲載。建物の名称変遷は未確認）。二次資料によれば1999年10月にRocker’s Cafe SWINDLEとして開業、2002年12月にClub SWINDLEにリニューアル。公式サイトには2004年10月の公演予定表が残る。定員は二次資料で300～350人（立見）、現行公式定員は未確認。座標は所在地と整合する資料を確認できず保留。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：39.7183, 140.1281（秋田 Club SWINDLE 座標；ホテル建物内ライブハウスの建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "秋田市大町2-2-3 ホテルパールシティ秋田竿燈大通りB1",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://schedule.enjoy-live.net/schedule.php?hall_id=351",
+            "https://t.pia.jp/feature/music/livehouse/hokkaido-tohoku.jsp"
+          ],
+          "note": "ライブハウス情報・チケットぴあ掲載情報で確認。公式運営者の現行住所表記は未照合。"
+        },
+        "timeline": [
+          {
+            "text": "【開業・改称】1999年10月にRocker's Cafe SWINDLEとして開業、2002年12月にClub SWINDLEへ名称変更したとの二次資料記載。公式沿革資料は未確認。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://yadokoi.com/akita-club-swindle/"
+            ],
+            "eventCode": "renamed",
+            "date": "2002-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング：300～350人との会場情報。公式運営者の最大定員資料は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://schedule.enjoy-live.net/schedule.php?hall_id=351"
+            ],
+            "spaceName": "ライブフロア",
+            "value": 350,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "開業・改称の経緯は二次資料のみ。Rocker's Cafe SWINDLEの開業日・Club SWINDLEへの改称日を示す公式沿革は未取得。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://yadokoi.com/akita-club-swindle/"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。住所・定員・沿革は二次資料を中心に確認。公式運営者による定員・開業沿革の確認は未了。"
       }
     },
     {
@@ -5712,16 +6333,99 @@
       "verification": "confirmed",
       "note": "所在地：秋田市千秋明徳町2-52。2022年6月1日開館。旧秋田県民会館の跡地に、旧秋田市文化会館と旧県民会館の機能を継承する施設として整備。両旧施設とは別建物として扱う。大ホール2,007席（1階1,380席・2階627席）、車いす常時2席、多目的室6席（運営者の表記）。中ホール800席は別室。建物代表位置（概略）：北緯39.719388、東経140.121435（NAVITIME、二次地図）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：39.719388, 140.121435。\n判定：画像上の位置関係は確認したが、施設建物との最終同定または代表点の採否は未判断。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "秋田市千秋明徳町2-52",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://akiat.jp/about/"
+          ],
+          "note": "あきた芸術劇場ミルハスの所在地。旧秋田県民会館と同じ所在地表記だが別建物。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】2022年6月1日：施設公式概要に開館日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/about/",
+              "https://akiat.jp/assets/files/millehas_userguide_20240401.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "2022-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館記念式典】2022年6月5日：施設利用案内に記載。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/assets/files/millehas_userguide_20240401.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2022-06-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【グランドオープン】2022年9月23日：施設利用案内に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/assets/files/millehas_userguide_20240401.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2022-09-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一般利用開始】大・中・小ホールは2022年9月26日から一般利用開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/assets/files/millehas_userguide_20240401.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "2022-09-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：2,007席（1階1,380席、2階627席）。車いす席は常時2席、最大36席設置可能。多目的室6席は通常客席と区別。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/venue/mainhall/",
+              "https://akiat.jp/about/"
+            ],
+            "spaceName": "大ホール",
+            "value": 2007,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧秋田県民会館・旧秋田市文化会館の機能を引き継ぐ新施設として整備されたが、両旧施設とは別建物・別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akiat.jp/about/"
+            ]
+          }
+        ],
+        "sourceNote": "秋田県#5 施設情報初回点検（2026-11-30）。施設公式の概要・利用案内・大ホール案内で開館、グランドオープン、一般利用開始、客席数を確認。"
       }
     },
     {
