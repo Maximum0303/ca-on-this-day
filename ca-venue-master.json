@@ -9471,16 +9471,77 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1982年6月17日開館。市公式沿革に黒磯市文化会館落成の記載あり。現自治体は那須塩原市、現施設名は黒磯文化会館（大正堂くろいそみるひぃホール）。 公演の個別原典確認を意味しない。\n1982年6月17日開館。所在地：那須塩原市上厚崎490番地。大ホール1,456席（車いす6席分含む）、小ホール404席（車いす4席分含む）。愛称大正堂くろいそみるひぃホール、正式名称黒磯文化会館、株式会社大正堂との契約2022年6月23日～2027年6月22日。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.9519618, 140.0323987（黒磯文化会館 MapFan位置；黒磯文化会館本体の屋根上（建物代表位置））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "栃木県那須塩原市上厚崎490番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.nasushiobara.tochigi.jp/shisetsuannai_shisetsuyoyaku/kominkan_bunka_shogaigakushushisetsu/bunkakaikan/7173.html"
+          ],
+          "note": "那須塩原市公式施設案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【落成・開館】1982年。那須塩原市の市史年表は1982年に黒磯市文化会館が落成したと記録。全国公立文化施設協会の施設情報は開館日を1982年6月17日と記載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/kikakuseisakuka/shiprofile/1/3261.html",
+              "https://www.zenkoubun.jp/search/hall_0090282.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-06-17",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,456席（車椅子席6席分を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nasushiobara.tochigi.jp/shisetsuannai_shisetsuyoyaku/kominkan_bunka_shogaigakushushisetsu/bunkakaikan/7173.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1456,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：404席（車椅子席4席分を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nasushiobara.tochigi.jp/shisetsuannai_shisetsuyoyaku/kominkan_bunka_shogaigakushushisetsu/bunkakaikan/7173.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 404,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行の愛称（市公式案内上の正式な愛称表記）は「大正堂くろいそみるひぃホール」。ネーミングライツパートナーは株式会社大正堂、契約期間は2022年6月23日から2027年6月22日まで。施設の正式名称は黒磯文化会館。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nasushiobara.tochigi.jp/shisetsuannai_shisetsuyoyaku/kominkan_bunka_shogaigakushushisetsu/bunkakaikan/7173.html"
+            ]
+          },
+          {
+            "text": "CHAGE and ASKA公式HISTORYは1987年7月5日の公演会場を「黒磯市文化会館」と記載。現在の那須塩原市黒磯文化会館の旧自治体時代の名称と整合する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 2。那須塩原市公式施設案内で所在地・大小ホール席数・現行愛称と命名権契約期間を確認。那須塩原市公式市史年表で1982年の黒磯市文化会館落成を確認し、全国公立文化施設協会の施設情報で1982年6月17日開館を確認。C&A公式HISTORYは1987年7月5日の会場を「黒磯市文化会館」と記録。"
       }
     },
     {
@@ -9498,7 +9559,7 @@
       "verification": "confirmed",
       "note": "【従前の備考】具体的な公演場所未確認 市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：日光市の観光公式で高原の所在地を確認。公演時の具体的な敷地・特設舞台は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：C&A公式HISTORYの1988年11月19日日光霧降高原表記と観光公式の所在地が整合。登録名の高原単位に限定し、具体的舞台は未確認。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。\n高原の地域：日光市所野。公演地点の住所ではない。C&A公式HISTORYに1988年11月19日の日光霧降高原の記載。高原内の使用施設・ステージは未特定。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -9506,8 +9567,23 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "CHAGE and ASKA公式HISTORYは1988年11月19日のCONCERT TOUR'88の会場を「日光霧降高原」と記載。高原地域の公演地表記は確認できるが、具体的な敷地・建物・仮設ステージは特定できていない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "日光市公式案内によると、現在の「霧降高原キスゲ平園地」は、2010年8月31日に営業終了した霧降高原リフト跡地の整備後、2013年4月1日にオープンした施設。ただし、1988年の公演地点が現在のキスゲ平園地と同一であることを示す資料は確認できていないため、同一施設の沿革としては扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nikko.lg.jp/kanko_bunka_sports/activity/1/1/6186.html"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 2。C&A公式HISTORYで1988年11月19日の「日光霧降高原」公演表記を確認。日光市公式案内で現行の霧降高原キスゲ平園地の2013年4月1日開園と旧リフトの2010年8月31日営業終了を確認。ただし公演地点とキスゲ平園地の同一性は未確認。住所・施設カテゴリ・具体的な公演場所・収容人数は確定しない。"
       }
     },
     {
@@ -9529,16 +9605,92 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1991年10月開館。宇都宮市の栃木県総合文化センター内メインホール。サブホールとは区別。 公演の個別原典確認を意味しない。\n1991年10月8日開館。所在地：宇都宮市本町1-8。メインホール1,604席、オーケストラピット使用時138席減。2018年から大規模改修、2020年4月1日全館リニューアルオープン（音響設備工事担当会社の報告）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.563406, 139.882615（栃木県総合文化センター位置候補；栃木県総合文化センター本体の屋根上（建物代表位置））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "栃木県宇都宮市本町1-8",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.tmf.or.jp/facility/sobun",
+            "https://www.sobun-tochigi.jp/mainhall.html"
+          ],
+          "note": "管理運営団体および施設公式案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1991年10月8日。公益財団法人とちぎ未来づくり財団の施設案内にオープン日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tmf.or.jp/facility/sobun"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991-10-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】2018年10月から2020年1月まで大規模改修工事を実施。メインホールは客席座面の張り替え等を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sobun-tochigi.jp/files/pdf/renewal_construction.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2018-10",
+            "datePrecision": "month",
+            "endDate": "2020-01",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【全館リニューアルオープン】2020年4月1日。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sobun-tochigi.jp/files/pdf/renewal_construction.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2020-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホール：1,604席。オーケストラピット使用時は138席減。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sobun-tochigi.jp/mainhall.html"
+            ],
+            "spaceName": "メインホール",
+            "value": 1604,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "メインホールは大ホール相当の主舞台・袖舞台を備え、舞台間口18m、奥行20m、高さ9.5m。楽屋は9室。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sobun-tochigi.jp/mainhall.html"
+            ]
+          },
+          {
+            "text": "ASKA CONCERT TOUR 2026-2027 “Lock-on”は2026年9月26日にメインホールで開催。施設公式イベントページに日時・会場の記載あり。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sobun-tochigi.jp/6916.html"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 2。管理運営団体の施設案内で1991年10月8日オープン、所在地を確認。施設公式案内でメインホール1,604席・舞台寸法・楽屋数を確認。県民文化課の大規模改修資料で2018年10月～2020年1月の工事および2020年4月1日の全館リニューアルオープンを確認。2026年9月26日のASKA公演は施設公式イベントページで確認。"
       }
     },
     {
@@ -9558,16 +9710,55 @@
       "verification": "confirmed",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：県観光情報で大谷石の蔵を利用したカフェ・ライブ会場を確認。開業・営業終了時期の運営者資料は未確認。暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：宇都宮まちづくり推進機構の大谷石蔵マップで2009年開業、吉野町1-7-10、悠日カフェを含む施設と確認。2013年10月の出演者告知に同カフェでのライブ記載。開業月日・営業終了日は未確定。 公演の個別原典確認を意味しない。\n悠日カフェを含む複合施設は2009年開業（二次資料、カフェ単独の開業月日は未確認）。所在地：宇都宮市吉野1-7-10。戦後の政府米保管庫だった大谷石蔵を活用したカフェ・ギャラリー等の複合施設。ライブ開催にも利用。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.54525, 139.871922（悠日カフェ位置候補；悠日カフェの店舗・イベントスペースとみられる建物の屋根上）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "complex",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "secondary_confirmed",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "address": {
+          "value": "栃木県宇都宮市吉野1-7-10",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.machidukuri.org/oya/area/103",
+            "https://www.tochigiji.or.jp/spot/s6889/"
+          ],
+          "note": "宇都宮まちづくり推進機構および栃木県観光物産協会の案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開業】悠日を構成するギャラリー悠日・悠日カフェ等の複合施設は2009年にオープン。カフェ単独の開業日・開業月は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.machidukuri.org/oya/area/103"
+            ],
+            "eventCode": "public_opening",
+            "date": "2009",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "昭和戦後の政府米保管庫として使われた大谷石蔵を活用した複合施設。ギャラリー悠日（展示）、悠日カフェ、蕎麦と銘酒 饗庭（飲食）で構成され、音楽ライブにも利用される。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.machidukuri.org/oya/area/103",
+              "https://www.tochigiji.or.jp/spot/s6889/"
+            ]
+          },
+          {
+            "text": "栃木県観光物産協会の施設案内にはカフェ・飲食部門の営業時間と所在地が掲載されているが、2026年時点の営業継続を直接確認できる運営者の最新告知は未確認。営業状態は確定しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.tochigiji.or.jp/spot/s6889/"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 2。宇都宮まちづくり推進機構の大谷石蔵マップで、複合施設「悠日」が2009年にオープンしたこと、戦後の政府米保管庫だった大谷石蔵の活用、住所、ギャラリー・カフェ等の構成を確認。栃木県観光物産協会の案内でライブ利用・所在地・掲載営業時間を確認。カフェ単独の開業日、客席数、2026年時点の営業状態は未確認。"
       }
     },
     {
@@ -9591,16 +9782,74 @@
       "verification": "confirmed",
       "note": "登録表記「HEAVEN'S ROCK 宇都宮」は管理者判断により同一施設として集計（2026-11-28）。別表記の原典確認は未実施。 VJ-2明記の3記録と同じ会場と推定し、2024-05-12の略記1件をVJ-2に分類。VJ-4は別施設であり、当該公演の原典確認は未実施。\n所在地：宇都宮市宮園町5-33 東武宇都宮西口ビルB1F。VJ-4は宮園町4-1の別店舗。2026年7月20日公式発表ではVJ-4は2026年12月20日閉店予定、VJ-2は営業継続。公式施設一覧ではVJ-2とVJ-4は住所・電話番号が異なる別会場。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.559123, 139.879854（HEAVEN'S ROCK 宇都宮 VJ-2 位置候補；入居ビルとみられる建物の屋根上（地下ライブハウスの建物代表位置候補））。\n判定：保留。画像上の位置関係に問題または施設建物との同定未了があり、座標は採用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "栃木県宇都宮市宮園町5-33 東武宇都宮西口ビルB1F",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.heavensrock.com/utsunomiya/access/"
+          ],
+          "note": "VJ-2公式アクセス案内に記載。VJ-4（宮園町4-1）とは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "【前身店舗の開業】2000年6月、「宇都宮VOGUE」としてオープン。店舗責任者へのインタビュー記事に記載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://app.eggs.mu/community/article/74y8d7y841h"
+            ],
+            "eventCode": "public_opening",
+            "date": "2000-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改称】2005年ごろ、「宇都宮VOGUE」から「HEAVEN'S ROCK 宇都宮 VJ-2」に改称。店舗責任者へのインタビュー記事が、改称後20年と説明。改称月日は未確認。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://app.eggs.mu/community/article/74y8d7y841h"
+            ],
+            "eventCode": "renamed",
+            "date": "2005",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "公式ABOUTページにコインロッカー60個の記載あり。公演によりクロークを設ける場合がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heavensrock.com/utsunomiya/about"
+            ]
+          },
+          {
+            "text": "Chageの公式「ずっと細道」スケジュールに、2025年8月3日の会場として「宇都宮HEAVEN'S ROCK UTSUNOMIYA VJ-2」を掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chage.jp/hosomichi/schedule/archive.php"
+            ]
+          },
+          {
+            "text": "公式サイトでVJ-2の2026年公演スケジュールを掲載。VJ-2は営業を継続している。2026年7月20日のVJ-4閉店告知でもVJ-2は営業継続と明記されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heavensrock.com/utsunomiya",
+              "https://www.heavensrock.com/news/20260720/8699/"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 2。HEAVEN'S ROCK公式アクセス・ABOUTでVJ-2の所在地、ロッカー60個、現行運営情報を確認。店舗責任者インタビューで前身の宇都宮VOGUEが2000年6月に開業し、2005年ごろにHEAVEN'S ROCKへ改称した経緯を確認。Chage公式スケジュールで2025年8月3日のVJ-2公演を確認。客席数・改称月日・建物の竣工年は未確認。"
       }
     },
     {
