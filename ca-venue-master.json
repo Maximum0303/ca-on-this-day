@@ -6811,16 +6811,91 @@
       "verification": "confirmed",
       "note": "対象は1984〜1989年。2004年開館の希望ホールとは別。\n運営者の建設経過によれば1962年5月12日から2004年2月29日までの旧施設で、2004年5月に解体工事完了。新会館の音響設計担当者による報告では旧会館1,100席。新会館は別敷地に建設され、2004年7月3日に希望ホールとして開館。旧施設の番地・座標・跡地利用は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "【開館・開業】1962年5月12日：希望ホール公式の建設経過に、旧市民会館の使用期間開始日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kibou-hall.sakata.yamagata.jp/about/overview/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1962-05-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】2004年2月29日：酒田市の年表に「さようなら・ありがとう市民会館コンサート」と旧市民会館の閉館を記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakata.lg.jp/shisei/syokai/sakatashinonenpyou.files/H16-H17.pdf",
+              "https://kibou-hall.sakata.yamagata.jp/about/overview/"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2004-02-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体着工】2004年3月1日：酒田市の年表に旧市民会館の解体工事開始を記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakata.lg.jp/shisei/syokai/sakatashinonenpyou.files/H16-H17.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2004-03-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体完了】2004年5月：希望ホール公式の建設経過に旧市民会館の解体工事完成を記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kibou-hall.sakata.yamagata.jp/about/overview/"
+            ],
+            "eventCode": "other",
+            "date": "2004-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧市民会館：1,100席。新しい希望ホールの音響設計を担当した永田音響設計の記事が、旧市民会館を1,100席と記載。席種・座席内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0408.html"
+            ],
+            "spaceName": "旧市民会館",
+            "value": 1100,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "新しい酒田市民会館「希望ホール」は旧市民会館とは別敷地に建設され、2004年7月3日に開館。旧施設の所在地・跡地利用・建物代表位置は今回確認できていないため、現行の希望ホールの住所・座標を流用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kibou-hall.sakata.yamagata.jp/about/overview/",
+              "https://www.nagata.co.jp/news/news0408.html"
+            ]
+          }
+        ],
+        "sourceNote": "山形県#6 Round 1（2026-11-30）。旧市民会館の開館・閉館・解体時期は希望ホール公式沿革と酒田市年表、1,100席は新会館の音響設計者による記事で確認。旧施設住所・跡地利用・座標は未確認。"
       }
     },
     {
@@ -6848,16 +6923,117 @@
       "verification": "secondary",
       "note": "旧施設。2019年閉館。やまぎん県民ホールとは別。\n旧所在地：山形市七日町3丁目1-23（二次資料）。県の沿革では1962年開館、山形アーカイブでは2019年11月末閉館。二次資料の大ホール定員は1,500席または1,503人で構成差は未確認。2013年4月1日に愛称「やまぎんホール」へ変更（当時の大学告知）。県の完成工事資料の公開テキストでは解体工期2022年6月～2023年10月。跡地には新山形市民会館を整備する計画（2026年9月の報道では2030年12月完成予定）。現在のやまぎん県民ホールとは別建物。旧建物の正確な代表位置は保留。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：38.255638, 140.3409034（山形アーカイブ写真位置 A；2007年航空写真で旧会館屋根上を確認（代表点候補））／38.2555748, 140.3409785（山形アーカイブ写真位置 B；2007年航空写真で旧会館屋根上を確認（代表点候補））。\n判定：候補位置は確認したが、単一座標の選択・最終採用は保留。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "conflict",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山形県山形市七日町3-1-23",
+          "label": "旧施設所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.jfm.or.jp/uploads/files/2019%E6%BC%94%E5%A5%8F%E5%B9%B4%E9%91%9111_%E3%83%9B%E3%83%BC%E3%83%ABWeb%E7%94%A8.pdf"
+          ],
+          "note": "2018年12月現在の全国都道府県別会館・ホール便覧に掲載された所在地。現行のやまぎん県民ホールとは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1962年：山形県公式の旧県民会館紹介ページは、昭和37年から令和元年まで57年間、県の文化・芸術のシンボルであったと記載。開館月日・竣工日までは確認できていない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamagata.jp/020077/bunkyo/bunka/shisetsu/kyuukenmin.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1962",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修・再開館】2006年4月：アスベスト除去・耐震補強工事および音響改修を実施し、4月にリニューアルオープン。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0605.html"
+            ],
+            "eventCode": "renovated",
+            "date": "2006-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】2019年：山形県公式ページは旧県民会館の活動期間を昭和37年から令和元年までと記載。最終営業日・閉館日の月日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamagata.jp/020077/bunkyo/bunka/shisetsu/kyuukenmin.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2019",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体完了】2023年10月：山形県の令和5年度完成工事資料に、旧山形県県民会館の解体工事が終了したと記載。工期は2022年6月～2023年10月。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamagata.jp/documents/19573/r5-kyukenminkaikan.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2023-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,496席。2018年12月現在の全国都道府県別会館・ホール便覧の掲載値。車椅子席4席は別記。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jfm.or.jp/uploads/files/2019%E6%BC%94%E5%A5%8F%E5%B9%B4%E9%91%9111_%E3%83%9B%E3%83%BC%E3%83%ABWeb%E7%94%A8.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1496,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車椅子席4席。固定席1,496席とは別記。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jfm.or.jp/uploads/files/2019%E6%BC%94%E5%A5%8F%E5%B9%B4%E9%91%9111_%E3%83%9B%E3%83%BC%E3%83%ABWeb%E7%94%A8.pdf"
+            ],
+            "spaceName": "大ホール（車椅子席）",
+            "value": 4,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "席数資料の表記差：永田音響設計の2006年記事は1,500席と記載。一方、2018年12月現在の全国都道府県別会館・ホール便覧は固定席1,496席と車椅子席4席を別記する。合計値は一致するが、各資料の集計範囲・座席区分の詳細は未確認。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0605.html",
+              "https://www.jfm.or.jp/uploads/files/2019%E6%BC%94%E5%A5%8F%E5%B9%B4%E9%91%9111_%E3%83%9B%E3%83%BC%E3%83%ABWeb%E7%94%A8.pdf"
+            ]
+          },
+          {
+            "text": "旧県民会館の意思を受け継ぐやまぎん県民ホール（山形県総合文化芸術館）は、山形駅西口の別建物で2020年5月に開館。両施設を同一施設・同一建物として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamagata.jp/020077/bunkyo/bunka/shisetsu/kyuukenmin.html",
+              "https://yamagata-bunka.jp/facility/"
+            ]
+          }
+        ],
+        "sourceNote": "山形県#6 Round 1（2026-11-30）。1962年～2019年の活動期間と2023年10月の解体完了は山形県公式資料。所在地・席数は2018年12月現在の業界便覧、2006年改修は音響設計者資料。開館日・閉館日の月日、座席表記の細部は未確認・資料差として保持。"
       }
     },
     {
@@ -6882,16 +7058,85 @@
       "verification": "confirmed",
       "note": "1971年開館の旧施設。建て替え後とは別扱い。\n旧所在地：鶴岡市馬場町11-60（市の改築設計説明会案内）。市の管理運営実施計画の公開テキストでは1971年5月開館、1,247席。2014年6月末までの予定で旧文化会館等を解体すると市が案内。新施設は旧会館等の敷地に整備され、全国公立文化施設協会では2018年3月18日開館。現在の荘銀タクト鶴岡とは別建物。旧施設の閉館日、解体実績の正確な完了日、旧建物代表位置は未確認。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：38.725545, 139.826657（2013年度航空写真で旧鶴岡市文化会館と確認した赤茶色の大屋根の概ね中心。航空写真上の建物代表点・暫定）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山形県鶴岡市馬場町11-60",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.tsuruoka.yamagata.jp/bunka/bunka/bunkakaikan/bunkakihonzitusisetu/jisshisekkei-setsume.html"
+          ],
+          "note": "鶴岡市の旧文化会館実施設計市民説明会案内に記載された所在地。現荘銀タクト鶴岡の所在地表記と重なるが、旧施設と新施設は別建物。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1971年5月：鶴岡市の管理運営実施計画に、旧文化会館（S46.5）として記載。開館日の月日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuruoka.lg.jp/bunka/bunka/bunkakaikan/bunkakanriuneizitusi/jisshikeikakusakutei.files/jisshikeikaku.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体着工】2014年1月：鶴岡市の事務事業点検・評価資料に、旧文化会館の解体工事期間を平成26年1月～6月と記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuruoka.lg.jp/kyoiku/school-education/kyoui-keikakunado/tenkenhyouka.files/H26houkokusyo.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2014-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体完了】2014年7月：鶴岡市の広報特集号に、旧文化会館及び旧青年センターの解体工事を同年7月に完了したと記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuruoka.lg.jp/bunka/bunka/bunkakaikan/bunkakaitaikaitikuko/koho-tokusyuugou.files/bunkakaikan-all.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2014-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧文化会館：1,247席。鶴岡市の管理運営実施計画に旧文化会館（昭和46年5月）として掲載。座席の内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuruoka.lg.jp/bunka/bunka/bunkakaikan/bunkakanriuneizitusi/jisshikeikakusakutei.files/jisshikeikaku.pdf"
+            ],
+            "spaceName": "旧文化会館",
+            "value": 1247,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "新文化会館は旧施設等の解体後、同じ敷地周辺に別建物として整備され、2017年8月に竣工、2018年3月18日にグランドオープンした。旧館と荘銀タクト鶴岡を同一建物として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuruoka.lg.jp/bunka/bunka/bunkakaikan/bunkakaitaikaitikuko/koho-tokusyuugou.files/bunkakaikan-all.pdf",
+              "https://www.city.tsuruoka.lg.jp/bunka/bunka/tact/index.html"
+            ]
+          }
+        ],
+        "sourceNote": "山形県#6 Round 1（2026-11-30）。旧文化会館の開館年月・1,247席は鶴岡市の管理運営実施計画、旧所在地は市公式案内、解体工期と完了時期は市の点検評価資料・広報特集号で確認。閉館日の月日は未確認。"
       }
     },
     {
@@ -6913,16 +7158,85 @@
       "verification": "confirmed",
       "note": "1973年開館。\n所在地：山形市香澄町2-9-45。1973年7月25日開館（全国公立文化施設協会）。大ホール1,202席、小ホール300人（移動席、市施設案内）。旧山形県県民会館跡地への移転建て替え事業を市が進めており、2026年9月の報道では新施設は2030年12月完成予定。新旧建物は別扱い。現施設の閉館日は未確認。代表位置（概略）：北緯38.24868、東経140.33291（指定避難所の二次地図資料、地図画像未照合）。\n地理院地図画像照合（2026-11-29）：表示位置38.248681, 140.332907は山形市民会館の建物屋根上に重なる。既存座標38.248680, 140.332910との差は約0.3m。市公式案内の所在地（山形市香澄町2-9-45）とも整合するため、既存座標を維持。画像上に撮影時期の表示は確認できず、撮影時期は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山形県山形市香澄町2-9-45",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/1008032/1005882.html",
+            "https://www.shanshanshan.jp/about"
+          ],
+          "note": "山形市公式施設案内および指定管理者公式案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工・完成】1973年7月：山形市民会館整備基本構想に竣工年として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/887/honpen-shiminkaikankihonkousou.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1973-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】1973年7月25日：指定管理者公式サイトに開館日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shanshanshan.jp/about"
+            ],
+            "eventCode": "public_opening",
+            "date": "1973-07-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,202席。山形市公式施設案内および指定管理者公式案内に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/1008032/1005882.html",
+              "https://www.shanshanshan.jp/about"
+            ],
+            "spaceName": "大ホール",
+            "value": 1202,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：300席（移動席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/1008032/1005882.html",
+              "https://www.shanshanshan.jp/about"
+            ],
+            "spaceName": "小ホール",
+            "value": 300,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "山形市は老朽化に伴い、旧山形県県民会館跡地への新市民会館整備を進めている。2026年8月27日の市長記者会見では工期を1年9か月延長し、竣工時期を2030年12月、開館は2031年度内を目指すと説明。現山形市民会館の閉館日・移転日・最終利用日は未確認であり、現時点で閉館予定日を設定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006793/1018749/1019434.html"
+            ]
+          }
+        ],
+        "sourceNote": "山形県#6 Round 1（2026-11-30）。所在地・運営状況・開館日・席数は山形市および指定管理者公式資料。新施設整備の最新工程は2026年8月27日市長記者会見。現施設の閉館日は未確認。"
       }
     },
     {
