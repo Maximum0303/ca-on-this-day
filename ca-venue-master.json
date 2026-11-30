@@ -7254,16 +7254,34 @@
       "verification": "confirmed",
       "note": "所在地：天童市鍬ノ町2丁目3番1号（わくわくランド全体の所在地、県子育て情報）。天童市観光物産協会によると道の駅天童温泉に隣接する広場内に野外ステージがある。広場の開設日・利用期間とステージの開設年月日は区別する。野外ステージ単独の開設日、収容人数、改修履歴、座標は未確認。道の駅や公園の代表座標は代用しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山形県天童市鍬ノ町二丁目3番1号（わくわくランド全体の所在地。野外ステージ単独の住所表示ではない）",
+          "label": "施設所在地（敷地全体）",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://kosodate.pref.yamagata.jp/odekake/wakuwakuland",
+            "https://www.city.tendo.yamagata.jp/tourism/event/mori-na.html"
+          ],
+          "note": "県の子育て応援サイトはわくわくランドの所在地として掲載。野外ステージ単独の住所・厳密な位置を示すものではない。既存の座標は変更しない。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "わくわくランド内に野外ステージが設置され、天童市の公式イベント案内で夏まつり・ダンスフェスティバル等の会場として継続利用を確認。ステージ単独の開設年月日・改修履歴は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tendo.yamagata.jp/tourism/event/event-summer_tendo.html",
+              "https://www.city.tendo.yamagata.jp/tourism/event/R7dansu.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "わくわくランド全体の住所と野外ステージの所在を区別。公式市資料でイベント利用・現行利用を確認したが、ステージ単独の開設日、収容人数、改修履歴は確認できていない。座標・既存会場情報は変更していない。"
       }
     },
     {
@@ -7289,16 +7307,73 @@
       "verification": "confirmed",
       "note": "旧県民会館とは別施設。\n所在地：山形市双葉町1-2-38。2020年5月開館（運営者施設ガイド）。大ホール2,001席（1階1,286席、2階329席、3階386席）。県の発表による現命名権契約は2025年4月1日～2030年3月31日。旧県民会館の愛称「やまぎんホール」とは区別する。施設代表位置（概略）：北緯38.248161、東経140.3252703（MapFan掲載座標、地図画像未照合）。\n地理院地図画像照合（2026-11-29）：表示位置38.248159, 140.325269は既存座標38.248161, 140.3252703と約0.25m差。表示されている航空写真は2007年10〜11月撮影で、現施設（2020年開館）の建設前にあたる。画像上は空地で、建物屋根との一致は確認できない。MapFan掲載の既存座標は変更せず、航空写真による建物代表点の確認は未完了として未判断。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒990-0828 山形県山形市双葉町1-2-38",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://yamagata-bunka.jp/facility/",
+            "https://yamagata-bunka.jp/access/"
+          ],
+          "note": "施設公式の所在地。旧山形県県民会館（旧やまぎんホール）とは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】2020年5月：施設公式案内に開館月の記載。日付は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamagata-bunka.jp/facility/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2020-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定客席2,001席（1階1,286席、2階329席、3階386席）。オーケストラピット使用時は1,829席。車椅子スペース6席は別記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamagata-bunka.jp/facility/hall.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2001,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車椅子スペース6席（通常客席2,001席とは別枠）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamagata-bunka.jp/facility/hall.html"
+            ],
+            "spaceName": "大ホール（車椅子スペース）",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：オーケストラピット使用時は1,829席（通常客席2,001席から1階席が減少する配置）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamagata-bunka.jp/facility/hall.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット使用時）",
+            "value": 1829,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設公式案内で2020年5月開館、所在地、大ホールの座席数を確認。開館日の特定日・施設の改修履歴等は未確認。旧山形県県民会館とは別施設として扱う。座標・既存会場情報は変更していない。"
       }
     },
     {
@@ -7320,16 +7395,46 @@
       "verification": "confirmed",
       "note": "所在地：山形市東原町4-19-10（イープラス）。イープラス掲載定員250人、別の二次資料は立見200～250人。現行の運営者公式定員は未確認。ライブハウス単独の開業年月日・店舗の沿革・施設代表座標は未確認。音楽店の創業日をライブ会場の開業日と混同しない。\n地理院地図画像照合（2026-11-29）：表示位置38.242307, 140.350218の十字は建物屋根上に重なる。GIP会場情報ページ内Google Maps埋込の地図中心座標38.242304, 140.350234とは約1.4m差。GIP掲載住所（山形市東原町4-19-10）と照合し、38.242304, 140.350234を建物代表位置の座標候補とする。埋込地図の中心座標であり、厳密な代表点とは限らないため、最終採用前の候補として記録。画像上に撮影時期の表示は確認できず、撮影時期は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "conflict",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山形県山形市東原町4-19-10",
+          "label": "所在地（会場案内掲載）",
+          "verification": "source_discrepancy",
+          "sources": [
+            "https://eplus.jp/sf/venue/9900060",
+            "https://www.ragnet.co.jp/yamagata-live-house"
+          ],
+          "note": "イープラスは東原町4-19-10、RAGNETはあこや町2-2-2と掲載し、住所が一致しない。運営者公式サイトのトップ・営業案内は所在地を本文テキストで確認できず、公式住所を確定できないため資料相違として保持。"
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "ライブ会場の収容人数：イープラス掲載値250人。運営者公式の定員資料は確認できていない。別の二次資料には200～250人との記載がある。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://eplus.jp/sf/venue/9900060",
+              "https://www.ragnet.co.jp/yamagata-live-house"
+            ],
+            "spaceName": "ライブホール",
+            "value": 250,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "運営者公式サイトはSESSIONの営業案内として平日12:00～23:00、土曜11:00～23:00、日祝11:00～22:00、問い合わせ電話023-622-1300を掲載。ライブ来場者は店舗駐車場を利用できない旨も案内。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.musicshowa.co.jp/session"
+            ]
+          }
+        ],
+        "sourceNote": "運営者公式サイトでSESSIONの営業案内・イベント情報が継続掲載されていることを確認。施設種別・営業状況は公式案内で確認したが、住所はイープラスとRAGNETで相違し、運営者公式の住所本文を確認できない。定員250人は二次資料値で公式定員未確認。開業年月日・改修履歴は未確認。座標・既存会場情報は変更していない。"
       }
     },
     {
