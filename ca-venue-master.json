@@ -10890,16 +10890,99 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1970年開館、2022年3月閉館。さいたま市アーカイブズに旧名称「大宮市民会館」が明記される。当時は大宮市、現在はさいたま市大宮区。新施設とは別集計。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：市アーカイブ写真の説明に旧称大宮市民会館（1971年当時）、1969年12月の完成建物写真あり。1970年開館、2022年3月末閉館、後継のレイボックホールは大門町の別建物で2022年4月1日開館。市の旧会館用地駐車場貸付公告では下町3丁目47番8外1筆、2026年3月4日契約。貸付範囲は旧会館建物そのものとは区別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県さいたま市大宮区下町3-47-8",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+            "https://omiya.keizai.biz/headline/1596/",
+            "https://omiya.keizai.biz/headline/1610/",
+            "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1970年1月開館（年・月の確認。正確な日付は未確認）。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+              "https://omiya.keizai.biz/headline/1596/",
+              "https://omiya.keizai.biz/headline/1610/",
+              "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2022年3月末閉館。後継のRaiBoC Hallは大門町の別建物で、2022年4月1日開館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+              "https://omiya.keizai.biz/headline/1596/",
+              "https://omiya.keizai.biz/headline/1610/",
+              "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2022-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,370席。旧施設の席数として確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+              "https://omiya.keizai.biz/headline/1596/",
+              "https://omiya.keizai.biz/headline/1610/",
+              "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1370,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：274席。旧施設の席数として確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+              "https://omiya.keizai.biz/headline/1596/",
+              "https://omiya.keizai.biz/headline/1610/",
+              "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 274,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2026年時点で旧会館用地の一部について駐車場貸付契約が確認できる。旧会館建物の解体完了・跡地全体の状況は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saitama.lg.jp/archivescenter/001/002/003/p079755.html",
+              "https://omiya.keizai.biz/headline/1596/",
+              "https://omiya.keizai.biz/headline/1610/",
+              "https://www.city.saitama.lg.jp/005/001/017/001/p125953.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館・閉館・所在地は市資料等を照合。席数は既往調査で確認した資料値。旧施設とRaiBoC Hallは別建物。解体完了は未確認。"
       }
     },
     {
@@ -10920,16 +11003,105 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1971年開館、2015年3月末廃止。埼玉県議会の答弁と指定管理者の廃止告知で熊谷市の旧施設を確認。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1971年開館。議員質問では1,500席（当時の詳細座席表は未確認）。2015年3月末廃止、4月1日以降利用不可。県議会答弁では隣接する熊谷地方庁舎の来庁者用駐車場として2019年2月に利用開始（当時の状況）。\n座標集中点検（2026-11-29）：旧施設の避難所代表位置（跡地の概略）（暫定）：北緯36.14365、東経139.39729。平成24年の避難所資料、末広3-9-2。別資料36.143637, 139.397211。旧建物範囲は未照合。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県熊谷市末広3-9-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+            "https://www.saf.or.jp/information/detail/8063/",
+            "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+            "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+            "https://www.event-tenki.com/suehiro-saitama/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1971年開館。月日未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://www.saf.or.jp/information/detail/8063/",
+              "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+              "https://www.event-tenki.com/suehiro-saitama/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2015年3月31日廃止。4月1日以降利用不可。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://www.saf.or.jp/information/detail/8063/",
+              "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+              "https://www.event-tenki.com/suehiro-saitama/"
+            ],
+            "eventCode": "abolition",
+            "date": "2015-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール席数は1,500席との議会質問記載があるが、別資料では1,468席。公式座席表未確認のため数値は確定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://www.saf.or.jp/information/detail/8063/",
+              "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+              "https://www.event-tenki.com/suehiro-saitama/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "reported_capacity"
+          },
+          {
+            "text": "大ホール席数の別資料値1,468席。公式座席表未確認のため数値は確定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://www.saf.or.jp/information/detail/8063/",
+              "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+              "https://www.event-tenki.com/suehiro-saitama/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1468,
+            "unit": "seats",
+            "capacityType": "reported_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2019年時点で隣接する熊谷地方庁舎の来庁者用駐車場として利用開始したとの県議会答弁あり。現況は再確認が必要。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www-pref-saitama.public.ilb.jp-east-3.idcfcloud.net/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://www.saf.or.jp/information/detail/8063/",
+              "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0112/b052.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-3NOR-YSLT-AVB2",
+              "https://www.event-tenki.com/suehiro-saitama/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。1971年開館、2015-03-31廃止。席数は1,500と1,468の資料差異があり確定しない。廃止後の利用状況は時点を限定して記録。"
       }
     },
     {
@@ -10952,16 +11124,136 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：旧館は1926年11月6日開館、現建物は1966年5月27日開館。対象公演は建て替え後。使用ホール未指定。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：現建物1966年5月27日開館、同年4月18日竣工。旧館の建替えで前川國男設計。所在地：さいたま市浦和区高砂3-1-4。大ホール1,315席、オーケストラピット使用時1,200席、車いす席6席。小ホール504席、車いす席は最後列を取り外し対応。\n座標集中点検（2026-11-29）：施設代表点（暫定）：北緯35.85784、東経139.65228。高砂3-1-4一致。座標欄の値。公式アクセスは住所照合のみ。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県さいたま市浦和区高砂3-1-4",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.saf.or.jp/saitama/about/",
+            "https://www.saf.or.jp/information/detail/106795/",
+            "https://www.zenkoubun.jp/search/hall_0110334.html",
+            "https://www.saf.or.jp/saitama/facilities/main_hall/",
+            "https://www.saf.or.jp/saitama/facilities/small_hall/",
+            "https://www.event-tenki.com/takasago-saitama/",
+            "https://www.saf.or.jp/saitama/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "旧館「御成婚記念埼玉會館」は1926年11月6日竣工・開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1926-11-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "現建物は1966年4月18日竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1966-04-18",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "現建物は1966年5月27日開館。前川國男設計。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-05-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,315席。オーケストラピット使用時は1,200席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1315,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：504席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ],
+            "spaceName": "小ホール",
+            "value": 504,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧館と現建物は建替え前後の別建物。対象公演は現建物期。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.saf.or.jp/saitama/about/",
+              "https://www.saf.or.jp/information/detail/106795/",
+              "https://www.zenkoubun.jp/search/hall_0110334.html",
+              "https://www.saf.or.jp/saitama/facilities/main_hall/",
+              "https://www.saf.or.jp/saitama/facilities/small_hall/",
+              "https://www.event-tenki.com/takasago-saitama/",
+              "https://www.saf.or.jp/saitama/access/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。旧館と現建物の沿革を区別。現建物の竣工日・開館日・設計者・ホール席数は施設公式資料で確認。"
       }
     },
     {
@@ -10980,7 +11272,7 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：市民ホール、文化センター文化会館、旧熊谷会館の資料あり。登録名との同一性を確認できず保留。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：同定候補の熊谷市立文化センター文化会館は桜木町2丁目33番地2。登録名との同一性未確認のため所在地・定員を転用しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -10988,8 +11280,18 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "登録名「熊谷市民会館」と、熊谷市立市民ホール（中央公民館：熊谷市仲町19、1965年建設）および熊谷市立文化センター文化会館（熊谷市桜木町2-33-2、1981年開館）は別施設候補。登録IDとの同一性を確認できないため、所在地・沿革・客席数を転用しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003501.html",
+              "https://www.city.kumagaya.lg.jp/shisetsu/bunka/sisetuannai.html",
+              "https://www.saf.or.jp/about/history/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。登録会場名の施設同定が未解決。候補施設の情報は登録IDに紐づけず、保留。"
       }
     },
     {
@@ -11012,16 +11314,145 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1985年6月開館。さいたま市南区。市の沿革に浦和市文化センターとして開館した記録があり、運営者の現施設案内も開館年が一致。旧市名表記を維持。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：運営者は1985年6月開館と記載。公文協は1985年8月1日開館と記載。差の理由は未確認。1985年に浦和市文化センターとして開館、南浦和図書館併設。所在地：さいたま市南区根岸1-7-1。大ホール2,006席（車いす8含む）、小ホール340席（車いす4含む）。2027年6月1日から約2年間の中規模修繕休館予定（期間変更可能性あり）。\n座標集中点検（2026-11-29）：避難場所としての施設代表点（暫定）：北緯35.84352、東経139.66348。平成24年の施設データ。根岸1-7-1。別資料35.843526, 139.663484。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県さいたま市南区根岸1-7-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://saitama-culture.jp/culturecenter/",
+            "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+            "https://www.zenkoubun.jp/search/hall_0110353.html",
+            "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+            "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+            "https://www.event-tenki.com/negishi-saitama/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1985年6月開館とする運営者資料がある。",
+            "type": "opening",
+            "verification": "conflict",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1985年8月1日開館とする全国公立文化施設協会の登録がある。運営者の1985年6月と相違し、日付は確定しない。",
+            "type": "opening",
+            "verification": "conflict",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2027年6月1日から中規模修繕工事のため休館予定。工期は約2年間の見込みで変更可能性あり。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2027-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：A配置2,006席（車いす席8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "spaceName": "大ホール A配置",
+            "value": 2006,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：B配置1,658席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "spaceName": "大ホール B配置",
+            "value": 1658,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：340席（車いす席4席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ],
+            "spaceName": "小ホール",
+            "value": 340,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧称は浦和市文化センター。南浦和図書館を併設する複合施設。休館予定は実施済みの閉館と区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saitama-culture.jp/culturecenter/",
+              "https://www.city.saitama.lg.jp/minami/001/003/001/p003649.html",
+              "https://www.zenkoubun.jp/search/hall_0110353.html",
+              "https://www.city.saitama.lg.jp/008/003/001/bunkasenta.html",
+              "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+              "https://www.event-tenki.com/negishi-saitama/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館時期は運営者資料（1985年6月）と公文協（1985-08-01）で相違。2027-06-01休館は予定情報。"
       }
     },
     {
@@ -11040,16 +11471,66 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：市の資料で閉館済みと確認。地元音楽協会は1964年開館と記載するが、開閉館時期の原典は未確定。リリアと区別。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：2018年1月11日、旧市民会館跡地（工事場所：幸町1丁目383番1）で新庁舎1期棟起工式。旧建物の住居表示と区別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県川口市幸町1丁目6番18号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://k-shimin-onkyo.pecori.jp/ayumi.html",
+            "https://www.city.kawaguchi.lg.jp/material/files/group/184/dainishou.pdf",
+            "https://www.city.kawaguchi.lg.jp/soshiki/01050/020/4/2_1/19604.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2011年3月、東日本大震災後の建物被害により使用停止。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://k-shimin-onkyo.pecori.jp/ayumi.html",
+              "https://www.city.kawaguchi.lg.jp/material/files/group/184/dainishou.pdf",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01050/020/4/2_1/19604.html"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2011-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2017年6月、旧建物の解体完了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://k-shimin-onkyo.pecori.jp/ayumi.html",
+              "https://www.city.kawaguchi.lg.jp/material/files/group/184/dainishou.pdf",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01050/020/4/2_1/19604.html"
+            ],
+            "eventCode": "demolished",
+            "date": "2017-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "音楽協会の沿革に1964年開館との記載があるが、開館を裏付ける行政・施設の原資料は未確認。客席数も未確認。跡地は川口市役所第一本庁舎の建設用地となった。",
+            "verification": "conflict",
+            "sources": [
+              "https://k-shimin-onkyo.pecori.jp/ayumi.html",
+              "https://www.city.kawaguchi.lg.jp/material/files/group/184/dainishou.pdf",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01050/020/4/2_1/19604.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。2011年3月使用停止、2017年6月解体完了を市資料で確認。開館年・客席数は未確定。"
       }
     },
     {
@@ -11070,16 +11551,99 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1988年4月8日開館。現在のさいたま市大宮区。大ホール明記のない公演はホールを断定せず施設単位の集計を維持。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1988年4月8日開館。所在地：さいたま市大宮区桜木町1-7-2。大ホール2,505席（車いす10席含む）。小ホール496席（車いす4席含む）。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県さいたま市大宮区桜木町1-7-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110340.html",
+            "https://www.fujita.co.jp/works/1611/",
+            "https://www.sonic-city.or.jp/organizer/hall.html",
+            "https://www.sonic-city.or.jp/organizer/smallhall.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1987年12月竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110340.html",
+              "https://www.fujita.co.jp/works/1611/",
+              "https://www.sonic-city.or.jp/organizer/hall.html",
+              "https://www.sonic-city.or.jp/organizer/smallhall.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1987-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1988年4月8日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110340.html",
+              "https://www.fujita.co.jp/works/1611/",
+              "https://www.sonic-city.or.jp/organizer/hall.html",
+              "https://www.sonic-city.or.jp/organizer/smallhall.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1988-04-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：2,505席（車いす席10席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110340.html",
+              "https://www.fujita.co.jp/works/1611/",
+              "https://www.sonic-city.or.jp/organizer/hall.html",
+              "https://www.sonic-city.or.jp/organizer/smallhall.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2505,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：496席（車いす席4席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110340.html",
+              "https://www.fujita.co.jp/works/1611/",
+              "https://www.sonic-city.or.jp/organizer/hall.html",
+              "https://www.sonic-city.or.jp/organizer/smallhall.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 496,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール棟と高層棟を含む複合施設。登録IDは施設単位のため、使用ホールが明記されない公演を個別ホールへ割り当てない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110340.html",
+              "https://www.fujita.co.jp/works/1611/",
+              "https://www.sonic-city.or.jp/organizer/hall.html",
+              "https://www.sonic-city.or.jp/organizer/smallhall.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。竣工・開館・住所・大／小ホール席数を運営者・施工者・公文協資料で確認。"
       }
     },
     {
@@ -11101,16 +11665,113 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1981年1月14日開館。戸田市。施設単位の集計を維持しホール未指定の記録は断定しない。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1981年1月14日開館。所在地：戸田市上戸田4-8-1。大ホール1,210席（固定1,204席・車いす6席）。\n座標集中点検（2026-11-29）：施設代表点（暫定）：北緯35.81744、東経139.67637。世界測地系のDegree値。公式住所は上戸田4-8-1。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県戸田市上戸田4丁目8番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110369.html",
+            "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+            "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+            "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+            "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+            "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1979年6月着工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110369.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+              "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+              "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+              "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+            ],
+            "eventCode": "other",
+            "date": "1979-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1980年11月竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110369.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+              "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+              "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+              "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1980-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1981年1月14日、開館・こけら落とし。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110369.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+              "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+              "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+              "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-01-14",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,210席（固定席1,204席、車いす席6席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110369.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+              "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+              "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+              "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+            ],
+            "spaceName": "大ホール",
+            "value": 1210,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "SRC造、地下1階・地上5階。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110369.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/",
+              "https://www.city.toda.saitama.jp/soshiki/194/bunka-sport-access-kaikan.html",
+              "https://www.city.toda.saitama.jp/soshiki/271/bunkakaikan-2.html",
+              "https://toda-zaidan.org/bunkakaikan/shisetsu_bk/hall/",
+              "https://mapfan.com/spots/SC3AH%2CJ%2CNB"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。市資料・公文協資料で所在地、着工・竣工・開館、客席数を確認。"
       }
     },
     {
@@ -11130,16 +11791,145 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：1990年7月1日開館。改修後2026年4月1日プレオープン、7月1日グランドオープン。2026年4月から各ホールに新愛称。登録名「リリアホール」がメインホール・音楽ホールのどちらか特定できないため暫定を維持。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1990年7月1日開館。所在地：川口市川口3-1-1。運営者告知では2026年4月1日プレオープン、7月1日グランドオープン。メインホールはフカガワみらいホール、音楽ホールは山伸サステインホール、催し広場はKAWAIリラホール。メインホール改修前2,002席から最大1,943席へ変更（エプロン1,619、オケピット1,740席）。音楽ホール改修前600席から550席へ変更。催し広場136席、予備椅子込み150席まで。 登録名リリアホールの個別ホールは未特定。表示名・確認区分は維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県川口市川口3-1-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110351.html",
+            "https://lilia.or.jp/info/572",
+            "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+            "https://www.lilia.or.jp/sponsors/institutions"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1990年7月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "eventCode": "public_opening",
+            "date": "1990-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2024年2月末から大規模改修のため休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2024-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2026年4月1日プレオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "eventCode": "reopened",
+            "date": "2026-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2026年7月1日グランドオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "eventCode": "reopened",
+            "date": "2026-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホール：改修後最大1,943席。旧メインホール2,002席から変更。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "spaceName": "メインホール",
+            "value": 1943,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "音楽ホール：改修後550席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "spaceName": "音楽ホール",
+            "value": 550,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "催し広場：椅子150席まで（予備椅子を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ],
+            "spaceName": "催し広場",
+            "value": 150,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "改修後の各ホール愛称：メインホール「フカガワみらいホール」、音楽ホール「山伸サステインホール」、催し広場「KAWAIリラホール」。既存会場ID「リリアホール」がどの個別ホールを指すかは特定できないため、施設単位の扱いを維持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110351.html",
+              "https://lilia.or.jp/info/572",
+              "https://www.city.kawaguchi.lg.jp/soshiki/01060/035/oshirase/47045.html",
+              "https://www.lilia.or.jp/sponsors/institutions"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館・改修休館・再開日・改修後席数を施設／市資料で確認。会場IDが個別ホールを特定しない点を保留。"
       }
     },
     {
@@ -11163,16 +11953,117 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1979年8月27日開館（全国公立文化施設協会掲載）。越谷市の越谷コミュニティセンター（サンシティホール）。公式資料に小ホールが明記される。登録名を維持し、ホール未指定は断定しない。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：所在地：越谷市南越谷1-2876-1。大ホール1,675席（車いす8含む）。小ホール490席（車いすスペース6含む）。市は2027年度まで既存施設の運営継続を案内（2025年11月時点の方針）。 既存の1979年8月27日開館記載は維持（今回原典再照合なし）。\n座標集中点検（2026-11-29）：施設単位の代表点（暫定）：北緯35.87383、東経139.79230。南越谷1-2876-1。大・小ホールを断定しない。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県越谷市南越谷1-2876-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110367.html",
+            "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+            "https://suncityhall.jp/hall2",
+            "https://suncityhall.jp/hall1",
+            "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+            "https://mapfan.com/spots/SC3AH,J,700",
+            "https://suncityhall.jp/access"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1979年8月27日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110367.html",
+              "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+              "https://suncityhall.jp/hall2",
+              "https://suncityhall.jp/hall1",
+              "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+              "https://mapfan.com/spots/SC3AH,J,700",
+              "https://suncityhall.jp/access"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-08-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "越谷市は2028年度以降の休館方針を公表。具体的な休館日は未確定。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110367.html",
+              "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+              "https://suncityhall.jp/hall2",
+              "https://suncityhall.jp/hall1",
+              "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+              "https://mapfan.com/spots/SC3AH,J,700",
+              "https://suncityhall.jp/access"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2028",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,675席（車いす席8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110367.html",
+              "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+              "https://suncityhall.jp/hall2",
+              "https://suncityhall.jp/hall1",
+              "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+              "https://mapfan.com/spots/SC3AH,J,700",
+              "https://suncityhall.jp/access"
+            ],
+            "spaceName": "大ホール",
+            "value": 1675,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：490席（車いすスペース6席分を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110367.html",
+              "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+              "https://suncityhall.jp/hall2",
+              "https://suncityhall.jp/hall1",
+              "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+              "https://mapfan.com/spots/SC3AH,J,700",
+              "https://suncityhall.jp/access"
+            ],
+            "spaceName": "小ホール",
+            "value": 490,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "越谷コミュニティセンター（サンシティホール）。施設単位の会場IDを維持。2028年度以降の休館は方針・予定であり、現時点の閉館ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110367.html",
+              "https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/siminkaikan/komisen.html",
+              "https://suncityhall.jp/hall2",
+              "https://suncityhall.jp/hall1",
+              "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/keikaku/kakushukeikaku/shisei/nankoshisyuhen/suncityseibiuneikikan.html",
+              "https://mapfan.com/spots/SC3AH,J,700",
+              "https://suncityhall.jp/access"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・住所・席数は公文協／施設資料。休館は越谷市の将来方針で、具体日程未確定。"
       }
     },
     {
@@ -11191,16 +12082,108 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1984年7月28日開館。大・小ホールを備える三郷市文化会館。使用ホール未指定の記録は断定しない。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1984年7月28日開館。所在地：三郷市早稲田5-4-1。1983年2月1日起工、1984年5月31日竣工。大ホール1,292席、小ホール390席（公文協掲載値）。\n座標集中点検（2026-11-29）：施設代表点（暫定）：北緯35.85334、東経139.88480。早稲田5-4-1。座標記載を取得。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県三郷市早稲田5-4-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.misato-hall.com/1147.htm",
+            "https://www.zenkoubun.jp/search/hall_0110375.html",
+            "https://www.navitime.co.jp/poi?spot=02301-e00093"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1983年2月1日起工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ],
+            "eventCode": "other",
+            "date": "1983-02-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1984年5月31日竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1984-05-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1984年7月28日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-07-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,292席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ],
+            "spaceName": "大ホール",
+            "value": 1292,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：390席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ],
+            "spaceName": "小ホール",
+            "value": 390,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホール・小ホールを備える文化会館。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.misato-hall.com/1147.htm",
+              "https://www.zenkoubun.jp/search/hall_0110375.html",
+              "https://www.navitime.co.jp/poi?spot=02301-e00093"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・所在地・起工／竣工は市・施設資料、公文協の席数情報を照合。"
       }
     },
     {
@@ -11221,16 +12204,124 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：ホール棟は1978年開設、2023年3月31日閉館。志木市の再整備資料による。仮設会議室とは別施設。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1978年ホール棟開設、1980年管理棟開設（報道）。2023年3月31日閉館。2023年5月からマルイ8階に仮設会議室設置を予定。市の説明では旧会館は解体済み、同じ用地に市民体育館と新複合施設を整備予定。建設・完成実績とは区別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県志木市本町1丁目11番50号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+            "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+            "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+            "https://www.saitama-np.co.jp/articles/26608/postDetail",
+            "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "ホール棟は1978年開設。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "管理棟は1980年開設。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2023年3月31日閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2023-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧施設の解体は2024年6月完了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ],
+            "eventCode": "demolished",
+            "date": "2024-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール：一般席788席、車いす席3席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ],
+            "spaceName": "ホール",
+            "value": 788,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧施設跡地では市民体育館機能と新複合施設の整備が計画されている。新施設は旧パルシティと別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shiki.lg.jp/uploaded/attachment/5630.pdf",
+              "https://www.city.shiki.lg.jp/soshiki/12/2314.html",
+              "https://www.city.shiki.lg.jp/site/hisyo/10144.html",
+              "https://www.saitama-np.co.jp/articles/26608/postDetail",
+              "https://www.city.shiki.lg.jp/soshiki/60/24756.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。閉館・解体は市資料、棟別開設年は報道等で確認。新複合施設の供用開始とは区別。"
       }
     },
     {
@@ -11249,16 +12340,91 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1998年1月10日開館。太陽のホールを市公式で確認。月のホールとは区別。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1998年1月10日開館。所在地：熊谷市拾六間111-1。太陽のホール1,000席（グランド803、バルコニー197）、オケピット使用時849席、別途車いすスペース4台分。公文協掲載は1,004席。公式の1,000席と車いすスペースを区別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県熊谷市拾六間111-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110393.html",
+            "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+            "https://www.sakuramate.jp/facility/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1998年1月10日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110393.html",
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+              "https://www.sakuramate.jp/facility/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-01-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "太陽のホール：公式施設案内は1,000席（グランド803席、バルコニー197席）。オーケストラピット使用時849席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110393.html",
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+              "https://www.sakuramate.jp/facility/"
+            ],
+            "spaceName": "太陽のホール",
+            "value": 1000,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "太陽のホール：全国公立文化施設協会の登録は1,004席。公式施設案内の1,000席と差異があり、集計基準未解決。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110393.html",
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+              "https://www.sakuramate.jp/facility/"
+            ],
+            "spaceName": "太陽のホール",
+            "value": 1004,
+            "unit": "seats",
+            "capacityType": "registered_capacity"
+          },
+          {
+            "text": "月のホール：250人収容。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110393.html",
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+              "https://www.sakuramate.jp/facility/"
+            ],
+            "spaceName": "月のホール",
+            "value": 250,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "太陽のホールはグランド席803席・バルコニー席197席。車いすスペース4台分は席数とは別に案内される。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110393.html",
+              "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003465/1003504.html",
+              "https://www.sakuramate.jp/facility/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。公式案内の1,000席と公文協登録の1,004席を併記し、公式値を基本値として採用。"
       }
     },
     {
@@ -11278,16 +12444,83 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1997年11月22日開館。さいたま文学館との複合施設。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1997年11月22日開館。所在地：桶川市若宮1-5-9。さいたま文学館と一体運営の複合施設。ホール700席、プチホール150席（公文協掲載値）。\n座標集中点検（2026-11-29）：複合施設代表点（暫定）：北緯35.99613、東経139.56074。若宮1-5-9。文学館併設。公式サイト欄に誤リンクがある二次資料のため座標も要再照合。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県桶川市若宮1-5-9",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0110390.html",
+            "https://www.okegawa-hall.jp/about/outline/",
+            "https://www.event-tenki.com/wakamiya-saitama/",
+            "https://www.okegawa-hall.jp/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1997年11月22日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110390.html",
+              "https://www.okegawa-hall.jp/about/outline/",
+              "https://www.event-tenki.com/wakamiya-saitama/",
+              "https://www.okegawa-hall.jp/access/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-11-22",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "市民ホール：700席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110390.html",
+              "https://www.okegawa-hall.jp/about/outline/",
+              "https://www.event-tenki.com/wakamiya-saitama/",
+              "https://www.okegawa-hall.jp/access/"
+            ],
+            "spaceName": "市民ホール",
+            "value": 700,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "プチホール：150席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110390.html",
+              "https://www.okegawa-hall.jp/about/outline/",
+              "https://www.event-tenki.com/wakamiya-saitama/",
+              "https://www.okegawa-hall.jp/access/"
+            ],
+            "spaceName": "プチホール",
+            "value": 150,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "さいたま文学館との複合施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0110390.html",
+              "https://www.okegawa-hall.jp/about/outline/",
+              "https://www.event-tenki.com/wakamiya-saitama/",
+              "https://www.okegawa-hall.jp/access/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・住所・ホール定員を施設公式／公文協資料で確認。"
       }
     },
     {
@@ -11310,16 +12543,208 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1993年11月1日開館。所沢市民文化センター ミューズ。2020年4月改修後再開。施設単位の集計を維持。 公演の個別原典確認を意味しない。\n施設詳細点検（2026-11-28）：1993年11月1日開館。所在地：所沢市並木1丁目9番地の1。1991年3月22日起工、1993年6月30日竣工。アークホール2,002席。マーキーホール798席、オケピット使用時710席。キューブホール318席、ステージ迫り未使用時342席。2018年12月～2020年3月改修休館、2020年4月再開。\n座標集中点検（2026-11-29）：複合施設代表点（暫定）：北緯35.80069、東経139.47299。並木1-9-1。各ホールの位置は断定しない。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県所沢市並木1丁目9番地の1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.muse-tokorozawa.or.jp/facility/",
+            "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+            "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+            "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+            "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+            "https://www.navitime.co.jp/poi?spot=02301-e00053",
+            "https://www.muse-tokorozawa.or.jp/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1991年3月22日起工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "eventCode": "other",
+            "date": "1991-03-22",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1993年6月30日竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1993-06-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1993年11月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2018年12月から2020年3月まで改修休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2018-12",
+            "datePrecision": "month",
+            "endDate": "2020-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "2020年4月リニューアル再開。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "eventCode": "reopened",
+            "date": "2020-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "アークホール（大ホール）：2,002席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "spaceName": "アークホール",
+            "value": 2002,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "マーキーホール（中ホール）：798席。オーケストラピット使用時710席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "spaceName": "マーキーホール",
+            "value": 798,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "キューブホール（小ホール）：通常318席、ステージ迫り未使用時342席。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "spaceName": "キューブホール",
+            "value": 318,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "キューブホール：全国公立文化施設協会登録は342席。ステージ迫りの使用条件を含む定義差。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ],
+            "spaceName": "キューブホール",
+            "value": 342,
+            "unit": "seats",
+            "capacityType": "registered_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "アークホール、マーキーホール、キューブホール等を備える複合文化施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.muse-tokorozawa.or.jp/facility/",
+              "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/shiminbunkacentermuse.html",
+              "https://www.muse-tokorozawa.or.jp/facility/ark.php",
+              "https://www.muse-tokorozawa.or.jp/facility/marquee.php",
+              "https://www.muse-tokorozawa.or.jp/facility/cube.php",
+              "https://www.navitime.co.jp/poi?spot=02301-e00053",
+              "https://www.muse-tokorozawa.or.jp/access/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館・竣工・改修休館／再開を公式資料で確認。キューブホールはステージ迫りの使用条件によって318席／342席の差がある。"
       }
     },
     {
@@ -11343,16 +12768,41 @@
       "verification": "confirmed",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：百貨店公式案内で8階の多目的ホールを確認。開設時期・公演当時の施設同一性は未確認。既存別名と集計を維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式公演アーカイブの百貨店8階カトレアホール表記と、百貨店公式施設案内の8階を照合。開設時期と全登録日付の厳密な対応未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：百貨店公式の8階カトレアホール案内、主催者DISK GARAGEの2025年4月27日公演記録とChage公式の2026年4月29日告知を照合。開設年月日未確定。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。\n施設詳細点検（2026-11-28）：所在地：熊谷市仲町74、八木橋百貨店8階。芸術・文化等の催事に使用する総合多目的ホール。\n座標集中点検（2026-11-29）：百貨店建物の平面代表点（暫定）：北緯36.14597、東経139.38203。仲町74。公式フロアガイドで8階カトレアホールを確認。ホール内部の座標ではない。 地図画像・建物範囲未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "埼玉県熊谷市仲町74（八木橋百貨店8階）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.yagihashi.co.jp/shop/facility/hall/cattleya-hall/",
+            "https://www.yagihashi.co.jp/floor/",
+            "https://chage.jp/hosomichi/schedule/archive.php",
+            "https://diskgarage.com/archive/detail/7416",
+            "https://chage.jp/information/live/detail-804.php",
+            "https://ja.wikid.org/%E5%85%AB%E6%9C%A8%E6%A9%8B%E7%99%BE%E8%B2%A8%E5%BA%97"
+          ]
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "八木橋百貨店8階に設置された総合多目的ホール。芸術・文化を中心としたイベント・催事に使用。開設時期および客席数・収容人数は公式資料で確認できず未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yagihashi.co.jp/shop/facility/hall/cattleya-hall/",
+              "https://www.yagihashi.co.jp/floor/",
+              "https://chage.jp/hosomichi/schedule/archive.php",
+              "https://diskgarage.com/archive/detail/7416",
+              "https://chage.jp/information/live/detail-804.php",
+              "https://ja.wikid.org/%E5%85%AB%E6%9C%A8%E6%A9%8B%E7%99%BE%E8%B2%A8%E5%BA%97"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。百貨店公式施設案内・フロアガイドで8階のカトレアホールと用途を確認。開設時期・客席数は未確認。"
       }
     },
     {
@@ -24268,16 +25718,101 @@
       "verification": "provisional-location",
       "note": "所在地暫定補完：大学公式沿革によると1965年に埼玉県新座市で開学し、文京キャンパスの開設は2008年。1981年の開催校地は新座市が有力。公演当日の会場資料は未確認。\n施設詳細点検（2026-11-28）：1963年に新座町大字大和田（現新座市中野）の大学校地を取得、1965年大学開学。公演使用施設の開館日ではない。現新座キャンパスの住所は新座市中野1-9-6。1981年の実際の公演地点は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": {
+          "value": "埼玉県新座市中野1-9-6（現新座キャンパス所在地。1981年の公演地点とは未確定）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.atomi.ac.jp/univ/about/philosophy/",
+            "https://www.atomi.ac.jp/progress/history/002.html",
+            "https://www.chage-aska.net/history/",
+            "https://www.atomi.ac.jp/univ/about/campus/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1963年、新座町大字大和田（現・新座市中野）に大学用地を取得。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atomi.ac.jp/univ/about/philosophy/",
+              "https://www.atomi.ac.jp/progress/history/002.html",
+              "https://www.chage-aska.net/history/",
+              "https://www.atomi.ac.jp/univ/about/campus/access/"
+            ],
+            "eventCode": "other",
+            "date": "1963",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1965年、跡見学園女子大学が新座で開学。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atomi.ac.jp/univ/about/philosophy/",
+              "https://www.atomi.ac.jp/progress/history/002.html",
+              "https://www.chage-aska.net/history/",
+              "https://www.atomi.ac.jp/univ/about/campus/access/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1965",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1972年、本部棟および講堂兼体育館の落成記念式典を挙行。1981年の公演使用施設と同一かは未確認。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atomi.ac.jp/univ/about/philosophy/",
+              "https://www.atomi.ac.jp/progress/history/002.html",
+              "https://www.chage-aska.net/history/",
+              "https://www.atomi.ac.jp/univ/about/campus/access/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1972",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現在の花蹊メモリアルホール：400名収容。現施設の情報であり、1981年の公演会場の定員ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atomi.ac.jp/univ/about/philosophy/",
+              "https://www.atomi.ac.jp/progress/history/002.html",
+              "https://www.chage-aska.net/history/",
+              "https://www.atomi.ac.jp/univ/about/campus/access/"
+            ],
+            "spaceName": "花蹊メモリアルホール",
+            "value": 400,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1981年当時の公演会場が新座キャンパス内のどの建物・施設であったかは未確認。大学キャンパスの沿革と当日の公演会場同定は別項目として扱う。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.atomi.ac.jp/univ/about/philosophy/",
+              "https://www.atomi.ac.jp/progress/history/002.html",
+              "https://www.chage-aska.net/history/",
+              "https://www.atomi.ac.jp/univ/about/campus/access/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-12-01）。大学公式沿革で新座校地取得・1965年開学を確認。現キャンパス住所・花蹊メモリアルホール情報は現況。1981年の具体的公演会場は未確定。"
       }
     }
   ]
