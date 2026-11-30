@@ -1,7 +1,7 @@
 window.CA_EVENT_DATA = {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。2027年の公式発表済み予定を追加。開催予定の記録は日付経過のみで開催済みと断定せず、延期・中止と区別して表示します。既存の記録の確認日・履歴はそのまま保存しています。",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -86669,7 +86669,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "なら100年会館 大ホール",
@@ -86677,14 +86677,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 19,
       "startTime": "17:00",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演17:00。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催予定・2026年11月17日時点（当時）】 【2025〜2026年記録点検】公式発表の2026年日程。開演17:00。当時は開催予定であり、開催済みを意味しない。 ／ 【開催確認・2026年11月30日】ASKA公式ブログ「奈良公演終了」（2026年11月29日付）で公演後の本人記述を確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ「奈良公演終了」（2026年11月29日）",
+          "url": "https://www.fellows.tokyo/blog/detail/1602/"
         }
       ],
-      "description": "2026年11月29日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、なら100年会館 大ホールで開催される予定。\nこのツアーの第19公演にあたる。"
+      "description": "2026年11月29日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」が、なら100年会館 大ホールで開催された。\nこのツアーの第19公演にあたる。"
     },
     {
       "id": "v16-0020",
@@ -90957,7 +90961,7 @@ window.CA_EVENT_DATA = {
           "url": "https://www.skyperfectv.co.jp/program/schedule/basic/channel%3ACS292/date%3A261129"
         }
       ],
-      "description": "2026年11月29日に「新選組 第一部」が時代劇専門チャンネルで放送・公開される予定。",
+      "description": "2026年11月29日、「新選組 第一部」の時代劇専門チャンネルでの放送日程が確認された。実際の放送実施は未確認。",
       "endTime": "08:00"
     },
     {
@@ -90985,7 +90989,7 @@ window.CA_EVENT_DATA = {
           "url": "https://www.skyperfectv.co.jp/program/schedule/basic/channel%3ACS292/date%3A261129"
         }
       ],
-      "description": "2026年11月29日に「新選組 第二部 池田屋襲撃」が時代劇専門チャンネルで放送・公開される予定。",
+      "description": "2026年11月29日、「新選組 第二部 池田屋襲撃」の時代劇専門チャンネルでの放送日程が確認された。実際の放送実施は未確認。",
       "endTime": "09:45"
     },
     {
@@ -104257,5 +104261,5 @@ window.CA_EVENT_DATA = {
       "description": "2000年7月8日、Zepp Sapporoでファンクラブ限定のサラウンド体感イベント第1回が行われたとの参加記録がある。開演16:30。"
     }
   ],
-  "siteVersion": "2.9.27"
+  "siteVersion": "2.9.28"
 };
