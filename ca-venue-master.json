@@ -9872,16 +9872,108 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1971年9月竣工。前橋市。旧愛称ベイシア文化ホール。 公演の個別原典確認を意味しない。\n1971年10月開館。1971年10月29日開館（報道2記事で一致、同一新聞社のため独立資料とはみなさない）。所在地：前橋市日吉町1-10-1（報道、県報告書テキストとも一致するが原本画像未取得）。1971年9月竣工。群馬大学教育学部移転跡地に建設。岡田新一設計、鹿島建設施工。1999年から2年間大規模改修、2010年バリアフリー工事。2025年6月20日廃止（条例廃止）。2025年4月から利用停止の方針が示されていた。新文化拠点整備方針あり、解体完了・新施設完成は未確認。旧愛称ベイシア文化ホール。2008年12月報道では2009年4月から5年間の初回契約。最終契約終了日は未確認。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.397667, 139.075333（群馬県民会館（旧ベイシア文化ホール）位置候補；旧施設の建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県前橋市日吉町一丁目10番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.gunma.jp/page/750128.html",
+            "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+            "https://www.pref.gunma.jp/page/650548.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1971年10月29日開館。群馬県の公式資料に開館日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-10-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月から施設利用を停止。安全確保のための利用停止であり、廃止日とは区別する。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年6月20日廃止。群馬県の公式発表で条例廃止・廃止日を確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ],
+            "eventCode": "abolition",
+            "date": "2025-06-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,997席（車椅子席3席を含む）、立ち見224人、定員2,221人。2022～2024年度の利用縮小後に公表された県資料の施設概要。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1997,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：固定席499席、立ち見104人、定員603人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 499,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧愛称はベイシア文化ホール。2025年4月の利用停止後、同年6月20日に廃止。廃止後の建物の解体・跡地利用の確定状況は本調査では未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.gunma.jp/page/750128.html",
+              "https://www.pref.gunma.jp/uploaded/attachment/700104.pdf",
+              "https://www.pref.gunma.jp/page/650548.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館・利用停止・廃止日は群馬県公式資料で確認。客席数は県の2026年基礎調査報告書に記載。閉館後の建物処理・跡地利用は未確認。"
       }
     },
     {
@@ -9903,16 +9995,88 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1976年6月4日開館。渋川市。施設単位の集計を維持。 公演の個別原典確認を意味しない。\n1976年6月4日開館。所在地：渋川市渋川2795番地（上郷地内）。1974年10月23日着工、1976年5月15日竣工。大ホール定員1,259人（固定1,111席、うち親子3席、車いす用12席、立見136人）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.49467, 138.9931404（渋川市民会館 公式Googleマップリンクの座標；建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県渋川市渋川2795番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://shibukawa-civichall.com/facilities.html",
+            "https://shibukawa-civichall.com/facilities/greathall.html",
+            "https://shibukawa-civichall.com/facilities/smallhall.html",
+            "https://www.zenkoubun.jp/search/hall_0100305.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1976年6月4日開館。施設公式の施設紹介に開館日を記載し、公文協データベースとも一致。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://shibukawa-civichall.com/facilities.html",
+              "https://shibukawa-civichall.com/facilities/greathall.html",
+              "https://shibukawa-civichall.com/facilities/smallhall.html",
+              "https://www.zenkoubun.jp/search/hall_0100305.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1976-06-04",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1976年5月15日竣工。施設公式の施設紹介に竣工日を記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://shibukawa-civichall.com/facilities.html",
+              "https://shibukawa-civichall.com/facilities/greathall.html",
+              "https://shibukawa-civichall.com/facilities/smallhall.html",
+              "https://www.zenkoubun.jp/search/hall_0100305.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1976-05-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：収容人数1,259人（固定席1,111席・親子席3席を含む、身障者席12席、立ち見136席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://shibukawa-civichall.com/facilities.html",
+              "https://shibukawa-civichall.com/facilities/greathall.html",
+              "https://shibukawa-civichall.com/facilities/smallhall.html",
+              "https://www.zenkoubun.jp/search/hall_0100305.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1259,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：収容人員400人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://shibukawa-civichall.com/facilities.html",
+              "https://shibukawa-civichall.com/facilities/greathall.html",
+              "https://shibukawa-civichall.com/facilities/smallhall.html",
+              "https://www.zenkoubun.jp/search/hall_0100305.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 400,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報初回点検（2026-11-30）。所在地・竣工・開館・大ホール／小ホール定員は施設公式情報で確認。公文協の掲載情報とも主要項目が一致。"
       }
     },
     {
@@ -9932,16 +10096,89 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1961年7月18日開館。高崎市高松町。 公演の個別原典確認を意味しない。\n1961年7月18日開館（公文協、月日の原典再照合対象）。所在地：高崎市高松町28番地2。1961年完成、アントニン・レーモンド設計、市民寄付を建設費の一部に充当。運営者案内は固定1,932席、車いす席3席。公文協掲載は2,205席。構成・時点の相違理由未確認。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.32357298034, 139.00359392998（高崎市公式GIS 群馬音楽センター；GIS施設ポイント）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県高崎市高松町28番地2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.takasaki-foundation.or.jp/culture/m-center/",
+            "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+            "https://www.zenkoubun.jp/search/hall_0100302.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1961年7月18日開館。運営者の施設概要PDFおよび公文協の掲載情報で確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/m-center/",
+              "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+              "https://www.zenkoubun.jp/search/hall_0100302.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1961-07-18",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1959年10月着工、1961年7月竣工。運営者の施設概要PDFに記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/m-center/",
+              "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+              "https://www.zenkoubun.jp/search/hall_0100302.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1961-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール：固定席1,932席、車椅子席3席。運営者の現行施設概要に基づく。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/m-center/",
+              "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+              "https://www.zenkoubun.jp/search/hall_0100302.html"
+            ],
+            "spaceName": "ホール",
+            "value": 1932,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "アントニン・レーモンド設計。折板構造の建築。運営者公式の施設紹介に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/m-center/",
+              "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+              "https://www.zenkoubun.jp/search/hall_0100302.html"
+            ]
+          },
+          {
+            "text": "公文協の検索ページには座席数2,205席と掲載されており、運営者公式の固定席1,932席と数値が異なる。座席数の定義・集計時点の差を解消できていないため、マスターには運営者の固定席数を採用し、資料相違を記録。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/m-center/",
+              "https://www.takasaki-foundation.or.jp/center/center-butai2022.04.01/gmc12.shisetugaiyou20220401.pdf",
+              "https://www.zenkoubun.jp/search/hall_0100302.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日・着工・竣工・設計者・現行固定席数は運営者公式資料で確認。公文協掲載の2,205席は現行公式固定席1,932席と異なるため、資料相違として保持。"
       }
     },
     {
@@ -9963,16 +10200,99 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：伊勢崎市文化会館は1981年4月1日開館。現愛称はメガネのイタガキ文化ホール伊勢崎。登録名「伊勢崎市民文化会館」との同一性を示す当時の資料は未確認。候補資料として追加し暫定区分と既存集計を維持。 公演の個別原典確認を意味しない。\n同定候補の正式名称は伊勢崎市文化会館、現愛称メガネのイタガキ文化ホール伊勢崎。登録名との同一性未確認。候補施設：1981年4月1日開館。候補施設所在地：伊勢崎市昭和町3918番地。候補施設大ホール定員1,530人（固定1,440席、車いす6、親子8、立見76）。候補施設の愛称使用期間2022年10月1日～2027年9月30日、株式会社板垣。候補施設の情報であり、登録会場の確定値ではない。表示名・確認区分を維持する。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.3276102, 139.2114186（防災マップ掲載値；施設代表位置）／36.327473, 139.211661（イベント会場情報掲載値；施設周辺点）／36.3275, 139.211056（Wikipedia掲載値；施設周辺点）。\n判定：採用候補として記録。資料相違・比較条件を残しており、最終採用・マスター座標の変更は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県伊勢崎市昭和町3918番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://isesaki-bunka.com/shisetsu/lhall/",
+            "https://www.zenkoubun.jp/search/hall_0100310.html",
+            "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+            "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1981年4月1日開館。公文協の施設詳細情報で確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://isesaki-bunka.com/shisetsu/lhall/",
+              "https://www.zenkoubun.jp/search/hall_0100310.html",
+              "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+              "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "愛称「メガネのイタガキ文化ホール伊勢崎」の使用期間は2022年10月1日～2027年9月30日。伊勢崎市のネーミングライツ施設一覧で確認。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://isesaki-bunka.com/shisetsu/lhall/",
+              "https://www.zenkoubun.jp/search/hall_0100310.html",
+              "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+              "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2022-10-01",
+            "datePrecision": "day",
+            "endDate": "2027-09-30",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：収容定員1,530人（固定席1,440席、車椅子スペース6席、親子席8席、立見席76人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://isesaki-bunka.com/shisetsu/lhall/",
+              "https://www.zenkoubun.jp/search/hall_0100310.html",
+              "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+              "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1530,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：550席。公文協の施設詳細情報による。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://isesaki-bunka.com/shisetsu/lhall/",
+              "https://www.zenkoubun.jp/search/hall_0100310.html",
+              "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+              "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 550,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "正式名称は伊勢崎市文化会館、愛称はメガネのイタガキ文化ホール伊勢崎。命名権者は株式会社板垣。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://isesaki-bunka.com/shisetsu/lhall/",
+              "https://www.zenkoubun.jp/search/hall_0100310.html",
+              "https://www.city.isesaki.lg.jp/soshiki/senryakubu/koukyou/kanmin/18328.html",
+              "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/9862.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日は公文協、客席定員は施設公式座席案内、命名権者・契約期間は伊勢崎市公式情報で確認。"
       }
     },
     {
@@ -9994,16 +10314,133 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1997年5月11日開館。桐生市。現愛称は美喜仁桐生文化会館。登録名を維持。 公演の個別原典確認を意味しない。\n1997年5月11日開館（公文協）。所在地：桐生市織姫町2番5号。シルクホール最大1,517席、小ホール最大310席。愛称美喜仁桐生文化会館、正式名称桐生市市民文化会館。2021年2月1日契約開始、更新契約2024年2月1日～2027年1月31日。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.4046269, 139.3294737（桐生市公式地図リンクの座標；建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県桐生市織姫町2番5号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+            "https://www.zenkoubun.jp/search/hall_0100320.html",
+            "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+            "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+            "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1997年5月11日開館。公文協および地域創造の1997年記事で確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-05-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1997年竣工。文化庁の近代建築調査資料に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1997",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "愛称「美喜仁桐生文化会館」の現契約期間は2024年2月1日～2027年1月31日。桐生市公式発表で確認。正式名称は桐生市市民文化会館。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2024-02-01",
+            "datePrecision": "day",
+            "endDate": "2027-01-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "シルクホール：最大1,517席。桐生市の命名権契約資料に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ],
+            "spaceName": "シルクホール",
+            "value": 1517,
+            "unit": "seats",
+            "capacityType": "maximum_seats"
+          },
+          {
+            "text": "小ホール：最大310席。桐生市の命名権契約資料に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 310,
+            "unit": "seats",
+            "capacityType": "maximum_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧桐生市産業文化会館の老朽化を受けて整備。文化庁資料では坂倉建築研究所設計、1997年竣工と記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ]
+          },
+          {
+            "text": "公文協データベースではシルクホール1,527席・小ホール300席と掲載される一方、桐生市の命名権契約資料は最大1,517席・310席。数値の相違が未解消のため、市公式資料の値を採用し、相違を記録。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.kiryu.lg.jp/shisetsu/bunka/1005241.html",
+              "https://www.zenkoubun.jp/search/hall_0100320.html",
+              "https://www.city.kiryu.lg.jp/sangyou/1018165/1007007/1017191/1017508.html",
+              "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/024/index.html",
+              "https://www.bunkashisan.ne.jp/library/letter/backnumber/1997/26/3/8.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日・所在地・命名権期間・市公式の最大席数は桐生市および公文協等で確認。文化庁の建築調査資料で設計・竣工を確認。公文協のホール別席数とは資料相違あり。"
       }
     },
     {
@@ -10022,16 +10459,102 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1984年7月7日開館。高崎市文化会館。高崎芸術劇場とは別施設。 公演の個別原典確認を意味しない。\n1984年7月7日開館（公文協）。所在地：高崎市末広町23番地1。大ホール701席、車いす4席、立見55人、最大760人。小ホール定員100人。1984年、市制80周年記念事業として建設。少年科学館を併設。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.332822533034, 139.00639903778（高崎市公式GIS 高崎市文化会館；GIS施設ポイント）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県高崎市末広町23番地1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+            "https://www.zenkoubun.jp/search/hall_0100311.html",
+            "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1984年開館。運営者公式は昭和59年に市制80周年記念事業として建設と記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "開館日の日付について、公文協は1984年7月7日、運営者の利用手引きPDFは1984年7月1日と記載。日付の相違が未解消のため、年のみ確定。",
+            "type": "opening",
+            "verification": "conflict",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席701席、車椅子席4席、立見55人、最大収容人数760人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 760,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：定員100人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 100,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2階に高崎市少年科学館を併設。隣接する中央公民館を含む一帯は高崎市総合文化センターと称される。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ]
+          },
+          {
+            "text": "高崎芸術劇場とは別施設。会場IDを分けて管理する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/",
+              "https://www.zenkoubun.jp/search/hall_0100311.html",
+              "https://www.takasaki-foundation.or.jp/culture/b-kaikan/pdf/riyoutebiki.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。所在地・現行客席数・小ホール定員は運営者公式資料で確認。開館年は1984年で一致するが、日付は公文協（7月7日）と運営者PDF（7月1日）に相違があり、日単位では確定しない。"
       }
     },
     {
@@ -10055,16 +10578,144 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1982年11月3日開館。現愛称は昌賢学園まえばしホール。小ホールを運営者資料で確認。 公演の個別原典確認を意味しない。\n1982年11月3日開館。所在地：前橋市南町3丁目62番地1。小ホール定員693人（固定600席、立見93人）。固定席32席を外すと車いすスペース20席確保。愛称昌賢学園まえばしホール。市の契約一覧は2022～2026年度の5年間、学校法人昌賢学園。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.379896, 139.071018（昌賢学園まえばしホール位置候補；建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県前橋市南町三丁目62番地1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+            "https://maebashishibun.maebashi-cc.or.jp/shall",
+            "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+            "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+            "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+            "https://maebashishibun.maebashi-cc.or.jp/access"
+          ],
+          "note": "対象会場は施設内の小ホール。施設住所は会館全体の公式所在地。"
+        },
+        "timeline": [
+          {
+            "text": "1982年11月3日開館。施設公式概要に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2010年度に1年間休館し、耐震補強および大規模改修を実施。運営者の工事案内に記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2010",
+            "datePrecision": "year",
+            "endDate": "2011",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "2016年4月1日～2017年3月31日、大小ホール天井等の耐震補強工事に伴い全館休館。運営者の案内に記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2016-04-01",
+            "datePrecision": "day",
+            "endDate": "2017-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "2027年7月～2029年3月、大小ホール等の舞台機構設備更新を中心とした改修工事のため利用停止予定。2026年11月時点の公式告知。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2027-07",
+            "datePrecision": "month",
+            "endDate": "2029-03",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "小ホール：定員693人（固定席600席、立ち見93人）。車椅子スペース20席は固定席32席を取り外して確保する仕様。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ],
+            "spaceName": "小ホール",
+            "value": 693,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体の現名称は昌賢学園まえばしホール（前橋市民文化会館）。本レコードは施設内の小ホールを対象とする。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ]
+          },
+          {
+            "text": "2027年7月から2029年3月まで大小ホール等を利用停止する改修予定が公式告知されている。2026年11月30日時点では予定であり、実施済みとは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://maebashishibun.maebashi-cc.or.jp/gaiyo",
+              "https://maebashishibun.maebashi-cc.or.jp/shall",
+              "https://maebashishibun.maebashi-cc.or.jp/kaisyu_uketuke",
+              "https://maebashishibun.maebashi-cc.or.jp/info/20126.html",
+              "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/bunkakokusai/shisetsu/1/45561.html",
+              "https://maebashishibun.maebashi-cc.or.jp/access"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日・所在地・小ホール定員・改修履歴・2027～2029年の利用停止予定は施設運営者・前橋市公式情報で確認。施設単位の名称・住所を保持しつつ、対象が小ホールであることを明記。"
       }
     },
     {
@@ -10087,16 +10738,139 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2019年9月20日開館。高崎市。公式資料に大劇場・スタジオシアターが明記される。別ホールであることを明記し、既存の施設単位集計を維持。群馬音楽センターとは別施設。 公演の個別原典確認を意味しない。\n2019年9月20日開館、同日に開館記念演奏会。所在地：高崎市栄町9-1。大劇場2,027席（車いす5席を含む）。スタジオシアター：3間舞台568席、5間466席、7間389席（各車いす1席含む）。平土間の例は立見約1,000人＋2階98席。建物代表位置（暫定）：北緯36.321546、東経139.018475。大劇場とスタジオシアターは別ホール。既存の施設単位集計を維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "群馬県高崎市栄町9番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.takasaki-foundation.or.jp/theatre/about.php",
+            "https://www.city.takasaki.gunma.jp/page/3111.html",
+            "https://www.city.takasaki.gunma.jp/page/3115.html",
+            "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+            "https://www.takasaki-foundation.or.jp/theatre/st.php",
+            "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2019年9月20日開館。高崎財団の施設公式案内および高崎市公式ページで確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ],
+            "eventCode": "public_opening",
+            "date": "2019-09-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2019年9月20日に開館記念演奏会を開催。施設公式案内に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "2019-09-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大劇場：2,027席（車椅子席5席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ],
+            "spaceName": "大劇場",
+            "value": 2027,
+            "unit": "seats",
+            "capacityType": "seats"
+          },
+          {
+            "text": "スタジオシアター：3間舞台568席、5間舞台466席、7間舞台389席（各車椅子席1席を含む）。平土間利用時は例としてスタンディング約1,000人＋2階席98席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ],
+            "spaceName": "スタジオシアター",
+            "value": 568,
+            "unit": "seats",
+            "capacityType": "variable_seating"
+          },
+          {
+            "text": "音楽ホール：412席。施設概要に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ],
+            "spaceName": "音楽ホール",
+            "value": 412,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大劇場・スタジオシアター・音楽ホール・9つのスタジオ等からなる複合芸術劇場。施設単位の会場登録を維持し、各ホールを別施設IDに分割しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ]
+          },
+          {
+            "text": "1961年開館の群馬音楽センターの歴史と精神を継承・進化させる施設として整備されたが、群馬音楽センターとは別施設・別会場ID。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takasaki-foundation.or.jp/theatre/about.php",
+              "https://www.city.takasaki.gunma.jp/page/3111.html",
+              "https://www.city.takasaki.gunma.jp/page/3115.html",
+              "https://www.takasaki-foundation.or.jp/theatre/gt.php",
+              "https://www.takasaki-foundation.or.jp/theatre/st.php",
+              "https://www.takasaki-foundation.or.jp/theatre/usage_guide.php"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日・所在地・大劇場・スタジオシアター・音楽ホールの客席数は高崎財団および高崎市の公式資料で確認。既存の施設単位登録を維持し、ホール別の数値を内訳として記録。"
       }
     },
     {
