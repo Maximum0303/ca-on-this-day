@@ -8362,16 +8362,54 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1972年開館。2011年の東日本大震災で被災し使用中止。2023年7月2日に移転再建された新施設とは別集計。 公演の個別原典確認を意味しない。\n1972年開館。旧施設は現市役所本庁舎の敷地内で旧庁舎に隣接。2011年の震災被害により使用停止。新施設は泉町へ移転再建。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【開館】1972年12月：水戸市の新市民会館整備基本計画に、旧市民会館の開館年月として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mito.lg.jp/uploaded/attachment/1455.pdf",
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/3769.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【使用停止】2011年3月11日：東日本大震災で施設が破損し、市民会館業務の使用を停止。恒久的な閉館日とは区別する。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mito.lg.jp/uploaded/attachment/1455.pdf",
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/3769.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2011-03-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧市民会館は旧市役所本庁舎に隣接して所在。震災後、2013年12月28日まで市役所臨時庁舎として活用された。安全性の問題から泉町1丁目北地区への移転建替えが決定。旧施設の番地、客席数、恒久閉館日、解体日・解体完了日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/3769.html",
+              "https://www.city.mito.lg.jp/site/citypromotion/100922.html"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。旧施設の開館年月と震災後の使用停止、臨時庁舎利用を確認。新水戸市民会館とは移転前後の別施設として扱う。閉館日・解体日・旧施設住所・客席数は未確認。"
       }
     },
     {
@@ -8393,16 +8431,133 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1969年4月26日開館。現愛称はクラフトシビックホール土浦。施設単位の集計を維持。 公演の個別原典確認を意味しない。\n1969年4月26日開館。所在地：土浦市東真鍋町2-6。大ホール1,019席（1階593、2階426）、小ホール288席。1969年2月竣工、2018～2020年耐震補強・大規模改修、2020年3月耐震補強工事竣工。2024年3月6日国登録有形文化財に登録、2018～2020年改修。現愛称クラフトシビックホール土浦、契約2026年5月1日～2031年4月30日。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.0912357801, 140.2029755153（土浦市公式アクセス地図の表示中心；地図表示中心（施設ピン未照合））。\n判定：保留。画像上の位置関係に問題または施設建物との同定未了があり、座標は採用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "茨城県土浦市東真鍋町2番6号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.tsuchiura.lg.jp/kyoikuiinkai/bunka-rekishi/page012227.html",
+            "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf"
+          ],
+          "note": "土浦市公式の施設概要に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1969年2月：土浦市公式資料の施設概要に当初竣工年月として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf",
+              "https://www.city.tsuchiura.lg.jp/kyoikuiinkai/bunka-rekishi/page012227.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1969-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1969年4月26日：土浦市公式資料に竣工・開館の区別を伴う日付として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1969-04-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【耐震補強・大規模改修】2018年12月19日着工、2020年3月15日竣工。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf",
+              "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/news/page019426.html"
+            ],
+            "eventCode": "renovated",
+            "date": "2018-12-19",
+            "datePrecision": "day",
+            "endDate": "2020-03-15",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【リニューアルオープン】2020年5月24日：改修後のリニューアルオープン日として土浦市資料に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2020-05-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権期間】2026年5月1日～2031年4月30日：「クラフトシビックホール土浦」の愛称使用期間。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/shisei/shisei-jigyo/kokoku-namingrights/page017611.html"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2026-05-01",
+            "datePrecision": "day",
+            "endDate": "2031-04-30",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,019席（1階593席、2階426席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/kyoikuiinkai/bunka-rekishi/page012227.html",
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1019,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：固定席288席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/kyoikuiinkai/bunka-rekishi/page012227.html",
+              "https://www.city.tsuchiura.lg.jp/data/doc/1764573718_doc_49_0.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 288,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2024年3月6日、土浦市民会館（愛称：クラフトシビックホール土浦）が国の登録有形文化財（建造物）に登録された。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/news/page019426.html"
+            ]
+          },
+          {
+            "text": "現行愛称「クラフトシビックホール土浦」は株式会社クラフトとのネーミングライツによるもの。2026年5月1日から2031年4月30日までの契約期間を市公式一覧で確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tsuchiura.lg.jp/shisei/shisei-jigyo/kokoku-namingrights/page017611.html"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。竣工年月と開館日、改修工事期間とリニューアルオープン日、現行命名権期間を分けて記録。"
       }
     },
     {
@@ -8427,16 +8582,143 @@
       "verification": "confirmed",
       "note": "登録表記「茨城県文化センター」は管理者判断により同一施設として集計（2026-11-28）。別表記の原典確認は未実施。\n1966年4月11日開館。所在地：水戸市千波町東久保697。大ホール1,514席（オーケストラピット76席を含む）。県の2015年更新歴史紹介には大1,764席・小640席との記載。現行値との差の時期・理由は未確認。愛称ザ・ヒロサワ・シティ会館。県契約一覧では2019年4月～2028年3月、2022年・2025年更新。施設代表位置（暫定）：北緯36.3664995、東経140.4652931。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒310-0851 茨城県水戸市千波町東久保697番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ibarakiken-bunkacenter.com/access/"
+          ],
+          "note": "施設公式アクセス案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1966年4月：施設公式の60年史に開館年月として記載。公式資料は月までの記載のため、日単位の日付は補完しない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/pdf/roots_vol9.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館】2011年3月：東日本大震災による被害で一時的に利用を停止。正確な休館日・再開日そのものは未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/pdf/roots_vol9.pdf"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2011-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【再開記念事業】2012年8月：県民文化センター再開記念コンサートを開催。これは再開記念事業の日付であり、実際の再開館日とは断定しない。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/pdf/roots_vol9.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2012-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：通常配置の客席1,514席。オーケストラピット使用時は1,438席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/",
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_l.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1514,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "大ホール：オーケストラピット使用時1,438席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_l.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット使用時）",
+            "value": 1438,
+            "unit": "seats",
+            "capacityType": "concert_layout_capacity"
+          },
+          {
+            "text": "大ホール：車いす対応可能席6席。通常客席数との加算関係は別途明示されていないため、独立項目として記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_l.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：固定客席386席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_s.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 386,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：車いす対応可能席4席。固定客席386席と合わせて最大390席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_s.html",
+              "https://www.ibarakiken-bunkacenter.com/facilities/"
+            ],
+            "spaceName": "小ホール",
+            "value": 4,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：固定客席386席＋車いす席4席＝最大390席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/hall_s.html",
+              "https://www.ibarakiken-bunkacenter.com/facilities/"
+            ],
+            "spaceName": "小ホール",
+            "value": 390,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行名称「ザ・ヒロサワ・シティ会館」は施設公式サイトで使用されている。旧称は茨城県立県民文化センター。愛称契約の開始日・期間は今回未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ibarakiken-bunkacenter.com/facilities/",
+              "https://www.ibarakiken-bunkacenter.com/access/"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。開館は施設公式資料に従い1966年4月までを一次資料確認。日単位は未確認。大ホールのピット使用有無、小ホールの固定席・車いす席を分けて記録。"
       }
     },
     {
@@ -8456,16 +8738,93 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1965年9月15日開館。日立市民会館。多賀市民会館とは区別。 公演の個別原典確認を意味しない。\n1965年9月15日開館。所在地：日立市若葉町1丁目5番8号。大ホール1,309席（1階767、2階542）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.59652189964763, 140.655055909686（日立市民会館 公式地図リンクの座標；日立市民会館本体の屋根上（建物代表位置））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒317-0063 茨城県日立市若葉町1丁目5番8号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hitachi.lg.jp/shisetsu/kanko_bunka/1003914/1003915.html"
+          ],
+          "note": "日立市公式施設案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1965年9月15日：日立市民会館60年史に開館日および市制25周年記念式典の日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/010/649/r7d.06kisya.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1965-09-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館】2011年：東日本大震災の影響でイベントが中止となり、休館を余儀なくされた。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/010/649/r7d.06kisya.pdf",
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/003/389/bunnyabetu.pdf"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2011",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【再開記念事業】2013年10月：日立市民会館再開記念事業・再開記念のつどいを開催。再開日そのものは月までの確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/010/649/r7d.06kisya.pdf",
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/003/389/bunnyabetu.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2013-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,309人収容可能。市公式資料は人数表記で、座席形式の詳細は今回未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/shisetsu/kanko_bunka/1003914/1003915.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1309,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "市の施設沿革資料では、2013年1月から復旧・耐震補強等工事のため全館休館し、同年10月中旬から再開したと記載。2011年の震災後にホール以外の施設が2011年5月から利用再開した経緯もあるため、全館一律の休館期間とは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/003/389/bunnyabetu.pdf"
+            ]
+          },
+          {
+            "text": "2025年に開館60周年を迎えた。市民会館の初代緞帳は1965年の開館から2019年まで使用された。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/010/649/r7d.06kisya.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。開館日、震災後の休館・再開記念事業、現所在地、大ホール収容人数を確認。収容人数は固定席数と同義とせず、1,309人として記録。"
       }
     },
     {
@@ -8488,16 +8847,111 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1983年6月1日開館。つくば市立ノバホール。小ホールは2011年開館であり、使用ホールは断定しない。 公演の個別原典確認を意味しない。\n1983年6月1日開館。所在地：つくば市吾妻1-10-1（つくばセンタービル内）。ホール1,000席、小ホール可動席110人。小ホールは隣接する県施設の移管・改修後2011年開館。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.0813077, 140.1142759（つくばノバホールの施設位置候補；ノバホール本体の屋根上・建物代表位置）。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒305-0031 茨城県つくば市吾妻1丁目10番地1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.tcf.or.jp/novahall/facility/about/",
+            "https://www.city.tsukuba.lg.jp/shisetsu/bunkagakushu/1002778.html"
+          ],
+          "note": "施設運営者および市公式施設案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1983年6月10日：施設運営者の公式年譜に開館日として掲載。市の施設設置日および公文協の開館年月日は1983年6月1日とされ、日付の定義・差異は未解決。",
+            "type": "opening",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.tcf.or.jp/news/018678/",
+              "https://www.city.tsukuba.lg.jp/shisetsu/bunkagakushu/1002778.html",
+              "https://www.zenkoubun.jp/search/hall_0080244.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1983-06-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【小ホール開館】2011年：施設運営者の公式年譜に小ホール開館と記載。日付は年まで。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tcf.or.jp/news/018678/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2011",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定客席996席（1階679席、バルコニー一般席95席、2階222席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tcf.or.jp/novahall/facility/large-hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 996,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車いす用スペース4席。公式座席数1,000席の内訳に含まれる。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tcf.or.jp/novahall/facility/large-hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 4,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：総客席1,000席（固定客席996席＋車いす用スペース4席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tcf.or.jp/novahall/facility/large-hall/",
+              "https://www.city.tsukuba.lg.jp/shisetsu/bunkagakushu/1002778.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1000,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：可動席を含む最大定員110人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tcf.or.jp/novahall/facility/small-hall/",
+              "https://www.city.tsukuba.lg.jp/shisetsu/bunkagakushu/1002778.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 110,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "日付差異：つくば市公式施設概要は設置日を1983年6月1日、公文協は開館年月日を1983年6月1日と記載。一方、施設運営者の公式年譜は1983年6月10日を開館日としている。設置日と一般開館日の違いか、資料上の相違かは未解決。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.tcf.or.jp/news/018678/",
+              "https://www.city.tsukuba.lg.jp/shisetsu/bunkagakushu/1002778.html",
+              "https://www.zenkoubun.jp/search/hall_0080244.html"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。住所・現行客席数・小ホール開館年を確認。大ホール開館日は運営者年譜の6月10日と市・公文協の6月1日が一致せず、資料相違として保留。"
       }
     },
     {
@@ -8515,16 +8969,48 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1991年10月5日開園。公園単位の所在地確認であり、特設ステージの位置は未確認。 公演の個別原典確認を意味しない。\n公園全体は1991年10月5日開園（公演会場単独の開設日ではない）。管理センター所在地：ひたちなか市馬渡字大沼605-4（特設ステージの番地ではない）。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒312-0012 茨城県ひたちなか市馬渡字大沼605番地4",
+          "label": "管理センター所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hitachikaihin.jp/spot-guide/overview.html"
+          ],
+          "note": "公園公式サイトに掲載された管理センター所在地。公園敷地全域の代表住所と同義ではない。"
+        },
+        "timeline": [
+          {
+            "text": "【第1期開園】1991年10月5日：国営ひたち海浜公園公式概要に開園日として記載。国土交通省資料も同日を第1期開園日としている。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hitachikaihin.jp/spot-guide/overview.html",
+              "https://www.ktr.mlit.go.jp/ktr_content/content/000816572.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991-10-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "全体計画面積350ha、公式サイト掲載の供用面積237.1ha。公園型の屋外施設であり、常設ホールの固定席数・一律の最大収容人数は確認できない。イベントごとの仮設ステージ・観客規模とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hitachikaihin.jp/spot-guide/overview.html",
+              "https://www.ktr.mlit.go.jp/ktr_content/content/000816572.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。公園の第1期開園日、面積、管理センター所在地を確認。常設ホールではないため固定客席数・一律の収容人数は登録しない。"
       }
     },
     {
@@ -8549,16 +9035,63 @@
       "verification": "confirmed",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：公式の所在地は南町3丁目。2003年開業との施設情報あり。開業時の運営者資料が未確認のため保留。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：開業者を名乗るnote記事に2003年の水戸店開業と記載。記事著者と実際の運営者の同一性の独立確認が未了のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：2024年10月19日のChage公式告知と2026年7月11日の主催者公演案内に水戸club SONIC mito。開業時期の運営者原典未取得。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：運営者公式所在地、2024年10月19日Chage公式告知、2026年7月11日主催者案内の同名会場を照合。開業日の確定は別課題。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。\n所在地：水戸市南町3-3-43 小林ビル地下1階。運営者の現行案内は立見最大200人・椅子80席。チケットぴあ掲載は立見280人・椅子80席。立見の差の時期・理由は未確認、現行案内は運営者を優先。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：36.376585, 140.468332（club SONIC mito 位置候補；小林ビルの建物代表位置（B1F会場の入居建物））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "茨城県水戸市南町3丁目3番43号 小林ビル地下1階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://mito-sonic.com/hall/"
+          ],
+          "note": "運営者公式ホール案内の所在地。"
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "ホール：スタンディング最大200人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mito-sonic.com/hall/"
+            ],
+            "spaceName": "ホール（スタンディング）",
+            "value": 200,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "ホール：椅子使用時80席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mito-sonic.com/hall/"
+            ],
+            "spaceName": "ホール（椅子使用）",
+            "value": 80,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "運営者公式サイトに2026年11月の公演予定を掲載し、ホールレンタル・ライブ利用を案内。営業継続を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mito-sonic.com/schedule/",
+              "https://mito-sonic.com/hall/"
+            ]
+          },
+          {
+            "text": "開業年・開業日、改装履歴は今回確認できていない。公式ページに定員は公演内容により異なる場合がある旨の説明があるため、記載された200人・80席を利用形式別に分ける。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mito-sonic.com/hall/"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。運営者公式ページで所在地、ライブハウスとしての営業、スタンディング最大200人・椅子使用80席を確認。開業時期・改装履歴は未確認。"
       }
     },
     {
@@ -8581,16 +9114,72 @@
       "verification": "confirmed",
       "note": "2023年7月2日開館。所在地：水戸市泉町1丁目7番1号。大ホール2,000席（1階1,293、2階333、3階374）、車いす席最大26席（設置は催事により変動）。大ホール愛称グロービスホール、使用期間2023年4月1日～2033年3月31日。旧市民会館とは別敷地・別建物。施設代表位置（暫定）：北緯36.3792254、東経140.4648013。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒310-0026 茨城県水戸市泉町1丁目7番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.mito-hall.jp/access/"
+          ],
+          "note": "施設公式アクセス案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】2023年7月2日：水戸市公式ページに開館日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/54268.html",
+              "https://www.mito-hall.jp/outline/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2023-07-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "グロービスホール（大ホール）：固定客席2,000席（1階1,293席、2階333席、3階374席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mito-hall.jp/outline/hall-l.html"
+            ],
+            "spaceName": "グロービスホール（大ホール）",
+            "value": 2000,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "グロービスホール（大ホール）：車いす席最大26席。2,000席との加算関係は公式案内で明示されていないため、別項目で記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mito-hall.jp/outline/hall-l.html"
+            ],
+            "spaceName": "グロービスホール（大ホール）",
+            "value": 26,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧水戸市民会館から泉町1丁目北地区へ移転して再建された新施設。旧水戸市民会館（旧施設）とは別建物・別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/3769.html",
+              "https://www.city.mito.lg.jp/site/mito-cityciviccenter/54268.html",
+              "https://www.mito-hall.jp/access/"
+            ]
+          }
+        ],
+        "sourceNote": "茨城県施設情報整備 Round 1。開館日・所在地・グロービスホールの客席内訳を確認。車いす席最大26席は2,000席への加算関係が明示されていないため別記。旧水戸市民会館とは移転後の別施設。"
       }
     },
     {
