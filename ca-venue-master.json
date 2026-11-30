@@ -9196,7 +9196,7 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：栃木県連合教育会の沿革に旧栃木県教育会館の記録あり。登録名の宇都宮教育会館がどの施設・建物を指すか、公演当時の原典で未確認のため暫定維持。 公演の個別原典確認を意味しない。\n同定候補の栃木県教育会館は旧館を1935年に県庁前に建設、新館は1979年9月27日落成祝賀式典。登録名の宇都宮教育会館との同一性・公演使用建物は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -9204,8 +9204,17 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "同定候補として確認した栃木県教育会館の沿革：栃木県連合教育会の公式沿革は、旧館を1935年5月25日に県庁前に建設し、新館を1979年9月27日に現在地で落成祝賀式典と記録する。一方、CHAGE and ASKA公式HISTORYの1980年8月17日「旅立ちコンサート」は会場を「宇都宮教育会館」と表記する。両名称・建物の同一性、および公演で使われた建物は直接確認できていないため、これらの沿革・所在地・ホール情報を本登録会場の確定情報として転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tochigi-rk.jp/outline/",
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 1。C&A公式HISTORYの公演表記と栃木県連合教育会公式沿革を照合。栃木県教育会館（旧・新）の沿革は確認できたが、登録名「宇都宮教育会館」との同一性・公演使用建物を示す直接資料が未確認。住所、カテゴリ、運営状態、客席数は本登録会場の値として未確定。"
       }
     },
     {
@@ -9225,16 +9234,73 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：県公式の跡地整備資料と県立図書館の調査記録で旧施設を確認。旧館・新館の区別、公演時の使用ホール、開閉館の厳密な日付が未確定のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：地域建築専門紙の2025年記事に2016年閉館、ホールとオフィスの複合施設と記載。旧館大ホールと新館の使用終了時期を同一視せず暫定維持。 公演の個別原典確認を意味しない。\n県庁南正面のホール・オフィス複合施設は2016年閉館、解体後は芝生広場として暫定利用（報道）。大ホールの使用終了日とは区別。県は2026年7月14日、跡地整備事業の優先交渉権者を足利銀行と決定。完成・開業実績ではない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "宇都宮市本町12番1",
+          "label": "旧施設敷地所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.tochigi.lg.jp/b05/pref/reiki/kouhou/documents/gougai18-18-2.pdf"
+          ],
+          "note": "栃木県の公有財産資料に「元栃木会館敷地」の所在地として記載。建物の入口番地や公演時の導線住所とは区別する。"
+        },
+        "timeline": [
+          {
+            "text": "【落成】1963年3月：栃木県の公有財産資料に栃木会館の落成年月として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.tochigi.lg.jp/b05/pref/reiki/kouhou/documents/gougai18-18-2.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1963-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館】2016年：地域建設専門紙の記事に閉館年の記載。閉館の月日および大ホールの最終使用日は未確認。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jcpress.co.jp/wp01/?p=38388"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2016",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体作業】2016年10月：栃木県の公有財産資料に建物解体作業中と記載。解体完了日とは区別する。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.tochigi.lg.jp/b05/pref/reiki/kouhou/documents/gougai18-18-2.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2016-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "地域建設専門紙は、旧栃木会館をホールとオフィスの複合施設として紹介。県の公有財産資料は老朽化・耐震性不足・耐震補強工事の困難さを解体理由として記載。客席数・ホール別内訳は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.pref.tochigi.lg.jp/b05/pref/reiki/kouhou/documents/gougai18-18-2.pdf",
+              "https://www.jcpress.co.jp/wp01/?p=38388"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 1。県公式資料で1963年3月落成、2016年10月の解体作業を確認。2016年閉館年とホール・オフィス複合の性格は地域建設専門紙による二次資料。閉館日・最終公演日・客席数・解体完了日は未確認。"
       }
     },
     {
@@ -9255,7 +9321,7 @@
       "verification": "confirmed",
       "note": "【従前の備考】当時の校地の詳細未照合 市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1967年一の沢に開学、1999年改称、2000年清原キャンパスへ移転（学院・同窓会公式）。学内公演の場所は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：学院・同窓会公式の1967年一の沢開学、2000年清原移転と1981年登録公演の時期を照合。旧校地単位で確認し、使用建物は未特定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。\n学校として1967年開学（公演使用施設の開設日ではない）。1999年に作新学院大学女子短期大学部へ改称、2000年清原キャンパス（竹下町）へ移転。2026年度から共学化し作新学院大学短期大学部に改称。旧校地での公演とは区別。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -9263,8 +9329,24 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "学校沿革：作新学院女子短期大学は1967年4月に一の沢キャンパスで開学。1999年に作新学院大学女子短期大学部へ改称し、2000年に清原キャンパス（竹下町）へ移転。これらは学校・校地の沿革であり、1981年11月13日の公演に使用された建物・講堂の開設時期や名称を示すものではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakushin-u.ac.jp/common/sysfile/content_blocks/ID00000201binary2.pdf",
+              "https://www.sakushin.ac.jp/about/history/"
+            ]
+          },
+          {
+            "text": "C&A公式HISTORYは1981年11月13日の学園祭ツアー会場を「作新学院女子短大」と掲載。公演使用建物、会場内の場所、当日の客席数は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 1。作新学院大学女子短期大学部の公式自己点検評価資料で1967年一の沢開学、1999年改称、2000年清原キャンパス移転を確認。C&A公式HISTORYで1981年11月13日の会場表記を確認。学校沿革と個別建物の沿革を混同せず、講堂名・建物開設日・住所・定員は未確認。"
       }
     },
     {
@@ -9288,16 +9370,86 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：1980年4月7日開館。宇都宮市。宇都宮文化会館の別表記の原典確認は未実施のため暫定区分を維持。 公演の個別原典確認を意味しない。 既存備考：市区町村は暫定分類。個別の所在地・同一性の原典照合は今後実施。 登録表記「宇都宮文化会館」は管理者判断により同一施設として集計（2026-11-28）。別表記の原典確認は未実施。 ／ 施設資料照合（2026-11-28）：NHK交響楽団の1984年公演ポスター書誌は正式名称の宇都宮市文化会館。登録別名との同一性を直接裏付けないため管理者判断の既存集計を維持。 公演の個別原典確認を意味しない。\n1980年4月7日開館。所在地：宇都宮市明保野町7-66。大ホール2,000席、小ホール500席。大ホール2,000人、小ホール500人（協会の施設案内）。2015年11月から17か月の大規模改修後、再開館。施設代表位置（暫定）：北緯36.547172、東経139.868163。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "栃木県宇都宮市明保野町7-66",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0090272.html",
+            "https://www.utsunomiya-cvb.org/spot/detail_30155.html"
+          ],
+          "note": "全国公立文化施設協会および宇都宮観光コンベンション協会の施設案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1980年4月7日：全国公立文化施設協会の施設情報に開館年月日として記載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0090272.html",
+              "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/007/774/bunkakaikan.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980-04-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】2015年11月から17か月間にわたり大規模改修工事を実施。終了月は2017年4月と算定できるが、完了日・再開館日は日単位で未確認。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.utsunomiya-cvb.org/spot/detail_30155.html",
+              "https://utsunomiya-convention.jp/facilities/8"
+            ],
+            "eventCode": "renovated",
+            "date": "2015-11",
+            "datePrecision": "month",
+            "endDate": "2017-04",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：2,000席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0090272.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2000,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：500席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0090272.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 500,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2015年11月から17か月間の大規模リニューアル工事後、施設は再スタートしたと宇都宮観光コンベンション協会が案内。再開館の正確な日付は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.utsunomiya-cvb.org/spot/detail_30155.html",
+              "https://utsunomiya-convention.jp/facilities/8"
+            ]
+          }
+        ],
+        "sourceNote": "栃木県施設情報整備 3.9.9 Round 1。全国公立文化施設協会の施設情報と宇都宮市・観光関係資料で開館日、所在地、大小ホール席数、2015年11月開始の17か月改修を確認。改修完了・再開館の日単位、座席の細部、別表記「宇都宮文化会館」の原典確認は未実施。"
       }
     },
     {
