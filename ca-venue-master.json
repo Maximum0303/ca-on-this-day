@@ -3885,16 +3885,100 @@
       "verification": "confirmed",
       "note": "所在地：盛岡市内丸13番1号。1973年3月25日竣工、4月1日開館。大ホール1,991席（1階1,287席、2階400席、3階304席）、中ホール602席。2023年4月1日から愛称「トーサイクラシックホール岩手」。命名権協会の一覧では更新契約2025年4月1日～2028年3月31日（県契約原本は再確認対象）。2026年4月14日付の施設告知で大ホール大規模修繕に伴う貸出停止を案内。地図上の施設代表位置（概略）：北緯39.70360、東経141.15470（NAVITIME掲載座標・検索結果、地図画像未取得）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：39.7036, 141.1547。\n比較・候補座標：39.703519, 141.154659（公式アクセスページのGoogleマップリンク；公式地図の施設ポイント）。\n判定：既存値を維持。比較候補がある場合も修正は適用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岩手県盛岡市内丸13番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.iwate-kenmin.jp/facility/about/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1973年3月25日：施設公式概要に竣工日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/facility/about/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1973-03-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1973年4月1日：施設公式概要に開館日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/facility/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1973-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権契約】愛称「トーサイクラシックホール岩手」は2023年4月1日から使用。岩手県の2026年4月1日現在の契約更新一覧では、現契約期間を2025年4月1日～2028年3月31日と掲載。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/6014/",
+              "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/063/444/nr202603.pdf"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【大ホール設備更新・貸出停止予定】2026年12月13日～2027年3月20日、大ホールの電動吊物装置・舞台照明調光設備の更新工事に伴い、大ホールおよび関連施設は貸出停止予定。中ホール・展示室・会議室等は通常貸出。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/10872/"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2026-12-13",
+            "datePrecision": "day",
+            "endDate": "2027-03-20",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：収容人数1,991席。1階1,287席（車椅子席9席・オーケストラピット含む）、2階400席、3階304席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/facility/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1991,
+            "unit": "seats",
+            "capacityType": "seats"
+          },
+          {
+            "text": "中ホール：収容人数602席（車椅子席2席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iwate-kenmin.jp/facility/"
+            ],
+            "spaceName": "中ホール",
+            "value": 602,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "岩手県 第3番・施設情報初回点検 Round 1（2026-11-30）。所在地・竣工日・開館日・大中ホール席数は施設公式情報で確認。愛称開始日と現契約期間は施設公式告知および岩手県の契約更新一覧で確認。2026年12月13日～2027年3月20日の大ホール貸出停止は施設公式告知による予定情報。改修工事の完了・再開実績は未確認のため、予定として記録。"
       }
     },
     {
@@ -3918,16 +4002,104 @@
       "verification": "confirmed",
       "note": "所在地：一関市大手町2-16。1984年11月開館（全国公立文化施設協会では11月1日）。2026年5月1日から2031年3月31日まで命名権愛称「SWS東日本シビックホール一関」。運営者の現行案内は大ホール1,205席、中ホール470席。全国公立文化施設協会の掲載値は大1,217席・中472席で、座席構成・時点の差は未確認。地図上の施設代表位置（暫定）：北緯38.92827、東経141.13416（AreaNote GO掲載座標）。MapFan掲載の度分秒値からの換算は38.92826、141.13338で差があるため位置再照合対象。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：38.92827, 141.13416。\n比較・候補座標：38.9282721, 141.1341637（AreaNote GO 基本値；施設周辺代表点）／38.9282653, 141.1333789（MapFan；地図サービス）。\n判定：既存値を維持。比較候補がある場合も修正は適用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岩手県一関市大手町2-16",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ichi-bun.com/facility/index.html",
+            "https://www.city.ichinoseki.iwate.jp/archive/p20260420110512"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1984年11月：施設公式概要に昭和59年11月開館と掲載。日単位の開館日は今回確認できていないため、月単位で記録。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ichi-bun.com/facility/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権契約】愛称「SWS東日本シビックホール一関」の使用期間は2026年5月1日～2031年3月31日。正式名称は一関文化センター。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ichinoseki.iwate.jp/archive/p20260420110512"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2026-05-01",
+            "datePrecision": "day",
+            "endDate": "2031-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,205席（1階820席、2階385席）。車椅子スペース6席、親子室2室（全6席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ichi-bun.com/facility/data01.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1205,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車椅子スペース6席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ichi-bun.com/facility/data01.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "中ホール：固定席470席。車椅子スペース2席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ichi-bun.com/facility/data02.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 470,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：車椅子スペース2席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ichi-bun.com/facility/data02.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 2,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設の正式名称は一関文化センター。命名権愛称はSWS東日本シビックホール一関。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ichinoseki.iwate.jp/archive/p20260420110512"
+            ]
+          }
+        ],
+        "sourceNote": "岩手県 第3番・施設情報初回点検 Round 1（2026-11-30）。所在地・開館年月は施設公式概要で確認。大中ホールの固定席数および車椅子スペースは施設公式ページで確認。愛称と契約期間は一関市の公式発表で確認。開館日の正確な日付、過去の大規模改修・休館履歴は未確認。"
       }
     },
     {
@@ -3953,16 +4125,94 @@
       "verification": "confirmed",
       "note": "所在地：盛岡市本宮5丁目4-1。1989年に盛岡市アイスアリーナとして開館。2017年4月、通年フロア施設の盛岡市総合アリーナに改修・再開（日本政府観光局）。同一建物であり、別施設の盛岡市アイスリンクとは区別する。2016年7月から愛称「盛岡タカヤアリーナ」（二次資料）、現契約2024年4月1日～2029年3月31日。運営者案内の観覧席3,098席、盛岡広域スポーツコミッションの収容観客数5,058人。2026年3月更新の観光コンベンション協会案内は2・3階固定3,053席と記載し、各構成・差の理由は未確認。地図上の施設代表位置（概略）：北緯39.69086、東経141.12039（二次資料）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：39.69086, 141.12039。\n判定：画像上の位置関係は確認したが、施設建物との最終同定または代表点の採否は未判断。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岩手県盛岡市本宮五丁目4番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【設置・開館】1989年11月25日：盛岡市の社会体育施設概要に設置年月日として掲載。盛岡市の施設紹介も1989年開館と記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf",
+              "https://www.city.morioka.iwate.jp/shisei/morioka_profile/1009298.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1989-11-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【リニューアルオープン】2017年4月1日：盛岡市の社会体育施設概要にリニューアルオープン日として掲載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2017-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "盛岡市の社会体育施設概要：収容人員5,058人（固定席3,053席、ロイヤルボックス45席、移動席960席、立見席1,000席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf"
+            ],
+            "spaceName": "アリーナ",
+            "value": 5058,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "盛岡市の社会体育施設概要：固定席3,053席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf"
+            ],
+            "spaceName": "観覧席",
+            "value": 3053,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "指定管理者の施設案内は観覧席3,098席と掲載。市の施設概要にある固定席3,053席とは数値が異なる。算定対象・時点の差は確認できていないため、別値として保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://morioka-sport.or.jp/facility/arena/"
+            ],
+            "spaceName": "観覧席（指定管理者案内）",
+            "value": 3098,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "収容人数5,058人は固定席・ロイヤルボックス・移動席・立見席の合計。固定席3,053席と、指定管理者案内の観覧席3,098席は資料間で数値が異なる。算定対象の違いが確認できるまで単一の座席数に統合しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/054/532/R7.6syo2.pdf",
+              "https://morioka-sport.or.jp/facility/arena/"
+            ]
+          }
+        ],
+        "sourceNote": "岩手県 第3番・施設情報初回点検 Round 1（2026-11-30）。所在地・設置年月日・2017年リニューアルオープン・収容人員5,058人と内訳は盛岡市公式資料で確認。指定管理者公式案内の観覧席3,098席も確認したが、市資料の固定席3,053席との差の理由は未解決。座席数は資料別に保持し、一本化していない。命名権の開始時期・現契約期間は今回の一次資料確認対象外。"
       }
     },
     {
@@ -3982,16 +4232,51 @@
       "verification": "provisional-location",
       "note": "まきば園所在地による暫定分類。2001年の特設ステージ位置は未確認。 ／ 施設資料照合（2026-11-28）：農場運営者公式のまきば園所在地は雫石町丸谷地36-1。C&A公式年譜は2001年の小岩井農場出演を記載するが、農場全体のうち実際に設営された区画は特定できない。 公演の個別原典確認を意味しない。\n公式年譜のイベント名は「KOIWAI ROCK FARM2001」。仮設ステージの固定客席数・建物開館日は設定しない。当時の会場区画・収容人数・座標は未確認。現在のまきば園の代表座標を代用しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【農場開設】1891年1月1日：運営会社の公式沿革に小岩井農場の開設日として掲載。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.koiwai.co.jp/history"
+            ],
+            "eventCode": "other",
+            "date": "1891-01-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【観光事業本格開始】1967年：運営会社の公式沿革に観光事業を本格的に開始した年として掲載。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.koiwai.co.jp/history"
+            ],
+            "eventCode": "other",
+            "date": "1967",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "CHAGE and ASKA公式HISTORYは、2001年8月11日に小岩井農場で野外イベント「KOIWAI ROCK FARM2001」へ出演したと記載。農場内の実際の開催区画・仮設ステージ位置・当時の収容人数は未特定。現在のまきば園所在地を当時の公演会場住所・座標として代用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/2000.php"
+            ]
+          }
+        ],
+        "sourceNote": "岩手県 第3番・施設情報初回点検 Round 1（2026-11-30）。農場開設日1891年1月1日および観光事業本格開始1967年は運営会社公式沿革で確認。2001年8月11日のKOIWAI ROCK FARM2001出演はCHAGE and ASKA公式HISTORYで確認。小岩井農場は広大な農場であり、公演時の区画・仮設ステージ・正確な所在地・収容人数は未確認。まきば園の現住所・代表座標を公演地点として流用しない。"
       }
     },
     {
