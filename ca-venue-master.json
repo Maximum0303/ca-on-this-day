@@ -7910,16 +7910,46 @@
       "verification": "confirmed",
       "note": "アリオス本館の旧施設。統合しない。\n1966年4月落成（開館日未確認）。旧県立平商業高校の校庭に建設。旧平市民会館跡にアリオス本館が整備され、2008年4月に第一次オープン。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【竣工・落成】1966年4月：いわき市公式の沿革で平市民会館の落成月を確認。一般利用開始日・落成式の日付は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.iwaki.lg.jp/www/contents/1475578924917/index.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1966-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧平市民会館は約40年間市民に利用された後、跡地にいわき芸術文化交流館アリオス本館が整備された。旧施設の閉館日・解体完了日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.iwaki.lg.jp/www/contents/1475578924917/index.html",
+              "https://iwaki-alios.jp/summary"
+            ]
+          },
+          {
+            "text": "アリオス整備に関する要求水準書の転載資料には、平市民会館の解体工事を別途発注し、第一期工事の引渡し前に解体する計画が記載されている。実際の解体完了日を示す資料としては扱わない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://paperzz.com/doc/5719142/%E6%A5%AD%E5%8B%99%E8%A6%81%E6%B1%82%E6%B0%B4%E6%BA%96%E6%9B%B8---%E3%81%84%E3%82%8F%E3%81%8D%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E9%A4%A8%E3%82%A2%E3%83%AA%E3%82%AA%E3%82%B9"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。いわき市公式資料で1966年4月落成と旧施設の沿革を確認。跡地にアリオス本館が整備されたことから閉館済みと判定。閉館日・解体完了日・所在地・客席数は未確認。既存の会場名・別名・note・sources・座標・verificationは変更対象外。"
       }
     },
     {
@@ -7939,16 +7969,81 @@
       "verification": "confirmed",
       "note": "郡山総合体育館。\n所在地：郡山市豊田町3番10号。大体育館最大5,013席（移動観覧席を含む、改修後案内）。2018年度から宝来屋本店が命名権スポンサー。2025年度から宝来屋郡山総合体育館を宝来屋ボンズアリーナに変更すると発表（市の現行案内でも新愛称を確認）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：37.397365, 140.36392（郡山総合体育館 公式地図表示中心；大体育館棟の屋根上（建物代表位置候補））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県郡山市豊田町3番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.koriyama.lg.jp/soshiki/44/1662.html",
+            "https://kaiseizan-koriyama.jp/facility-01"
+          ],
+          "note": "郡山市および現指定管理者の施設案内に掲載された所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1974年1月21日：郡山市のスポーツ施設一覧に竣工年月日として掲載。開館日とは区別する。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.koriyama.lg.jp/uploaded/attachment/113189.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1974-01-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修工事期間】2024年3月1日〜2025年3月31日：改修工事の施工期間として掲載。期間末日を工事完了の実績日とは断定しない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kaiseizan-koriyama.jp/archives/sougotaikukan"
+            ],
+            "eventCode": "renovated",
+            "date": "2024-03-01",
+            "datePrecision": "day",
+            "endDate": "2025-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大体育館：最大5,013席（移動観覧席を含む）。現行施設案内に掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.koriyama.lg.jp/soshiki/44/1662.html",
+              "https://kaiseizan-koriyama.jp/facility-01"
+            ],
+            "spaceName": "大体育館",
+            "value": "5013",
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行施設名「宝来屋 ボンズアリーナ」は郡山総合体育館の愛称として市・指定管理者の案内に使用されている。命名権契約の全期間・過去の愛称変遷は今回の調査対象外。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.koriyama.lg.jp/soshiki/44/1662.html",
+              "https://kaiseizan-koriyama.jp/facility-01"
+            ]
+          },
+          {
+            "text": "2024年3月から2025年3月まで改修工事が設定され、観客席を5,013席に増設するアリーナ化が行われた。工事完了日の独立した一次資料は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kaiseizan-koriyama.jp/archives/sougotaikukan"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。郡山市公式資料・現指定管理者の案内で所在地と最大観客席数、郡山市資料で竣工日、工事案内で改修工事期間を確認。竣工日と開館日を区別。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
@@ -7973,16 +8068,83 @@
       "verification": "confirmed",
       "note": "所在地：会津若松市城東町12-1。1994年6月27日開館。総1,758席（1階1,158席、うち車いす用6席、2階600席）。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：37.4875693361, 139.938032627（會津風雅堂 施設位置；會津風雅堂本体の屋根上（建物代表位置））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県会津若松市城東町12-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0070220.html",
+            "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+          ],
+          "note": "全国公立文化施設協会および会津若松市資料の所在地表記。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1994年6月27日：全国公立文化施設協会の施設情報および会津若松市資料に開館日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0070220.html",
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-06-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,752席。車いす席6席は別項目。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": "1752",
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車いす席6席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": "6",
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：総定員1,758席（固定席1,752席＋車いす席6席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0070220.html",
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": "1758",
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "会津若松市の施設案内では、舞台芸術を中心とする文化活動の発表・創作の場として紹介されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。全国公立文化施設協会および会津若松市公式資料で開館日・所在地・客席内訳を確認。固定席と車いす席を分けて記録。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
@@ -8002,16 +8164,41 @@
       "verification": "confirmed",
       "note": "所在地：郡山市清水台1-6-16。運営者はSmall・Regularの収容平面図を掲載。定員数の本文確認はできず、構成別数値は保留。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n比較・候補座標：37.398871, 140.382521（HIP SHOT JAPAN 公式地図リンクの座標；八幡ビルの建物代表位置（B1F会場の入居建物））。\n判定：座標候補として記録。最終採用・マスター座標への確定反映は未実施。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県郡山市清水台1-6-16",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://hip-shot.com/access/"
+          ],
+          "note": "運営者公式アクセス案内の所在地。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "運営者公式サイトで公演スケジュールおよびホールレンタルを案内しており、営業・公演活動を継続している。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hip-shot.com/access/",
+              "https://hip-shot.com/rental/"
+            ]
+          },
+          {
+            "text": "運営者はSmall収容・Regular収容の2種類の平面図を掲載しているが、収容人数は利用条件により異なるため別途問い合わせとしている。公式の固定定員・形式別定員は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hip-shot.com/rental/",
+              "https://hip-shot.com/spec/"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。運営者公式アクセス・レンタル・仕様ページで所在地、ライブハウスとしての営業、収容形式を確認。公式ページが定員数を個別問い合わせとしているため数値は記載しない。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
@@ -8032,16 +8219,82 @@
       "verification": "confirmed",
       "note": "大ホールの愛称差。\n建物代表位置（地理院地図画像照合済み・測地系未確認）：北緯37.0497808、東経140.8896256（商用地図由来）。\n座標画像照合（2026-11-29）：地理院地図の写真レイヤー画像で、表示位置37.049781, 140.889627の十字がアリオスの大ホールを含む建物本体の屋根上に位置することを確認。既存座標との差は約0.13m。建物代表位置として既存値を維持する。画像上に撮影時期の表示はなく、撮影時期は未確認。座標はホール内の客席・舞台位置ではない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県いわき市平字三崎1番地の6",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://iwaki-alios.jp/summary"
+          ],
+          "note": "いわきアリオス公式施設概要の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】2008年4月8日：いわきアリオス本館の第1次オープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://iwaki-alios.jp/summary"
+            ],
+            "eventCode": "public_opening",
+            "date": "2008-04-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【グランドオープン】2009年5月2日：第2期工事を経てグランドオープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://iwaki-alios.jp/summary"
+            ],
+            "eventCode": "public_opening",
+            "date": "2009-05-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "アルパイン大ホール：通常時1,705席（車いす席8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://iwaki-alios.jp/facilities/main-hall"
+            ],
+            "spaceName": "アルパイン大ホール",
+            "value": "1705",
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "アルパイン大ホール：車いす席8席（通常時1,705席に含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://iwaki-alios.jp/facilities/main-hall"
+            ],
+            "spaceName": "アルパイン大ホール",
+            "value": "8",
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "「アルパイン大ホール」はネーミングライツ・パートナーのアルプスアルパイン株式会社を表示する現行愛称。契約開始日・期間は今回未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://iwaki-alios.jp/facilities/main-hall"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。いわきアリオス公式施設概要・大ホール案内で所在地、開館日、グランドオープン日、通常時客席数および車いす席数を確認。座席数は車いす席を含む総数として記録。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
@@ -8059,16 +8312,39 @@
       "verification": "confirmed",
       "note": "施設全体所在地：いわき市常磐藤原町蕨平50（シアター単独番地ではない）。ウォーターパーク内のビーチシアターで昼・夜のショーを開催する施設。スプリングパーク・プラザとは別会場。運営者の旧ブログに有料指定席新設・座席増加の記録あり。現行総定員は未確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県いわき市常磐藤原町蕨平50",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hawaiians.co.jp/guide/access/"
+          ],
+          "note": "スパリゾートハワイアンズ施設全体の所在地。ビーチシアター単独の住所ではない。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "運営者公式案内では、ウォーターパーク内ビーチシアターを昼・夜のショー会場として案内し、プレミアム・SS・S・A・B・C等の席種を設けている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hawaiians.co.jp/show-event/seat/"
+            ]
+          },
+          {
+            "text": "現行の公式案内から座席区分は確認できるが、ビーチシアターの総席数・最大収容人数は確認できないため未記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hawaiians.co.jp/show-event/seat/"
+            ]
+          }
+        ],
+        "sourceNote": "福島県施設情報整備 Round 2。スパリゾートハワイアンズ公式アクセス・ショー予約案内で施設全体の所在地、ビーチシアターの現行利用および席種を確認。シアター単独の住所・総定員・開設日は未確認。既存の会場名・別会場との区別・座標は変更対象外。"
       }
     },
     {
