@@ -1,0 +1,28 @@
+/* 共通バージョンフッター Ver.3.9.0 */
+#ca-footer-build {
+  width: 100%;
+  text-align: right;
+}
+#ca-footer-version,
+#lm-version,
+#va-version {
+  display: block;
+  width: 100%;
+  margin: 10px 0 0;
+  color: var(--gold-light, var(--gold, #f8e2ba));
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+#ca-footer-data {
+  display: block;
+  width: 100%;
+  margin-top: 2px;
+  color: var(--muted, #bacade);
+  font-size: 11px;
+  line-height: 1.8;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
