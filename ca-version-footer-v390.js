@@ -29,7 +29,7 @@
     const venueNode = document.getElementById('va-version');
     if (!mainNode && !mapNode && !venueNode) return;
 
-    const needsVenueMaster = Boolean(mapNode || venueNode);
+    const needsVenueMaster = Boolean(mainNode || mapNode || venueNode);
     const eventPromise = getJson(EVENT_DATA_URL).catch(() => null);
     const masterPromise = needsVenueMaster
       ? getJson(VENUE_MASTER_URL).catch(() => null)
@@ -44,7 +44,7 @@
       : '読込失敗';
 
     if (mainNode) {
-      setText(mainNode, `画面 Ver.${SCREEN_VERSION} ／ 公演データ Ver.${eventVersion}`);
+      setText(mainNode, `画面 Ver.${SCREEN_VERSION} ／ 公演データ Ver.${eventVersion} ／ 会場マスター Ver.${masterVersion}`);
       const count = Array.isArray(events?.events)
         ? `${events.events.length.toLocaleString('ja-JP')}件`
         : '未読込';
@@ -61,7 +61,7 @@
       const observer = new MutationObserver(() => setText(node, expected()));
       observer.observe(node, {childList: true, subtree: true, characterData: true});
     };
-    if (mainNode) watch(mainNode, () => `画面 Ver.${SCREEN_VERSION} ／ 公演データ Ver.${eventVersion}`);
+    if (mainNode) watch(mainNode, () => `画面 Ver.${SCREEN_VERSION} ／ 公演データ Ver.${eventVersion} ／ 会場マスター Ver.${masterVersion}`);
     if (mapNode) watch(mapNode, () => `${common} ／ 会場マスター Ver.${masterVersion}`);
     if (venueNode) watch(venueNode, () => `${common} ／ 会場マスター Ver.${masterVersion}`);
   }
