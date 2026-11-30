@@ -7452,16 +7452,54 @@
       "verification": "confirmed",
       "note": "市民文化センターとは別施設。1987年の公演も旧施設表記を維持。\n1958年落成（開館日未確認）。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【竣工・完成】1958年10月：郡山市中央図書館のレファレンス回答が『郡山市史 第6巻 現代』に基づき、1958年10月落成と記載。市の歴史資料も1958年の市民会館落成を確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000283127",
+              "https://www.city.koriyama.lg.jp/soshiki/23/3390.html",
+              "https://adeac.jp/koriyama-city/texthtml/d100010/ct00000001/ht002430"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1958-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】1990年6月：郡山市中央図書館のレファレンス回答は、1990年3月議会で取り壊しが決定され、同年6月に工事が行われたと記載。解体完了日および閉館日は未確認。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000283127"
+            ],
+            "eventCode": "demolished",
+            "date": "1990-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "郡山市民文化センターとは別施設。旧市民会館は麓山地区に所在したことを市の歴史資料で確認できるが、旧建物の番地・客席数は今回確認できていない。閉館日と解体完了日は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000283127",
+              "https://adeac.jp/koriyama-city/texthtml/d100010/ct00000001/ht002430"
+            ]
+          }
+        ],
+        "sourceNote": "福島県 Ver.3.9.7 施設情報点検 Round 1。旧施設の竣工時期と解体工事時期を確認。開館日・閉館日・解体完了日・番地・客席数は未確認のため補完していない。"
       }
     },
     {
@@ -7484,16 +7522,158 @@
       "verification": "confirmed",
       "note": "登録表記「福島文化センター」はサイト管理者の判断に基づき同一施設として集計（2026-11-28）。別表記の一次資料による同一性確認は未実施。\n建物代表位置（地理院地図画像照合済み・測地系未確認）：北緯37.768086、東経140.473133（商用地図由来）。\n座標画像照合（2026-11-29）：地理院地図の写真レイヤー画像で、表示位置37.768088, 140.473133の十字がとうほう・みんなの文化センター本体の屋根上に位置することを確認。既存座標との差は約0.22m。建物代表位置として既存値を維持する。画像上に撮影時期の表示はなく、撮影時期は未確認。座標はホール内の客席・舞台位置ではない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県福島市春日町5-54",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.fcp.or.jp/culture/greeting/"
+          ],
+          "note": "文化会館の所在地。施設公式サイトの案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1970年9月1日：全国公立文化施設協会の施設登録に開館年月日を記載。施設公式の館長挨拶は昭和45（1970）年開館と説明。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0070200.html",
+              "https://www.fcp.or.jp/culture/greeting/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館・休業】2024年7月：地震被害を受けた大ホール客席天井と老朽化した空調設備の改修工事に伴い文化会館が休館。正確な休館日は今回未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.fukushima.lg.jp/sec/11055a/bunkacenter202509.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2024-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【再開】2026年9月1日：改修工事後の文化会館再開館。2026年9月の公式案内で9月1日から再開館したことを確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/news/202609/101436.html"
+            ],
+            "eventCode": "reopened",
+            "date": "2026-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2024年7月 ～ 2026年9月1日：大ホール客席天井の復旧・改修、空調設備更新等。休館開始は2024年7月（年月まで）、再開館日は2026年9月1日。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.fukushima.lg.jp/sec/11055a/bunkacenter202509.html",
+              "https://www.fcp.or.jp/culture/news/202609/101436.html"
+            ],
+            "eventCode": "renovated",
+            "date": "2024-07",
+            "datePrecision": "month",
+            "endDate": "2026-09-01",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席 1,752席（公式施設案内の客席数。車いす席6席は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/",
+              "https://www.fcp.or.jp/culture/qanda/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1752,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車いす席 6席（公式施設案内の1階客席欄に別記。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：最大収容人数 1,758席（固定席1,752席と車いす席6席の合計。全国公立文化施設協会の登録値とも一致。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/",
+              "https://www.zenkoubun.jp/search/hall_0070200.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1758,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：固定席 379席（公式施設案内の客席数。車いす席5席は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/"
+            ],
+            "spaceName": "小ホール",
+            "value": 379,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：車いす席 5席（公式施設案内に別記。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/"
+            ],
+            "spaceName": "小ホール",
+            "value": 5,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "小ホール：最大収容人数 384席（固定席379席と車いす席5席の合計。全国公立文化施設協会の登録値とも一致。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fcp.or.jp/culture/facility/",
+              "https://www.zenkoubun.jp/search/hall_0070200.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 384,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設状態：2024年7月から改修工事で休館し、2026年9月1日に再開館したことを施設公式の案内で確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.fukushima.lg.jp/sec/11055a/bunkacenter202509.html",
+              "https://www.fcp.or.jp/culture/news/202609/101436.html"
+            ]
+          }
+        ],
+        "sourceNote": "福島県 Ver.3.9.7 施設情報点検 Round 1。公式施設案内の固定席と車いす席を分けて記録し、合計値を併記。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
@@ -7513,16 +7693,66 @@
       "verification": "confirmed",
       "note": "會津風雅堂とは別施設。\n1959年12月20日落成（開館日未確認）。市立会津図書館の写真目録解説では旧公会堂の解体後、1959年12月に市民会館・中央公民館を建設。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【竣工・完成】1959年12月20日：会津若松市の市政年表に市民会館落成日として記載。市立会津図書館のデジタルアーカイブ解題も1959年12月に市民会館・中央公民館が建設されたと記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024090200025/file_contents/04.pdf",
+              "https://adeac.jp/city-aizuwakamatsu/catalog/mp600015-100070"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1959-12-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館・営業終了】1994年10月：会津若松市教育委員会の沿革資料に市民会館廃止と記載。日単位の廃止日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "1994-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【解体】1995年3月：会津若松市教育委員会の沿革資料に市民会館取り壊しと記載。日単位の完了日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ],
+            "eventCode": "demolished",
+            "date": "1995-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "會津風雅堂とは別施設。旧公会堂を1959年5月に解体し、同年12月に市民会館と中央公民館を建設した経緯を市立会津図書館のデジタルアーカイブで確認。旧市民会館の所在地番地・客席数は今回確認できていない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://adeac.jp/city-aizuwakamatsu/catalog/mp600015-100070",
+              "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024073000055/file_contents/zentaiban.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "福島県 Ver.3.9.7 施設情報点検 Round 1。市政年表・教育委員会沿革・市立図書館デジタルアーカイブで沿革を確認。旧施設の番地と客席数は未確認のため補完していない。"
       }
     },
     {
@@ -7547,16 +7777,122 @@
       "verification": "confirmed",
       "note": "登録表記「郡山市文化センター」はサイト管理者の判断に基づき同一施設として集計（2026-11-28）。別表記の一次資料による同一性確認は未実施。\n建物代表位置（地理院地図画像照合済み・測地系未確認）：北緯37.392754、東経140.378152（商用地図由来）。\n座標画像照合（2026-11-29）：地理院地図の写真レイヤー画像で、表示位置37.392755, 140.378151の十字がけんしん郡山文化センター本体の屋根上に位置することを確認。既存座標との差は約0.14m。建物代表位置として既存値を維持する。画像上に撮影時期の表示はなく、撮影時期は未確認。座標はホール内の客席・舞台位置ではない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福島県郡山市堤下町1番2号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.bunka-manabi.or.jp/kc-center/institution/"
+          ],
+          "note": "施設公式の所在地表記。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1984年11月10日：施設公式の概要に開館日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/",
+              "https://www.zenkoubun.jp/search/hall_0070213.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-11-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席 1,998席（車いす席6席は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bunka-manabi.or.jp/kc-center/institution/hall-large.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1998,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車いす席 6席（施設公式の客席内訳。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bunka-manabi.or.jp/kc-center/institution/hall-large.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：最大収容人数 2,004席（固定席1,998席と車いす席6席の合計。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bunka-manabi.or.jp/kc-center/institution/hall-large.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2004,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "中ホール：固定席 800席（車いす席6席は別項目。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/hall-middle.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 800,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：車いす席 6席（施設公式の客席内訳。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/hall-middle.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 6,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "中ホール：最大収容人数 806席（固定席800席と車いす席6席の合計。）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/hall-middle.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 806,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設状態：施設公式サイトに現行の施設案内・利用案内・催物情報が掲載されており、供用中。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/",
+              "https://www.city.koriyama.lg.jp/soshiki/43/6962.html"
+            ]
+          },
+          {
+            "text": "現行愛称「けんしん郡山文化センター」はネーミングライツによる愛称。施設公式サイトにスポンサー名の表示あり。契約開始日・期間は今回未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka-manabi.or.jp/kc-center/institution/"
+            ]
+          }
+        ],
+        "sourceNote": "福島県 Ver.3.9.7 施設情報点検 Round 1。施設公式の開館日・所在地・大中ホールの客席内訳を確認。命名権の契約期間等は未確認。既存の座標・会場同定情報は変更対象外。"
       }
     },
     {
