@@ -3311,16 +3311,120 @@
       "verification": "confirmed",
       "note": "所在地：八戸市内丸1丁目1-1。1975年開館（全国公立文化施設協会は5月1日、八戸市2021年資料の公開テキストでは4月と記載。原本画像は取得できず、日付は保留）。2019年8月から耐震改修、2021年1月再開。大ホール1,542席（固定1,532席、車いす10席）、中ホール992席（大ホール1階使用）。八戸市公民館507席は別ホール。命名権愛称は2024年10月1日～2029年9月30日、両施設共通のSG GROUP ホールはちのへ。地図上の施設代表位置（概略）：北緯40.51343、東経141.48813（防災地図）。県公開データは40.515388, 141.488586と異なるため、地図資料の位置は暫定。\n座標画像照合記録（2026-11-29）：地理院地図の画像上で座標と施設位置の関係を確認。\n現行座標：40.51343, 141.48813。\n比較・候補座標：40.515388, 141.488586（青森県公開データ；公共施設オープンデータ）／40.5132236, 141.4881897（MapFan；地図サービス）。\n判定：既存値を維持。比較候補がある場合も修正は適用していない。\n注：地図画像照合済みであることは、座標の最終採用・確定を意味しない。詳細な根拠・画像名・出典別評価は対応する座標監査JSONに保存。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unconfirmed",
+        "address": {
+          "value": "青森県八戸市内丸一丁目1-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://hachi-kokaido.com/facilities/overview.html",
+            "https://www.zenkoubun.jp/search/hall_0020079.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1975年5月1日：全国公立文化施設協会の施設情報に開館年月日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0020079.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1975-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【耐震改修・休館】2019年8月から2020年12月まで耐震改修工事により休館。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hachinohe.aomori.jp/material/files/group/80/R031021_01somuk_b2.pdf"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2019-08",
+            "datePrecision": "month",
+            "endDate": "2020-12",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【再開館】2021年1月：耐震改修工事後に開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hachinohe.aomori.jp/material/files/group/80/R031021_01somuk_b2.pdf",
+              "https://hachinohe.keizai.biz/headline/1489/"
+            ],
+            "eventCode": "reopening",
+            "date": "2021-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【設備更新工事・休館予定】2026年6月1日から11月下旬まで空調熱源設備更新工事に伴う休館予定。2026年11月30日時点で、工事完了および再開館実績を確認できる資料は未取得。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hachi-kokaido.com/2025/02/post-49.html"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2026-06-01",
+            "datePrecision": "day",
+            "endDate": "2026-11",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,532席（移動席76席を含む）、車いす席10席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hachi-kokaido.com/facilities/overview.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1532,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：992席（大ホールの1階席のみを使用）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hachi-kokaido.com/facilities/overview.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 992,
+            "unit": "seats",
+            "capacityType": "seats"
+          },
+          {
+            "text": "八戸市公民館ホール：507席。八戸市公会堂とは別施設区分のホール。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hachi-kokaido.com/facilities/overview.html"
+            ],
+            "spaceName": "八戸市公民館ホール",
+            "value": 507,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "命名権による愛称「SG GROUP ホールはちのへ」の使用期間は2024年10月1日～2029年9月30日。八戸市公会堂・八戸市公民館の両施設に共通する愛称。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hachinohe.aomori.jp/shisetsuannai/bunka_sports/8090.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。開館日・所在地・現行施設概要・客席数・命名権期間は公式施設情報または公文協で確認。2026年設備更新工事は休館予定のみ確認でき、完了・再開館実績は未確認。"
       }
     },
     {
@@ -3341,16 +3445,61 @@
       "verification": "secondary",
       "note": "旧青森市民会館。現在の青森市文化会館とは別扱い。県立郷土館の職員による資料紹介では、1982年まで当時の青森市役所と日本銀行の間に存在し、現在の青森市文化会館の前身となる建物。市史を参照した二次資料の年表では1960年2月竣工、同年5月開館。旧施設の番地、客席数、正確な閉館・解体日、跡地、座標は未確認。現在の青森市民ホールとも区別する。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【竣工】1960年2月竣工とする年表資料がある。一方、別の資料は1961年竣工と記載しており、竣工年は資料相違として保留。",
+            "type": "opening",
+            "verification": "conflict",
+            "sources": [
+              "https://www4.hp-ez.com/hp/hokubumap/page90",
+              "https://www.slideshare.net/slideshow/match34/121117796"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1960-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1960年5月開館とする年表資料がある。別資料の1961年竣工記載との関係は未解決。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www4.hp-ez.com/hp/hokubumap/page90",
+              "https://www.obayashifoundation.org/upload/pdf/2017_Kenkyu_32_Nishizawa.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1960-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧青森市役所前駐車場西側付近に存在したとする資料がある。正確な所在地番・敷地範囲・跡地の現況は未確認。",
+            "verification": "provisional",
+            "sources": [
+              "https://www.slideshare.net/slideshow/match34/121117796"
+            ]
+          },
+          {
+            "text": "現在のリンクステーションホール青森（青森市文化会館）とは別施設。現在の施設への前身関係は既存資料に記載されるが、制度上・建物上の継承関係を示す一次資料は未確認。",
+            "verification": "provisional",
+            "sources": [
+              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000375354&page=ref_view",
+              "https://www4.hp-ez.com/hp/hokubumap/page90"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。旧施設であることと1960年前後の存在・開館情報は二次資料で確認。1960年2月竣工説と1961年竣工説が併存。正確な閉館日・解体日・所在地番・客席数・跡地は未確認。"
       }
     },
     {
@@ -3370,16 +3519,99 @@
       "verification": "confirmed",
       "note": "所在地：弘前市大字下白銀町1番地6（弘前公園内）。前川國男設計。施設案内では1964年4月竣工、全国公立文化施設協会は1964年5月1日開館と記載。2014年1月に改修後リニューアルオープン。大ホール総客席1,343席。地図上の施設代表位置（概略）：北緯40.60485、東経140.46224（MapFan）。入口・客席の厳密な位置ではない。弘前文化会館とは別施設。\n第20巡・地理院地図航空写真照合（2026-11-29、全国最新写真シームレス・2024年6月撮影）：座標40.604850, 140.462240の十字が、弘前公園内にある弘前市民会館本体の建物屋根上に位置することを確認。施設公式案内の所在地（弘前市大字下白銀町1番地6）およびMapFan掲載位置と整合。弘前文化会館など周辺の別施設とは区別し、既存座標を施設代表位置として維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "青森県弘前市大字下白銀町1番地6",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hirosaki-kaikan.jp/about/outline/",
+            "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/shiminkaikan.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1964年4月：施設公式概要に竣工年月を掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hirosaki-kaikan.jp/about/outline/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1964-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1964年5月1日：全国公立文化施設協会の施設情報に開館年月日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0020078.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1964-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】2012年12月～2013年12月に大規模改修工事。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hirosaki-heritage.com/heritage/h-shiminkaikan/",
+              "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/shiminkaikan.html"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2012-12",
+            "datePrecision": "month",
+            "endDate": "2013-12",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【リニューアル】2014年1月に改修後のリニューアル。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hirosaki-heritage.com/heritage/h-shiminkaikan/"
+            ],
+            "eventCode": "reopening",
+            "date": "2014-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：客席総数1,343席。オーケストラピット全面使用時1,234席、半面使用時1,305席、能舞台使用時1,283席。親子室7席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hirosaki-kaikan.jp/about/hall/",
+              "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/shiminkaikan.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1343,
+            "unit": "seats",
+            "capacityType": "maximum_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "前川國男建築設計事務所による設計。弘前公園内に位置する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hirosaki-kaikan.jp/about/outline/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。所在地・竣工年月・設計・現行客席数は施設公式情報、開館日は全国公立文化施設協会で確認。改修期間は二次資料を含む確認。"
       }
     },
     {
@@ -3404,16 +3636,86 @@
       "verification": "confirmed",
       "note": "登録表記「青森文化会館」はサイト管理者の判断に基づき同一施設として集計（2026-11-28）。別表記の一次資料による同一性確認は未実施。\n所在地：青森市堤町1丁目4番1号。1982年11月2日開館（全国公立文化施設協会）。大ホール2,031席（1階1,095席、2階936席、移動席160席を含む）。2012年命名権導入、現契約は2023年4月1日～2029年3月31日、リンクステーションホール青森。旧青森市民会館とは別建物。地図上の施設代表位置（概略）：北緯40.82439、東経140.75689（防災地図の二次資料）。入口・客席の厳密な位置ではない。\n第20巡・地理院地図航空写真照合（2026-11-29、全国最新写真シームレス・2011年9〜11月撮影）：座標40.824390, 140.756890の十字が、リンクステーションホール青森本体の建物屋根上に位置することを確認。青森市公式施設案内の所在地（青森市堤町1丁目4番1号）およびMapFan掲載位置と整合。旧青森市民会館とは別施設として確認し、既存座標を施設代表位置として維持。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "青森県青森市堤町一丁目4番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005009/1005010.html",
+            "https://aobun-sogei.com/facility/linkstationhall"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1982年11月2日：全国公立文化施設協会の施設情報に開館年月日として掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0020077.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権愛称】2012年から「リンクステーションホール青森」の愛称を使用。導入年月・契約開始日の一次資料照合は今回未実施。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://aobunkanko.com/namingrights-bunkakaikan/"
+            ],
+            "eventCode": "naming_rights_name",
+            "date": "2012",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【命名権契約】2023年4月1日～2029年3月31日の契約期間とする既存資料あり。契約当事者の原資料は今回未確認。",
+            "type": "renaming",
+            "verification": "provisional",
+            "sources": [
+              "https://aobunkanko.com/namingrights-bunkakaikan/"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2023-04-01",
+            "datePrecision": "day",
+            "endDate": "2029-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：収容人員2,031名。1階1,095席、2階936席（移動席160名を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://aobun-sogei.com/facility/linkstationhall",
+              "https://www.zenkoubun.jp/search/hall_0020077.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2031,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設の正式名称は青森市文化会館、愛称はリンクステーションホール青森として案内されている。旧青森市民会館とは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://aobun-sogei.com/facility/linkstationhall",
+              "https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005009/1005010.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報初回点検（2026-11-30）。所在地・現行施設概要・大ホール収容人員は青森市・指定管理者・公文協で確認。命名権の契約期間は既存マスター記載を暫定保持し、契約原資料の再確認が必要。"
       }
     },
     {
@@ -3435,16 +3737,129 @@
       "verification": "confirmed",
       "note": "所在地：青森市安方2丁目11-3。運営者の沿革によると1985年に古川でFREE LIVE SPACE 1/3を開店、2000年に現住所へ移転し1階にLIVEHOUSE Quarterを開店。旧店舗の公演とは位置を区別する。二次資料（LiveWalker、2023年更新）の定員は350人。現行公式定員と正確な開業日は未確認。地図上の施設位置（概略）：北緯40.82862、東経140.74265（LiveWalker、Mapcarta／OpenStreetMap、Event-tenki等の地図・二次資料に掲載された近接値。航空写真で建物屋根との一致は未確認）。入口・客席の厳密な位置ではない。\n第20巡・地理院地図航空写真照合（2026-11-29、全国最新写真シームレス・2011年9〜11月撮影）：現行座標40.828620, 140.742650の十字は駐車場・舗装面付近にあり、青森Quarter本体の屋根上とは確認できない。公式アクセスページのGoogle Maps iframeに含まれる40.828617379, 140.740457250は地図の表示中心であり、施設位置を示すピンとは確認できない。追加の地理院地図画像でも十字は道路交差点付近に位置し、建物屋根上ではないため、施設位置候補から除外。現行値と近接する二次資料の座標も建物代表位置として未確認。正確な建物位置を特定できるまで座標は変更せず、資料相違として保留。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒030-0803 青森県青森市安方2丁目11-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://aomoriquarter.com/access",
+            "https://aomoriquarter.com/floor"
+          ],
+          "note": "現行施設の公式アクセス・フロア案内に掲載された住所。"
+        },
+        "timeline": [
+          {
+            "text": "【前身ライブスペース開業】1985年7月：青森市古川で「FREE LIVE SPACE 1/3」として開業。2025年の周年報道で、前身店舗の開業から40年と報じられている。現在の安方の建物とは所在地が異なる。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.navitabi.jp/article/9970",
+              "https://camp-fire.jp/projects/364749/view?list=projects_tag_live_density"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【安方でのQuarter開店】1991年：運営者による沿革では、ライブスペースを分離し「LIVEHOUSE Quarter」を青森市安方に開店。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://camp-fire.jp/projects/364749/view?list=projects_tag_live_density"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【休業】1994年：道路拡張のため「LIVEHOUSE Quarter」を休業したと運営者沿革に記載。休業日・休業期間の詳細は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://camp-fire.jp/projects/364749/view?list=projects_tag_live_density"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "1994",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【現所在地へ移転・再開】2000年：青森市安方2丁目11-3に自社ビルを建設・移転し、1階に「LIVEHOUSE Quarter」、2階に「Bar space 1/3」を開店。現在の建物の開業月・正確な日付は未確認。運営者の沿革および2025年の周年報道で確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://camp-fire.jp/projects/288549/view",
+              "https://www.navitabi.jp/article/9970"
+            ],
+            "eventCode": "relocated_and_reopened",
+            "date": "2000",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ライブハウス：公式フロア案内のキャパシティは約300人。公演形式別の内訳・座席配置別定員は未掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://aomoriquarter.com/floor"
+            ],
+            "spaceName": "ライブハウス",
+            "value": 300,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "ライブハウス：LiveWalkerは定員350人と掲載（2023年3月5日更新）。公式の約300人とは数値が異なるため、別資料値として保持し公式値に統合しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.livewalker.com/web/detail/7475"
+            ],
+            "spaceName": "ライブハウス（参考値）",
+            "value": 350,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設区分：現行公式サイトは「LIVE HOUSE」と案内し、公式ライブスケジュールも掲載。2026年11月の公演掲載を確認したため、調査時点で営業中として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://aomoriquarter.com/",
+              "https://aomoriquarter.com/live"
+            ]
+          },
+          {
+            "text": "沿革上の所在地変遷：1985年の「FREE LIVE SPACE 1/3」（古川）、1991年の「LIVEHOUSE Quarter」（安方で開店）、1994年の道路拡張に伴う休業、2000年の現所在地での建物新築・移転再開を区別する。旧店舗での公演記録を現所在地での開催として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://camp-fire.jp/projects/364749/view?list=projects_tag_live_density",
+              "https://camp-fire.jp/projects/288549/view",
+              "https://www.navitabi.jp/article/9970"
+            ]
+          },
+          {
+            "text": "収容人数の資料差：公式フロア案内は約300人、LiveWalker（2023年更新）は350人。測定条件・立見／着席等の定義が資料から確認できないため、値を一本化しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://aomoriquarter.com/floor",
+              "https://www.livewalker.com/web/detail/7475"
+            ]
+          }
+        ],
+        "sourceNote": "青森県 第2回（Round 2）施設情報点検。現行公式フロア案内の約300人を公式値として記録し、LiveWalkerの350人は資料差として併記。運営者の沿革と2025年の周年報道を照合し、1985年古川の前身店舗、1991年安方開店、1994年休業、2000年現所在地での新築移転・再開を区別した。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更していない。"
       }
     },
     {
