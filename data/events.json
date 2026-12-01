@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。2027年の公式発表済み予定を追加。開催予定の記録は日付経過のみで開催済みと断定せず、延期・中止と区別して表示します。既存の記録の確認日・履歴はそのまま保存しています。",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -104259,7 +104259,30 @@
         }
       ],
       "description": "2000年7月8日、Zepp Sapporoでファンクラブ限定のサラウンド体感イベント第1回が行われたとの参加記録がある。開演16:30。"
+    },
+    {
+      "id": "release-2026-12-01-onyourmark-poster-reprint",
+      "date": "2026-12-01",
+      "artist": "CHAGE and ASKA",
+      "category": "release",
+      "title": "『On Your Mark』劇場公開時ポスター復刻発売",
+      "status": "released",
+      "verification": "primary",
+      "releaseTitle": "ジブリMovie Collection『On Your Mark』ポスター",
+      "releaseFormat": "ポスター（B2サイズ・515×728mm）",
+      "note": "1995年7月15日に劇場公開された短編アニメーション『On Your Mark』の、公開当時に使用されたポスターの復刻版。発売日は2026年12月1日より順次。オンラインショップは同日正午から販売開始。店舗は三鷹の森ジブリ美術館、ジブリパーク内ショップ、どんぐり共和国（一部店舗）で順次発売。販売価格1,320円（税込）。発売元：東宝。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜「On Your Mark」復刻ポスター発売決定",
+          "url": "https://chage.jp/information/news/detail-895.php"
+        },
+        {
+          "label": "三鷹の森ジブリ美術館オンラインショップ｜ジブリMovie Collection『On Your Mark』ポスター",
+          "url": "https://www.ghibli-museum-shop.jp/i/Movie-Collection-OnYourMark"
+        }
+      ],
+      "description": "2026年12月1日、短編アニメーション『On Your Mark』の劇場公開当時のポスターが復刻発売された。B2サイズ（515×728mm）、価格は1,320円（税込）。オンラインショップでは同日正午から販売され、取扱店舗では順次発売。"
     }
   ],
-  "siteVersion": "2.9.28"
+  "siteVersion": "2.9.29"
 }
