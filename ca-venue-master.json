@@ -14641,7 +14641,60 @@
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "学習院大学短期大学部文科が開学。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gakushuin.ac.jp/houjin/archives/pdf/23.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1950",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "学習院大学短期大学部を「学習院女子短期大学」に改称。",
+            "type": "name_change",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gakushuin.ac.jp/houjin/archives/pdf/23.pdf#page=5"
+            ],
+            "eventCode": "renamed",
+            "date": "1953",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "学習院女子短期大学を改組し、4年制の学習院女子大学が開学。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gakushuin.ac.jp/houjin/archives/pdf/23.pdf#page=5"
+            ],
+            "eventCode": "other",
+            "date": "1998",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "学習院女子短期大学を廃止。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gakushuin.ac.jp/houjin/archives/pdf/23.pdf#page=5"
+            ],
+            "eventCode": "abolition",
+            "date": "2001",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
         "otherFacts": [],
         "sourceNote": "施設情報点検 Round 21（2026-12-01）。1950年開設、1953年学習院女子短大へ改称、1998年改組、2001年廃止を学校法人・大学の一次資料で確認。ただし登録対象は学校組織であり、特定の講堂・演奏会場ではない。建物・住所・客席数は未特定。"
@@ -14667,7 +14720,22 @@
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "現在地の調布へ移転し、4年制大学として白百合女子大学が開学。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shirayuri.ac.jp/guide/history/",
+              "https://www.shirayuri.ac.jp/guide/uploads/shirayuri_2505tsyutei.pdf#page=43"
+            ],
+            "eventCode": "other",
+            "date": "1965",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
         "otherFacts": [],
         "sourceNote": "施設情報点検 Round 21（2026-12-01）。1965年に調布へ移転し4年制大学を設立した沿革、および調布キャンパス所在地（東京都調布市緑ケ丘1-25）を確認。ただし登録対象は大学全体であり、特定の講堂・演奏会場名・定員は未確認。"
@@ -14719,6 +14787,19 @@
             "endDatePrecision": null
           },
           {
+            "text": "星薬学専門学校の開校とともに、現在地に薬用植物園を設置。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hoshi.ac.jp/gaiyou/medicinal-plant-garden/"
+            ],
+            "eventCode": "other",
+            "date": "1941",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
             "text": "戦災で校舎の一部が焼失し、米軍に校舎を接収されたため、星製薬株式会社内の仮校舎で授業を継続",
             "type": "history",
             "verification": "primary_confirmed",
@@ -14754,6 +14835,19 @@
             ],
             "eventCode": "other",
             "date": "1950",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "薬用植物園内に女子寮を建設。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hoshi.ac.jp/gaiyou/medicinal-plant-garden/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1976",
             "datePrecision": "year",
             "endDate": null,
             "endDatePrecision": null
@@ -15227,6 +15321,20 @@
             ],
             "eventCode": "other",
             "date": "1964-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "第一体育館で初のコンサートとして、チャゲ＆飛鳥コンサートを開催。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.jpnsport.go.jp/yoyogi/history/index.html",
+              "https://www.jpnsport.go.jp/yoyogi/history/detail.html"
+            ],
+            "eventCode": "other",
+            "date": "1983-09",
             "datePrecision": "month",
             "endDate": null,
             "endDatePrecision": null
@@ -16050,6 +16158,19 @@
             ],
             "eventCode": "public_opening",
             "date": "1997-01-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "東京国際フォーラムのホール・会議室等が一般利用を開始。ホールCも同施設内ホールとして対象に含まれる。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.t-i-forum.co.jp/mt_images/report/report_01.pdf#page=14"
+            ],
+            "eventCode": "other",
+            "date": "1997-03-01",
             "datePrecision": "day",
             "endDate": null,
             "endDatePrecision": null
@@ -17741,6 +17862,20 @@
             "endDatePrecision": null
           },
           {
+            "text": "劇場名を「ル テアトル銀座」に変更。",
+            "type": "name_change",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://smtrc.jp/town-archives/city/ginza/p07.html",
+              "https://kotobank.jp/word/%E3%82%8B%E3%81%A6%E3%81%82%E3%81%A8%E3%82%8B%E9%8A%80%E5%BA%A7byparco-747024"
+            ],
+            "eventCode": "renamed",
+            "date": "2000",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
             "text": "劇場名が「ル テアトル銀座 by PARCO」に変更。",
             "type": "name_change",
             "verification": "secondary_confirmed",
@@ -18726,6 +18861,20 @@
             "datePrecision": "day",
             "endDate": null,
             "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修工事を終え、リニューアルオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.swu.ac.jp/news/nid00003160.html",
+              "https://office.swu.ac.jp/albums/abm.php?d=289&f=abm00037690.pdf&n=2022_Annual%20report.pdf#page=37"
+            ],
+            "eventCode": "reopening_after_renovation",
+            "date": "2022-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
@@ -18824,6 +18973,32 @@
             ],
             "eventCode": "public_opening",
             "date": "1890-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "第2代本館（通称「ライト館」）が全館落成。",
+            "type": "building_completion",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/about/history"
+            ],
+            "eventCode": "main_building_completion",
+            "date": "1923-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "第2代本館（通称「ライト館」）が開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/about/history"
+            ],
+            "eventCode": "main_building_opening",
+            "date": "1923-09-01",
             "datePrecision": "day",
             "endDate": null,
             "endDatePrecision": null
@@ -20291,6 +20466,20 @@
             "datePrecision": "day",
             "endDate": null,
             "endDatePrecision": null
+          },
+          {
+            "text": "第二体育館が国の重要文化財（建造物）に指定。",
+            "type": "designation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/heritage/detail/102/00005356",
+              "https://www.jpnsport.go.jp/yoyogi/Portals/0/20210810.pdf#page=1"
+            ],
+            "eventCode": "other",
+            "date": "2021-08-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
           }
         ],
         "capacity": [
@@ -21182,6 +21371,32 @@
             "endDatePrecision": null
           },
           {
+            "text": "旧称「水上音楽堂」が竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kensetsu.metro.tokyo.lg.jp/content/000007464.pdf#page=12"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1953-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "「水上音楽堂」の改築工事が竣工。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kensetsu.metro.tokyo.lg.jp/content/000007464.pdf#page=12"
+            ],
+            "eventCode": "renovation_completed",
+            "date": "1988-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
             "text": "2022年9月から2023年6月にかけて座席・屋根等の補修を実施。",
             "type": "renovation",
             "verification": "primary_confirmed",
@@ -21382,6 +21597,21 @@
             "datePrecision": "day",
             "endDate": null,
             "endDatePrecision": null
+          },
+          {
+            "text": "東京2020オリンピックのバレーボール競技会場として使用。",
+            "type": "special_temporary_use",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.jva.or.jp/topics/15219/",
+              "https://www.jva.or.jp/international/2021/olympic_men/",
+              "https://www.jva.or.jp/international/2021/olympic_women/"
+            ],
+            "eventCode": "olympic_volleyball_use",
+            "date": "2021-07-24",
+            "datePrecision": "day",
+            "endDate": "2021-08-08",
+            "endDatePrecision": "day"
           },
           {
             "text": "2022年8月20日開業。",
