@@ -7,7 +7,7 @@ const reviews={
 };
 const cats={hall:'ホール・会館',arena:'アリーナ・競技場',live_house:'ライブハウス',outdoor:'野外会場',temporary:'仮設会場',complex:'複合施設',other:'その他',unknown:'未分類'};
 const states={open:'現存・営業中',closed:'閉館・現存しない',temporary:'仮設会場・常設建物なし',unknown:'状態未確定'};
-const types={opening:'開館・開業',closure:'閉館・解体',renovation:'改修・休館・再開',renaming:'名称・愛称・命名権',history:'沿革'};
+const types={opening:'開館・開業',construction:'建設・竣工',closure:'閉館・解体',renovation:'改修・休館・再開',renaming:'名称・愛称・命名権',history:'沿革'};
 const verEl=$('va-version');if(verEl&&window.MutationObserver){const mo=new MutationObserver(()=>{mo.disconnect();verEl.textContent=verEl.textContent.replace(/^画面 Ver\.[^／]+/,'画面 Ver.4.1');});mo.observe(verEl,{childList:true,subtree:true,characterData:true});}
 const el=(t,c,s)=>{let x=document.createElement(t);if(c)x.className=c;if(s!==undefined)x.textContent=s;return x;};
 const pair=(h,k,v)=>h.append(el('dt','',k),el('dd','',v));
