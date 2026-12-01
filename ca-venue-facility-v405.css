@@ -1,0 +1,42 @@
+/* v4.1.4: compact per-item source references and one shared source list */
+.v400-source-refs {
+  display: inline-block;
+  margin: 3px 0 0;
+  color: #bacade;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: .01em;
+}
+.v400-source-index {
+  margin-top: 14px;
+  border: 1px solid #465b76;
+  border-radius: 9px;
+  background: #13253d;
+  color: #bacade;
+  font-size: 13px;
+}
+.v400-source-index summary {
+  cursor: pointer;
+  padding: 10px 12px;
+  color: #f8e2ba;
+  font-weight: 600;
+}
+.v400-source-index summary:hover {
+  background: rgba(255,255,255,.035);
+}
+.v400-source-index-list {
+  margin: 0;
+  padding: 0 16px 12px 38px;
+}
+.v400-source-index-list li {
+  padding: 3px 0;
+  overflow-wrap: anywhere;
+}
+.v400-source-index-list a {
+  color: #f8e2ba;
+  text-underline-offset: 3px;
+}
+.v400-sources .v400-source-link {
+  /* Fallback while source indexing runs */
+  font-size: 11px;
+}
