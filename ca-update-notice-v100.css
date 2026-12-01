@@ -1,0 +1,37 @@
+/* 更新確認通知 Ver.1.0.0 */
+.ca-update-notice {
+  position: fixed;
+  top: 12px;
+  right: 14px;
+  z-index: 99999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 5px 11px;
+  border: 1px solid rgba(248, 226, 186, .72);
+  border-radius: 999px;
+  background: rgba(31, 49, 76, .96);
+  color: #f8e2ba;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .22);
+  font: 700 12px/1.3 system-ui, -apple-system, "Yu Gothic", Meiryo, sans-serif;
+  letter-spacing: .02em;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.ca-update-notice:hover {
+  background: #354b68;
+  border-color: #f8e2ba;
+}
+.ca-update-notice:focus-visible {
+  outline: 2px solid #f8e2ba;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .ca-update-notice {
+    top: 8px;
+    right: 8px;
+    min-height: 32px;
+    padding: 5px 10px;
+  }
+}
