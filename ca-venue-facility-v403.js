@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id),txt=v=>String(v??'').trim();
 const reviews={
  listed_waiting_recheck:'記載あり・再照合待ち',uninspected:'未点検',not_checked:'未点検',
  primary_confirmed:'一次資料確認',secondary_confirmed:'二次資料確認',recorded_pending_recheck:'記載あり・再照合待ち',
- provisional:'暫定',conflict:'資料相違',not_found:'資料未発見',not_applicable:'対象外',partial:'一部確認'
+ provisional:'暫定',conflict:'資料相違',source_discrepancy:'資料相違・要確認',not_found:'資料未発見',not_applicable:'対象外',partial:'一部確認'
 };
 const cats={hall:'ホール・会館',arena:'アリーナ・競技場',live_house:'ライブハウス',outdoor:'野外会場',temporary:'仮設会場',complex:'複合施設',other:'その他',unknown:'未分類'};
 const states={open:'現存・営業中',closed:'閉館・現存しない',temporary:'仮設会場・常設建物なし',unknown:'状態未確定'};
