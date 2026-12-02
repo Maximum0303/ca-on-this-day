@@ -28570,16 +28570,76 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：運営者公式案内で金沢市片町の施設を確認。開業年月日と旧名称・移転の有無は未確認のため暫定維持。日付下限は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2023年11月5日Chage公式告知と2025年9月6日公式FCの細道同日開催案内を照合。運営者公式所在地は金沢市片町。開業日は未確定。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "石川県金沢市片町2-13-11 ミリオンビルB1F",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.gold-creek.live/aboutus",
+            "https://www.gold-creek.live/"
+          ],
+          "note": "運営者公式サイトのABOUT USおよびトップページ記載。"
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "スタンディング形式：200人。公式HALL DATAのSTANDINGレイアウト定員。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gold-creek.live/hall-data"
+            ],
+            "spaceName": "ホール（スタンディング）",
+            "value": 200,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "椅子席形式：120人。公式HALL DATAのCHAIR SEATレイアウト定員。固定席数ではなく、椅子席レイアウト時の定員。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gold-creek.live/hall-data"
+            ],
+            "spaceName": "ホール（椅子席レイアウト）",
+            "value": 120,
+            "unit": "people",
+            "capacityType": "layout_capacity"
+          },
+          {
+            "text": "テーブル席形式：80人。公式HALL DATAのTABLE SEATレイアウト定員。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gold-creek.live/hall-data"
+            ],
+            "spaceName": "ホール（テーブル席レイアウト）",
+            "value": 80,
+            "unit": "people",
+            "capacityType": "layout_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設種別：ライブスペース・カフェとして運営。公式サイトにホール利用、ライブスケジュール、スタジオ等の案内がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gold-creek.live/",
+              "https://www.gold-creek.live/aboutus"
+            ]
+          },
+          {
+            "text": "沿革：2011年に「金沢ミリオンシティ」として開業、2017年に現名称へ変更したとの二次資料があるが、運営者公式の沿革資料で確認できていないため、開業年・旧名称・改称日は未確定。",
+            "verification": "provisional",
+            "sources": [
+              "https://marutoamu.com/live/venues",
+              "https://www.livewalker.com/web/detail/15410"
+            ]
+          }
+        ],
+        "sourceNote": "石川県 第3段階最終精査（2026-12-02）。所在地・施設種別・現行営業情報・3種類のレイアウト定員は運営者公式資料で確認。開業年・旧名称・改称時期は二次資料のみで、沿革イベントには未登録。"
       }
     },
     {
@@ -28597,16 +28657,161 @@
       "verification": "confirmed",
       "note": "2007年改称。旧名称の表記揺れを統合。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "石川県金沢市下本多町6番丁27番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kagekiza.gr.jp/access/",
+            "https://www.kagekiza.gr.jp/facilities/hall"
+          ],
+          "note": "施設公式アクセス・施設概要の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【本館竣工】1962年5月。本館の竣工年月。開館日とは区別。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagekiza.gr.jp/facilities/hall",
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1962-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【別館竣工】1970年4月。別館の竣工年月。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagekiza.gr.jp/facilities/hall",
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1970-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】1962年5月12日。全国公立文化施設協会の施設情報に記載。施設公式案内は本館竣工を1962年5月とするが、開館日の明記は確認できず。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0170693.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1962-05-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】1992年：大ホール客席椅子を取り替え。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "1992",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】1999年5月：耐震補強、音響・空調更新、本館内外装工事、バリアフリー化、エレベーター新設。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "major_renovation",
+            "date": "1999-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2005年2月：オーケストラピット拡大、舞台塗装変更。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "renovated",
+            "date": "2005-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改称】2007年10月：「金沢市観光会館」から「金沢歌劇座」へ名称変更。市の沿革資料に記載。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "renamed",
+            "date": "2007-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修】2010年11月：舞台面積拡大、舞台照明設備更新、楽屋機能充実、耐震補強。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2010-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,919席（1階1,230席、2階689席）。うち車椅子席4席を含む。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagekiza.gr.jp/facilities/hall"
+            ],
+            "spaceName": "大ホール",
+            "value": 1919,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "改称時期に関する資料相違：金沢市の沿革資料は2007年10月の名称変更を記載。一方、2007年3月の報道では同年4月1日変更予定と報じられている。実際の正式改称は市の沿革資料に従い2007年10月として登録し、4月予定報道との相違を注記。",
+            "verification": "conflict",
+            "sources": [
+              "https://www4.city.kanazawa.lg.jp/material/files/group/2/kagekiza_R1.pdf",
+              "https://kanazawa.keizai.biz/index.php/headline/13/",
+              "https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/D000105359"
+            ]
+          },
+          {
+            "text": "オーケストラピット使用時には座席が取り外される場合がある。公式座席図では4列8番・4列42番の扱いに注意が示されている。通常時の1,919席と公演時の実際の販売席数は同一とは限らない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagekiza.gr.jp/data/facilities/seat.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "石川県 第3段階最終精査（2026-12-02）。本館・別館竣工、改修、改称、住所、客席数は施設公式資料および市資料で確認。開館日1962-05-12は公文協の二次資料。2007年改称は市資料の2007年10月を採用し、2007年4月予定報道との相違をotherFactsに保持。"
       }
     },
     {
@@ -28625,16 +28830,93 @@
       "verification": "confirmed",
       "note": "2009年に本多の森ホール、2023年に本多の森北電ホールへ改称。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "石川県金沢市石引4-17-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rikuden.co.jp/esg_community/hondanomori.html"
+          ],
+          "note": "運営者・北陸電力公式案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工・旧施設開館】1977年5月：石川厚生年金会館として建設・開館したとJNTO資料が記載。会計検査院資料も1977年5月の開館を記載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/527.html",
+              "https://report.jbaudit.go.jp/org/h09/YOUSEI1/1997-h09-3129-0.htm"
+            ],
+            "eventCode": "public_opening",
+            "date": "1977-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【運営開始】2009年10月：北陸電力が旧石川厚生年金会館を引き継ぎ、「北陸電力会館 本多の森ホール」としてホール運営を開始。新築・初開館ではない。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rikuden.co.jp/esg_community/hondanomori.html"
+            ],
+            "eventCode": "other",
+            "date": "2009-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改称】2023年7月：「本多の森北電ホール」へ名称変更。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rikuden.co.jp/esg_community/hondanomori.html"
+            ],
+            "eventCode": "renamed",
+            "date": "2023-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,707人。JNTO施設情報ではシアター形式・スクール形式とも1,707、着席形式1,421と記載。座席数の内訳・固定席か可動席かは確認できていないため、収容人数として登録。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/527.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1707,
+            "unit": "people",
+            "capacityType": "reported_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2008年に北陸電力へ売却されたとの記載がJNTO資料にある。売却の詳細・契約日は一次資料未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/527.html"
+            ]
+          },
+          {
+            "text": "1,707人の定員はJNTOの施設情報による。金沢文化スポーツコミッション掲載の施設一覧にも1,707席の記載があるが、同一データ由来の可能性を排除できないため、独立した二次資料2件としては数えない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/527.html",
+              "https://www.kanazawa-csc-kk.jp/venue_type/venue_hall/"
+            ]
+          }
+        ],
+        "sourceNote": "石川県 第3段階最終精査（2026-12-02）。所在地、2009年10月運営開始、2023年7月改称は北陸電力公式資料で確認。1977年5月はJNTOおよび会計検査院資料。1,707人は二次資料に基づく収容人数であり、固定席数とは断定しない。"
       }
     },
     {
@@ -28653,16 +28935,82 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2008年8月開館。設計者資料では2008年7月竣工。1957～1988年の北國講堂とは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "石川県金沢市南町2番1号",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://fobkikaku.co.jp/hallguide.php"
+          ],
+          "note": "主催者向けホールガイドに掲載。施設運営者公式サイトの同一住所ページは今回直接確認できず、二次資料確認として扱う。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工】2008年7月。設計者・日本設計のプロジェクト実績に記載。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/3534/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2008-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館】2008年8月。音響設計担当会社の同年11月発行記事に「本年8月完成」と記載。石川県立図書館の当時の新聞記事アーカイブにも2008年8月の開館式・開館記事がある。開館日の特定は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0811.html",
+              "https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/D000088061",
+              "https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/D000088060"
+            ],
+            "eventCode": "public_opening",
+            "date": "2008-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "赤羽ホール：504席。設計者資料に客席数として記載。シューボックス形式のコンサートホール／プロセニアム形式の劇場に転換可能。座席の固定・可動の内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/3534/",
+              "https://www.nagata.co.jp/news/news0811.html"
+            ],
+            "spaceName": "赤羽ホール",
+            "value": 504,
+            "unit": "seats",
+            "capacityType": "seat_count"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧北國講堂（1957～1988年）は別施設。北國新聞赤羽ホールの前身建物として統合しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0811.html"
+            ]
+          },
+          {
+            "text": "開館時の運営主体は北國芸術振興財団とする音響設計会社の当時記事がある。現行運営主体・現在の営業状態を示す運営者公式ページは今回直接確認できていないため、運営状態の確認区分は二次資料確認にとどめた。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news0811.html",
+              "https://www.geibunkyo.or.jp/about/organiz/%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA-%E5%8C%97%E5%9C%8B%E8%8A%B8%E8%A1%93%E6%8C%AF%E8%88%88%E8%B2%A1%E5%9B%A3/"
+            ]
+          }
+        ],
+        "sourceNote": "石川県 第3段階最終精査（2026-12-02）。設計者資料で2008年7月竣工・504席、音響設計担当会社の当時記事等で同年8月完成・開館を確認。所在地・現況は公式一次資料の直接確認が不足するため二次資料扱い。旧北國講堂とは別施設として扱う。"
       }
     },
     {
