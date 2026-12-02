@@ -27767,7 +27767,7 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：出演者公式公演案内と地元放送局の2023年記事でRED STAGEを確認。旧CLUB JUNK BOXから2010年に転換との二次資料はあるが、運営者の沿革未照合。BLACK STAGEとは区別。日付下限は未特定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：二次資料で2010年9月に旧CLUB JUNK BOXから転換したことを追加確認。運営者の原典は未取得。BLACK STAGEと区別。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2014年4月27日Chage公式年譜、2023年11月3日公式告知のRED STAGE表記と正規販売元の新潟市所在地が一致。別ステージと区別し、開業原典は保留。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -27776,7 +27776,7 @@
         "timeline": [],
         "capacity": [],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第1〜第3グループ点検（2026-12-02）。既存の施設情報・出典・座標は維持し、今回の詳細更新は見送り。施設情報の再点検は今後の確認対象。"
       }
     },
     {
@@ -27948,7 +27948,7 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：町公式年表では1990年12月28日開業。2011年営業終了とする二次資料あり、正式な廃止日は未確認。特設ステージの位置は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -27957,7 +27957,7 @@
         "timeline": [],
         "capacity": [],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第1〜第3グループ点検（2026-12-02）。既存の施設情報・出典・座標は維持し、今回の詳細更新は見送り。施設種別・運営状況を推定で補わず、施設情報の再点検は今後の確認対象。"
       }
     },
     {
@@ -27974,7 +27974,7 @@
       "verification": "provisional-location",
       "note": "旧新井市を現在の妙高市に分類。施設の詳細は未照合。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -27983,7 +27983,7 @@
         "timeline": [],
         "capacity": [],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第1〜第3グループ点検（2026-12-02）。旧施設の同一性・所在地等を確定できないため保留。後継施設や近隣施設の情報を流用せず、施設同定の追加確認が必要。"
       }
     },
     {
