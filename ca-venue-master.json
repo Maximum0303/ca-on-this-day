@@ -27794,16 +27794,66 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1998年10月22日開館。コンサートホールは劇場・能楽堂と別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒951-8132 新潟県新潟市中央区一番堀通町3-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ryutopia.or.jp/information/introduction/",
+            "https://www.pref.niigata.lg.jp/uploaded/attachment/180083.pdf"
+          ],
+          "note": "りゅーとぴあ施設全体の所在地。各ホールは同一建物内の独立した専門ホール。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1998年10月22日：新潟市民芸術文化会館（りゅーとぴあ）の施設全体の開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180083.pdf",
+              "https://www.zenkoubun.jp/search/hall_0150583.html",
+              "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkagyousei/residential/residential_kaigiR3.files/residential_sanko3.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-10-22",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "コンサートホール：固定席1,884席（1階566席、2階853席、3階465席）。車椅子席6席は別記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ryutopia.or.jp/information/seat/hall-seat/",
+              "https://www.ryutopia.or.jp/information/facility/hall/"
+            ],
+            "spaceName": "コンサートホール",
+            "value": 1884,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "コンサートホール：最大2,000人収容。固定席1,884席、車椅子席6席、立見席110人（2階58人・3階52人）の区分は別記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ryutopia.or.jp/information/facility/hall/",
+              "https://www.ryutopia.or.jp/information/seat/hall-seat/"
+            ],
+            "spaceName": "コンサートホール",
+            "value": 2000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第1グループ施設情報点検（2026-12-02）。施設全体の所在地・開館日と、コンサートホール固有の座席情報を区別。固定席・車椅子席・立見席・最大収容人数を混同しない。"
       }
     },
     {
@@ -27821,16 +27871,66 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1998年10月22日開館。劇場はコンサートホール・能楽堂と別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒951-8132 新潟県新潟市中央区一番堀通町3-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ryutopia.or.jp/information/introduction/",
+            "https://www.pref.niigata.lg.jp/uploaded/attachment/180083.pdf"
+          ],
+          "note": "りゅーとぴあ施設全体の所在地。各ホールは同一建物内の独立した専門ホール。"
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1998年10月22日：新潟市民芸術文化会館（りゅーとぴあ）の施設全体の開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180083.pdf",
+              "https://www.zenkoubun.jp/search/hall_0150583.html",
+              "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkagyousei/residential/residential_kaigiR3.files/residential_sanko3.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-10-22",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "劇場：固定席868席（1階436席、2階280席、3階152席）。車椅子席5席は別記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ryutopia.or.jp/information/seat/theater-seat/",
+              "https://www.ryutopia.or.jp/information/facility/theater/"
+            ],
+            "spaceName": "劇場",
+            "value": 868,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "劇場：最大903人収容。固定席868席、車椅子席5席、立見席24人、仮設席6席の区分は別記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ryutopia.or.jp/information/facility/theater/",
+              "https://www.ryutopia.or.jp/information/seat/theater-seat/"
+            ],
+            "spaceName": "劇場",
+            "value": 903,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第1グループ施設情報点検（2026-12-02）。施設全体の所在地・開館日と、劇場固有の座席情報を区別。固定席・車椅子席・立見席・仮設席・舞台構成変更時の席数を混同しない。"
       }
     },
     {
@@ -27902,16 +28002,179 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1967年開館。新潟市。施設単位の集計を維持し、大ホール明記のない記録のホールは断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒951-8132 新潟県新潟市中央区一番堀通町3-13",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.niigata-kenminkaikan.jp/information/about/",
+            "https://www.pref.niigata.lg.jp/uploaded/attachment/489705.pdf#page=94",
+            "https://www.zenkoubun.jp/search/hall_0150556.html"
+          ],
+          "note": "施設公式案内および新潟県資料の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【建設】1967年に建設。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1967",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【落成式・記念事業】1967年11月21日～27日に実施。一般利用開始日とは区別する。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "1967-11-21",
+            "datePrecision": "day",
+            "endDate": "1967-11-27",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "【一般利用開始】1967年12月1日。施設公式沿革に明記。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/",
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/489705.pdf#page=94",
+              "https://www.zenkoubun.jp/search/hall_0150556.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1967-12-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】昭和62年（1987年）から4か年にわたり実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "1987",
+            "datePrecision": "year",
+            "endDate": "1990",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "【大規模改修】1998～1999年に耐震補強工事等を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "1998",
+            "datePrecision": "year",
+            "endDate": "1999",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "【大規模改修・休館】天井落下防止対策等の大規模改修を2020年9月12日～2022年3月31日に実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2020-09-12",
+            "datePrecision": "day",
+            "endDate": "2022-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：総客席数1,730席（固定席1,538席、移動席192席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/large-hall/",
+              "https://www.niigata-kenminkaikan.jp/information/seat/large-hall-seat/",
+              "https://www.zenkoubun.jp/search/hall_0150556.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1730,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "大ホール：固定席1,538席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/large-hall/",
+              "https://www.niigata-kenminkaikan.jp/information/seat/large-hall-seat/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1538,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：移動席192席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/large-hall/",
+              "https://www.niigata-kenminkaikan.jp/information/seat/large-hall-seat/"
+            ],
+            "spaceName": "大ホール",
+            "value": 192,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "小ホール：総客席数300席（固定席260席、移動席40席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/",
+              "https://www.zenkoubun.jp/search/hall_0150556.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 300,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "小ホール：固定席260席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "spaceName": "小ホール",
+            "value": 260,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：移動席40席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.niigata-kenminkaikan.jp/information/about/"
+            ],
+            "spaceName": "小ホール",
+            "value": 40,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "新潟県第2グループ施設情報点検（2026-12-02）。落成式・記念事業期間と一般利用開始日を区別。大ホール・小ホールの席数は別施設空間として記録。大ホールの固定席・移動席の内訳は施設公式資料で確認。"
       }
     },
     {
@@ -27929,16 +28192,116 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：正式名称は新潟市産業振興センター。1987年4月開館、2020年8月大規模改修。日までは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "exhibition_center",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒950-1141 新潟県新潟市中央区鐘木185-10",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://sansin.or.jp/manager/",
+            "https://www.pref.niigata.lg.jp/uploaded/attachment/180088.pdf#page=1",
+            "https://www.city.niigata.lg.jp/chuo/shisetsu/yoka/bunka/sangyoshinko.html"
+          ],
+          "note": "施設公式管理者案内、新潟県施設資料、新潟市公式案内に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1987年4月1日。新潟県施設概要資料に開館年月日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180088.pdf#page=1"
+            ],
+            "eventCode": "public_opening",
+            "date": "1987-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】2020年8月に大規模改修。管理者公式案内の表記は年月までで、具体的な工事期間・完了日は未確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/manager/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2020-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "展示ホール：全面利用時5,500人（シアター形式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/rental/hall/"
+            ],
+            "spaceName": "展示ホール",
+            "value": 5500,
+            "unit": "persons",
+            "capacityType": "theater_capacity"
+          },
+          {
+            "text": "展示ホール：2/3利用時3,000人（シアター形式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/rental/hall/"
+            ],
+            "spaceName": "展示ホール",
+            "value": 3000,
+            "unit": "persons",
+            "capacityType": "theater_capacity"
+          },
+          {
+            "text": "展示ホール：1/2利用時1,500人（シアター形式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/rental/hall/"
+            ],
+            "spaceName": "展示ホール",
+            "value": 1500,
+            "unit": "persons",
+            "capacityType": "theater_capacity"
+          },
+          {
+            "text": "展示ホール：1/3利用時800人（シアター形式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/rental/hall/"
+            ],
+            "spaceName": "展示ホール",
+            "value": 800,
+            "unit": "persons",
+            "capacityType": "theater_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "展示ホールは無柱構造、面積4,455㎡。大規模展示会・見本市・大会・ショー・コンサート等に対応し、分割利用可能。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/manager/",
+              "https://sansin.or.jp/rental/hall/",
+              "https://www.city.niigata.lg.jp/chuo/shisetsu/yoka/bunka/sangyoshinko.html"
+            ]
+          },
+          {
+            "text": "正式名称は新潟市産業振興センター。会場マスターの既存名称「新潟産業振興センター」は維持し、正式名称の補足情報として記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sansin.or.jp/manager/",
+              "https://www.city.niigata.lg.jp/chuo/shisetsu/yoka/bunka/sangyoshinko.html"
+            ]
+          }
+        ],
+        "sourceNote": "新潟県第2グループ施設情報点検（2026-12-02）。既存noteの「1987年4月開館・2020年8月大規模改修」を維持し、一次資料にある開館日1987-04-01を反映。改修日は公式資料が年月表記のため月精度のまま。収容人数は展示ホールのシアター形式かつ分割面積ごとの値として記録。"
       }
     },
     {
@@ -27956,16 +28319,105 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1996年4月1日開館。愛称ふれあい201むらかみ。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "新潟県村上市岩船3270番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.murakami.lg.jp/site/kanko/furesen.html",
+            "https://r.goope.jp/fureai/about",
+            "https://www.zenkoubun.jp/search/hall_0150576.html"
+          ],
+          "note": "村上市公式案内・施設公式アクセス案内・全国公立文化施設協会に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1996年4月1日。全国公立文化施設協会の施設情報に開館年月日として記載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0150576.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：収容人員1,000人。客席構成は2階固定席290席、1階移動観覧席368席、1階移動席342席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://r.goope.jp/fureai/menu",
+              "https://r.goope.jp/fureai/about",
+              "https://www.zenkoubun.jp/search/hall_0150576.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1000,
+            "unit": "persons",
+            "capacityType": "reported_capacity"
+          },
+          {
+            "text": "大ホール：2階固定席290席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://r.goope.jp/fureai/menu",
+              "https://r.goope.jp/fureai/about"
+            ],
+            "spaceName": "大ホール",
+            "value": 290,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：1階移動観覧席368席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://r.goope.jp/fureai/menu",
+              "https://r.goope.jp/fureai/about"
+            ],
+            "spaceName": "大ホール",
+            "value": 368,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "大ホール：1階移動席342席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://r.goope.jp/fureai/menu",
+              "https://r.goope.jp/fureai/about"
+            ],
+            "spaceName": "大ホール",
+            "value": 342,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "愛称「ふれあい201むらかみ」。全国公立文化施設協会の施設情報に併記。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0150576.html"
+            ]
+          },
+          {
+            "text": "2026年に空調工事に伴う休館後、4月1日から通常開館した旨の施設公式告知あり。年は公式告知の掲載記録に基づく。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://r.goope.jp/fureai/info/page/4"
+            ]
+          }
+        ],
+        "sourceNote": "新潟県第2グループ施設情報点検（2026-12-02）。開館日は全国公立文化施設協会による二次資料確認。大ホールの1,000人は可変客席の総収容人員であり、固定席・移動観覧席・移動席の内訳を分けて記録。2026年空調工事後の通常開館再開告知を確認。"
       }
     },
     {
@@ -27983,16 +28435,163 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1973年10月24日開館。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒940-0084 新潟県長岡市幸町2丁目1番2号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.nagaoka-caf.or.jp/municipal-theater/facility/",
+            "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/gekijyou.html",
+            "https://www.zenkoubun.jp/search/hall_0150557.html"
+          ],
+          "note": "施設公式案内・長岡市公式案内・全国公立文化施設協会に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1973年10月24日。新潟県施設概要資料および全国公立文化施設協会に開館年月日として記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180034.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0150557.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1973-10-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【被災・一部休館】2004年新潟県中越大震災により大ホールの天井材等が落下。大ホールは修繕のため少なくとも2005年2月末まで閉鎖。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bousai.city.nagaoka.niigata.jp/plan-pamphlet/h161023.pdf#page=14"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2004-10-23",
+            "datePrecision": "day",
+            "endDate": "2005-02",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【大ホール供用再開】2005年3月1日。長岡市の震災記録に復旧完了・供用開始日として記載。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bousai.city.nagaoka.niigata.jp/plan-pamphlet/h161023.pdf#page=14"
+            ],
+            "eventCode": "reopened",
+            "date": "2005-03-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大規模改修】2016年から2年間の大規模改修を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2016",
+            "datePrecision": "year",
+            "endDate": "2018",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "【リニューアルオープン】2018年7月。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/"
+            ],
+            "eventCode": "reopened",
+            "date": "2018-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,500席。車いす用観覧スペース3台分は席数と別枠。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/",
+              "https://www.nagaoka-caf.or.jp/municipal-theater/seat/",
+              "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/gekijyou.html",
+              "https://www.zenkoubun.jp/search/hall_0150557.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：固定席1,500席のうち可動席116席との記載が新潟県施設概要資料にある。現行施設公式案内は固定席1,500席と記載し、可動席内訳の記載なし。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180034.pdf#page=1",
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/"
+            ],
+            "spaceName": "大ホール",
+            "value": 116,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "小ホール：可動席150席（現行施設公式案内）。机と併用の場合は150席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/seat/",
+              "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/gekijyou.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 150,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "小ホール：可動席200席との記載が新潟県施設概要資料にある。現行公式案内の150席と相違。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180034.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0150557.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 200,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "小ホールの席数は現行施設公式案内の150席と新潟県施設概要資料の200席で資料相違。机併用時150席との記載もあるため、単純に一方へ統一しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/",
+              "https://www.nagaoka-caf.or.jp/municipal-theater/seat/",
+              "https://www.pref.niigata.lg.jp/uploaded/attachment/180034.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0150557.html"
+            ]
+          },
+          {
+            "text": "大ホールの車いす用観覧スペース3台分は座席数とは別に案内されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nagaoka-caf.or.jp/municipal-theater/facility/",
+              "https://www.nagaoka-caf.or.jp/municipal-theater/seat/"
+            ]
+          }
+        ],
+        "sourceNote": "新潟県第3グループ施設情報点検（2026-12-02）。開館日、2004年震災による大ホール一時閉鎖と2005年3月1日供用再開、2016～2018年改修・2018年7月再開を記録。小ホール席数は現行公式150席と県資料200席の相違を保持し、決め打ちしない。"
       }
     },
     {
@@ -28011,16 +28610,84 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：市の年表では1981年に市営長岡東山ファミリーランドがオープン、1984年自然観察林開園。施設単位の確認で、特設ステージ位置は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "outdoor_recreation",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒940-0821 新潟県長岡市栖吉町3447番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.nagaoka.niigata.jp/shisetsu/sports/higasiyamafamilyland.html",
+            "https://www.city.nagaoka.niigata.jp/shisei/cate03/jyourei/reiki/reiki_honbun/e403RG00000276.html"
+          ],
+          "note": "長岡市公式施設案内および市条例に記載。"
+        },
+        "timeline": [
+          {
+            "text": "【一部オープン】1981年4月29日。昭和56年5月の長岡市広報に同日オープンと記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/elibrary/kouhou/nagaoka/file/s5605.pdf#page=8",
+              "https://www.city.nagaoka.niigata.jp/elibrary/ayumi/nagaoka05/s56.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-04-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【自然観察林開園】1984年。長岡市の年表に開園記録あり。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/elibrary/ayumi/nagaoka05/s59.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現行の市公式案内に記載された施設は運動広場、自然観察林、キャンプ場（テントサイト、炊事場、かまど、トイレ）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/shisetsu/sports/higasiyamafamilyland.html"
+            ]
+          },
+          {
+            "text": "ポニー広場、動物ふれあい広場、トリム遊具は平成29年度（2017年度）をもって営業終了。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/shisetsu/sports/higasiyamafamilyland.html"
+            ]
+          },
+          {
+            "text": "1981年の広報では、市営牧場・スキー場と周辺自然を利用した総合レクリエーション基地として整備。昭和55年度から5か年計画で建設し、1981年春に一部オープンと説明。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/elibrary/kouhou/nagaoka/file/s5603.pdf#page=4",
+              "https://www.city.nagaoka.niigata.jp/elibrary/kouhou/nagaoka/file/s5605.pdf#page=8"
+            ]
+          },
+          {
+            "text": "隣接する東山テニス場等は別施設として扱い、東山ファミリーランドの施設内容に混在させない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagaoka.niigata.jp/shisetsu/sports/higasiyamafamilyland.html",
+              "https://www.city.nagaoka.niigata.jp/shisei/cate03/jyourei/reiki/reiki_honbun/e403RG00000276.html"
+            ]
+          }
+        ],
+        "sourceNote": "新潟県第3グループ施設情報点検（2026-12-02）。1981年4月29日の一部オープンを長岡市広報で確認。1984年の自然観察林開園を別イベントとして記録。現行施設構成と2017年度終了施設を区別。特設ステージの位置・公演時の利用区画は未特定のまま。"
       }
     },
     {
@@ -28041,16 +28708,83 @@
       "verification": "confirmed",
       "note": "【従前の備考】旧市民会館の表記揺れとして暫定統合。2012年開館のアルフォーレとは別施設。 ／ 施設資料照合（2026-11-28）：市公式で2007年中越沖地震で使用不能となった旧施設と2012年7月開館のアルフォーレを区別。旧施設の開館日は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：市の立地適正化計画説明資料本文に1968年市役所旧庁舎・市民会館落成と記載。原ページ画像は未取得であり、落成と開館を同一視しない。暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：柏崎市公式年表に1969年11月の市民会館使用記録と後年の市民会館ホール使用記録があり、市公式の旧市民会館2007年被災記述と整合。1981・1985・1989年の全4登録公演は旧施設の期間内。表記揺れは既存どおり。1968年落成資料は原ページ画像未取得につき開館日を確定しない。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "【竣工】1968年（昭和43年）。国土交通省国土技術政策総合研究所の地震調査資料に、鉄筋コンクリート造の市民会館大ホールが1968年竣工と記載。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0430pdf/ks043006.pdf#page=23"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1968",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【中越沖地震被災・使用不能】2007年7月16日の新潟県中越沖地震で被災。市民会館大ホールは使用不能となり、その後取り壊された。使用不能となった正確な日付・解体着手日・完了日は今回の資料では未特定。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0430pdf/ks043006.pdf#page=23",
+              "https://www.city.kashiwazaki.lg.jp/material/files/group/5/20100430130911_1.pdf#page=39",
+              "https://www.city.kashiwazaki.lg.jp/shisetsuannai_shisetsuyoyaku/shisetsuannai/kyoiku_bunka_sangyo/11032.html",
+              "https://www.furusato-zaidan.or.jp/wp-content/uploads/2017/07/H24_designated-administrator-report-of-research.pdf#page=88",
+              "https://www.ms-edi.co.jp/works/507/"
+            ],
+            "eventCode": "closed",
+            "date": "2007-07-16",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧市民会館大ホール：客席1,113席。1968年竣工のRC造建物として国土交通省国土技術政策総合研究所の調査資料に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0430pdf/ks043006.pdf#page=23",
+              "https://www.furusato-zaidan.or.jp/wp-content/uploads/2017/07/H24_designated-administrator-report-of-research.pdf#page=88"
+            ],
+            "spaceName": "大ホール",
+            "value": 1113,
+            "unit": "seats",
+            "capacityType": "reported_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2007年中越沖地震により旧市民会館は使用不能となり、2012年7月開館の文化会館アルフォーレが代替施設として整備された。両施設は別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashiwazaki.lg.jp/shisetsuannai_shisetsuyoyaku/shisetsuannai/kyoiku_bunka_sangyo/11032.html",
+              "https://www.ms-edi.co.jp/works/507/"
+            ]
+          },
+          {
+            "text": "柏崎市の利用統計では平成19年度は中越沖地震により市民会館が使用不能となったと記載。大ホールの平成19年度利用数は7月16日までの数値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashiwazaki.lg.jp/material/files/group/5/20100430130911_1.pdf#page=39"
+            ]
+          },
+          {
+            "text": "旧市民会館跡地は2010年4月1日から市役所駐車場として供用開始したとの地域建設報道あり。旧施設の解体完了時期を直接示す市公式工事記録は今回未確認のため、解体日程は確定しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nikoukei.co.jp/news/detail/158126"
+            ]
+          }
+        ],
+        "sourceNote": "新潟県第3グループ施設情報点検（2026-12-02）。1968年竣工、2007年7月16日の中越沖地震被災後に使用不能となった旧施設として整理。大ホール1,113席。開館日、正確な閉館日、解体開始・完了日は未確認。2012年開館のアルフォーレとは別施設として維持。"
       }
     },
     {
