@@ -29338,16 +29338,67 @@
       "verification": "confirmed",
       "note": "施設単位。旧県民会館は別施設。小ホール明記の記録も別集計。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山梨県甲府市寿町26-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.yamanashi-kbh.jp/about/outline/"
+          ],
+          "note": "YCC県民文化ホールの公式施設概要に記載。"
+        },
+        "timeline": [
+          {
+            "text": "山梨県立県民文化ホールとして設置。設置年月日は1982年11月23日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/about/outline/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：客席数1,989席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/floor-guide/",
+              "https://www.yamanashi-kbh.jp/wp_kbh/wp-content/uploads/2023/08/hall_l_zaseki.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1989,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設単位の会場ID。大ホール・小ホールを備える。公演記録でホールが特定されていない場合は個別ホールへ割り振らない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/about/outline/",
+              "https://www.yamanashi-kbh.jp/floor-guide/"
+            ]
+          },
+          {
+            "text": "現行の施設名称はYCC県民文化ホール。公演当時の名称「山梨県民文化ホール」は既存aliasesに保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/about/outline/"
+            ]
+          }
+        ],
+        "sourceNote": "山梨県公式施設概要で設置年月日・所在地を確認。公式施設案内・座席表で大ホール1,989席を確認。施設単位の会場IDであり、ホール未特定の公演記録を大ホールへ断定しない。"
       }
     },
     {
@@ -29366,16 +29417,45 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：現施設は2005年開館（施設資料・公式公演アーカイブ）。旧櫻座は1930年に劇場としての営業終了。旧施設とは別。開館月日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "現施設の桜座は2005年6月に立ち上げられた。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakuraza.jp/kitei2022.pdf#page=1"
+            ],
+            "eventCode": "public_opening",
+            "date": "2005-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現施設にはカフェスペースとホールスペースの二会場があり、来場者数等に応じて会場を変更する場合がある。固定の統一収容人数は確認できない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakuraza.jp/"
+            ]
+          },
+          {
+            "text": "現施設は旧櫻座（明治期の芝居小屋）とは別の施設・時代のもの。旧櫻座は1930年11月に百貨市場となり、姿を消したと現施設公式の歴史紹介に記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakuraza.jp/old.htm"
+            ]
+          }
+        ],
+        "sourceNote": "現施設公式の貸し小屋規定で2005年6月の立ち上げを確認。公式サイトでカフェ・ホールの二会場および現行公演案内を確認。所在地の番地・固定収容人数は今回参照した公式資料から確定できないため未登録。旧櫻座の沿革は現施設と混同しない。"
       }
     },
     {
@@ -29394,16 +29474,65 @@
       "verification": "confirmed",
       "note": "【従前の備考】県民文化ホールとは別施設。1983年公演の具体的会場は未照合。 ／ 施設資料照合（2026-11-28）：県広報で1957年県民会館公会堂完成と確認。1982年開館の県民文化ホールとは別。旧施設の閉館日は未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：山梨県公式年表の1999年7月30日欄に県民会館公会堂閉館式。県広報は1957年完成の公会堂と1982年開館の県民文化ホールを区別。公会堂は新ホール開館後も存続しており登録公演期間と矛盾しない。個別開館日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "県民会館公会堂が完成。県の文化芸術活動の拠点として利用された。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamanashi.jp/documents/93078/honbun.pdf#page=16"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1957",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "県民会館公会堂の閉館式を実施。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamanashi.jp/info/63127486835.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "1999-07-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "県民会館公会堂は1999年に解体された。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamanashi.jp/documents/93078/honbun.pdf#page=16"
+            ],
+            "eventCode": "demolished",
+            "date": "1999",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "1982年設置の県民文化ホールとは別施設。県の資料は1957年の県民会館公会堂と1982年の県民文化ホールを区別している。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.yamanashi.jp/documents/93078/honbun.pdf#page=16",
+              "https://www.yamanashi-kbh.jp/about/outline/"
+            ]
+          }
+        ],
+        "sourceNote": "山梨県資料で1957年の県民会館公会堂完成、1999年7月30日の閉館式、1999年の解体を確認。現県民文化ホールとは別施設。旧施設の番地・客席数は今回の根拠資料から確定できないため未登録。"
       }
     },
     {
@@ -29420,16 +29549,59 @@
       "verification": "confirmed",
       "note": "所在地・施設の同一性を資料で確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山梨県甲府市寿町26-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.yamanashi-kbh.jp/about/outline/"
+          ],
+          "note": "YCC県民文化ホール内の小ホール。"
+        },
+        "timeline": [
+          {
+            "text": "山梨県立県民文化ホールの施設として設置。設置年月日は1982年11月23日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/about/outline/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "小ホール：客席数700席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/floor-guide/small-hall/"
+            ],
+            "spaceName": "小ホール",
+            "value": 700,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "YCC県民文化ホール内の小ホール。大ホールとは別の会場IDとして管理。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamanashi-kbh.jp/about/outline/",
+              "https://www.yamanashi-kbh.jp/floor-guide/small-hall/"
+            ]
+          }
+        ],
+        "sourceNote": "山梨県公式施設概要で施設の設置年月日・所在地を確認。公式小ホール案内で700席を確認。大ホールとは別の会場IDを維持。"
       }
     },
     {
@@ -29446,16 +29618,87 @@
       "verification": "confirmed",
       "note": "主催者案内の所在地で分類。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山梨県富士吉田市新西原5丁目6番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.fujiq.jp/company/",
+            "https://jihf.or.jp/rink/?area=3"
+          ],
+          "note": "富士急ハイランドの会社所在地および日本アイスホッケー連盟のリンク所在地。"
+        },
+        "timeline": [
+          {
+            "text": "コニファーフォレストスケートリンクが完成。富士急行の沿革では1985年の開業として紹介。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fujiq.jp/company/",
+              "https://www.fujikyu.co.jp/integrated/history/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1985",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "第41回国民体育大会（かいじ国体）冬季大会の開会式を開催。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fujikyu.co.jp/integrated/history/"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "1986-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スケートリンクの観客席数1,200席。ライブ公演の収容人数を示す数値ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://jihf.or.jp/rink/?area=3"
+            ],
+            "spaceName": "スケートリンク観客席",
+            "value": 1200,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "400mスケートリンクを備えたスポーツゾーンとして開業。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fujikyu.co.jp/integrated/history/"
+            ]
+          },
+          {
+            "text": "富士急ハイランドの施設として運営会社公式会社情報に掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fujiq.jp/company/"
+            ]
+          },
+          {
+            "text": "富士急ハイランド公式サイトは1989年「ロックキッズ」、1990年「ヤングアメリカンズ」などの音楽イベント史を紹介しているが、同ページだけでは各公演の会場がコニファーフォレストだったかは特定できない。コニファーフォレストでの個別開催実績としては転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fujiq.jp/about/"
+            ]
+          }
+        ],
+        "sourceNote": "富士急行公式沿革で1985年の開業・400mリンクおよび1986年1月のかいじ国体冬季大会開会式を確認。富士急ハイランド公式会社情報で運営会社・所在地を確認。日本アイスホッケー連盟の1,200席はスケートリンク観客席数であり、ライブ収容人数には転用しない。"
       }
     },
     {
