@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "coverage": [
     "北海道",
     "青森県",
@@ -29058,11 +29058,54 @@
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": "〒910-0018 福井県福井市田原1丁目13-6",
+        "timeline": [
+          {
+            "date": "1983-05-21",
+            "event": "建設着工",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/sisei/plan/reform/p026525.html"
+          },
+          {
+            "date": "1985-11-01",
+            "event": "竣工・開館",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/sisei/plan/reform/p026525.html"
+          },
+          {
+            "date": "2024-04-01",
+            "event": "大ホールの命名権愛称「エルピス 大ホール」の使用開始（契約期間は2029-03-31まで）",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/sisei/plan/reform/p026525.html"
+          }
+        ],
+        "capacity": [
+          {
+            "space": "大ホール（エルピス 大ホール）",
+            "capacity": 2000,
+            "unit": "人",
+            "detail": "1階電動可動席828席、1階スタッキングチェア1,122席、2階固定席34席、2階スタッキングチェア16席の合計。座席構成の合計値であり、公演形式別の利用可能数とは異なる場合がある。",
+            "verification": "一次資料確認",
+            "source": "https://fukui-phoenixplaza.jp/hall/bighall/"
+          },
+          {
+            "space": "小ホール",
+            "capacity": 500,
+            "unit": "人",
+            "detail": "施設公式案内の最大収容人数。",
+            "verification": "一次資料確認",
+            "source": "https://fukui-phoenixplaza.jp/hall/bighall/"
+          }
+        ],
+        "otherFacts": [
+          {
+            "item": "施設構成",
+            "value": "大ホール・小ホール等を備える複合施設。施設単位の会場IDを維持し、ホール明記のある公演記録は原記録の指定を維持する。",
+            "verification": "一次資料確認",
+            "source": "https://fukui-phoenixplaza.jp/hall/bighall/"
+          }
+        ],
+        "sourceNote": "福井市の施設資料および施設公式ホール案内で確認。大ホールの命名権愛称「エルピス」は2024-04-01から2029-03-31までの契約期間に基づく呼称で、施設の正式名称変更とは区別する。施設全体のカテゴリー・現況ステータスは本更新では列挙型を変更せず未確定のまま保持。"
       }
     },
     {
@@ -29118,11 +29161,64 @@
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": "〒910-0019 福井県福井市春山2丁目7-1",
+        "timeline": [
+          {
+            "date": "1966-12-24",
+            "event": "建設着工",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/fukuisi/prezen/ayumi/history.html"
+          },
+          {
+            "date": "1968-04-20",
+            "event": "竣工",
+            "verification": "一次資料確認",
+            "source": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/nenpyo/rekishi/chrn53.html"
+          },
+          {
+            "date": "1968-05",
+            "event": "開館（開館月。正確な開館日は未確定）",
+            "verification": "二次資料確認",
+            "source": "https://www.livewalker.com/web/detail/21642"
+          },
+          {
+            "date": "2021-03",
+            "event": "2020年度末（2021年3月末）閉館。日単位の閉館日は未確定。",
+            "verification": "二次資料確認",
+            "source": "https://fukui.keizai.biz/headline/860/"
+          }
+        ],
+        "capacity": [
+          {
+            "space": "福井市文化会館",
+            "capacity": 1162,
+            "unit": "席",
+            "detail": "固定席数。",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/fukuisi/prezen/ayumi/history.html"
+          }
+        ],
+        "otherFacts": [
+          {
+            "item": "延床面積",
+            "value": "5,439.13 m²",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/fukuisi/prezen/ayumi/history.html"
+          },
+          {
+            "item": "構造・階数",
+            "value": "鉄骨鉄筋コンクリート造、地下1階・地上4階",
+            "verification": "一次資料確認",
+            "source": "https://www.city.fukui.lg.jp/fukuisi/prezen/ayumi/history.html"
+          },
+          {
+            "item": "施設同一性",
+            "value": "福井市民会館（別ID jp-chubu-035）との同一性は未確定。統合・名称置換は行わない。",
+            "verification": "未確認",
+            "source": null
+          }
+        ],
+        "sourceNote": "福井市の沿革資料、県立図書館・文書館の年表、既存の参考資料を照合。1968年5月の開館、2021年3月末の閉館は月単位で扱い、日付を便宜的に確定しない。福井市民会館（jp-chubu-035）との同一性は保留し、別IDを維持。"
       }
     },
     {
