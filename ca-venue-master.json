@@ -29715,46 +29715,16 @@
       "verification": "confirmed",
       "note": "2021年移転後の2024年公演。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "live_house",
-        "operatingStatus": "operating",
-        "categoryVerification": "primary_confirmed",
-        "operatingStatusVerification": "primary_confirmed",
-        "address": {
-          "value": "〒380-0823 長野県長野市南千歳1丁目16−1−6 BMB4F",
-          "label": "所在地",
-          "verification": "primary_confirmed",
-          "sources": [
-            "https://www.fobkikaku.co.jp/hall.php?hid=114"
-          ],
-          "note": ""
-        },
-        "timeline": [
-          {
-            "text": "2021年10月上旬：FOB企画の現行会場案内は、この時期から新店舗へ移転したと記載。正確な初営業日は未確認。",
-            "type": "relocation",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.fobkikaku.co.jp/hall.php?hid=114"
-            ],
-            "eventCode": "relocated",
-            "date": "2021-10",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
+        "address": null,
+        "timeline": [],
         "capacity": [],
-        "otherFacts": [
-          {
-            "text": "収容人数：Eventernote等の二次資料にはスタンディング最大400人、椅子使用時最大100席等の記載があるが、公式定員表は未確認のため確定値として採用しない。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.eventernote.com/places/2243"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第1グループ第3段階反映案（2026-12-03）。FOB企画の現行会場案内に基づく現住所と2021年10月上旬の移転時期を記録。実営業開始日・公式定員は未確認。移転前店舗は別IDで管理。"
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -29771,53 +29741,16 @@
       "verification": "confirmed",
       "note": "会場公式で所在地確認。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "live_house",
-        "operatingStatus": "operating",
-        "categoryVerification": "primary_confirmed",
-        "operatingStatusVerification": "primary_confirmed",
-        "address": {
-          "value": "長野県松本市大手1-3-30 ニュー大手ビル1F",
-          "label": "所在地",
-          "verification": "primary_confirmed",
-          "sources": [
-            "https://hakobune.space/access/"
-          ],
-          "note": ""
-        },
-        "timeline": [
-          {
-            "text": "2021年10月頃：2021年11月12日付松本経済新聞記事は、オープンから1か月が過ぎたと報道。正確な開業日は未確認。",
-            "type": "opening",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://matsumoto.keizai.biz/headline/3451/"
-            ],
-            "eventCode": "public_opening",
-            "date": "2021-10",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
+        "address": null,
+        "timeline": [],
         "capacity": [],
-        "otherFacts": [
-          {
-            "text": "Sound Hall a.Cの営業・運営を継承して開業したと報道されている。これは営業上の継承を示すもので、建物・設備・施設IDの完全な同一性を示すものではない。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://matsumoto.keizai.biz/headline/3451/"
-            ]
-          },
-          {
-            "text": "収容人数：約400人との報道があるが、公式定員表は未確認。記事掲載時点の新型コロナ対策による半数制限は当時の運用情報であり、恒常的定員とは区別する。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://matsumoto.keizai.biz/headline/3451/"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第1グループ第3段階反映案（2026-12-03）。公式アクセスページに基づく所在地を記録。2021年10月頃の開業とSound Hall a.Cからの営業・運営継承は報道資料に基づく。正確な開業日・公式定員・建物同一性は未確認。"
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -29837,127 +29770,16 @@
       "verification": "confirmed",
       "note": "2009年愛称変更。施設単位で集計し原記録のホール表記を維持。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "hall",
-        "operatingStatus": "operating",
-        "categoryVerification": "primary_confirmed",
-        "operatingStatusVerification": "primary_confirmed",
-        "address": {
-          "value": "長野県長野市若里一丁目1番3号",
-          "label": "所在地",
-          "verification": "primary_confirmed",
-          "sources": [
-            "https://www.naganokenbun.jp/about/"
-          ],
-          "note": ""
-        },
-        "timeline": [
-          {
-            "text": "1983年4月1日：長野県県民文化会館として開館。",
-            "type": "opening",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/about/"
-            ],
-            "eventCode": "public_opening",
-            "date": "1983-04-01",
-            "datePrecision": "day",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2009年4月1日：ネーミングライツによる愛称「ホクト文化ホール」を使用開始。正式名称と愛称は区別する。",
-            "type": "name_change",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/about/"
-            ],
-            "eventCode": "renamed",
-            "date": "2009-04-01",
-            "datePrecision": "day",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2018年8月：大・中ホールの客席改修等を経てリニューアルオープン。",
-            "type": "renovation",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.axona-aichi.com/projects/archives/119"
-            ],
-            "eventCode": "renovated",
-            "date": "2018-08",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2019年：楽屋改修。正確な工事日・範囲は未確認。",
-            "type": "renovation",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://convention.nagano-cvb.or.jp/modules/convention/facility/c011"
-            ],
-            "eventCode": "renovated",
-            "date": "2019",
-            "datePrecision": "year",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
-        "capacity": [
-          {
-            "text": "大ホール：1,971席（オーケストラピット席127席を含む）。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/facilities/"
-            ],
-            "spaceName": "大ホール",
-            "value": 1971,
-            "unit": "seats",
-            "capacityType": "total_seats"
-          },
-          {
-            "text": "中ホール：984席（オーケストラピット席72席を含む）。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/facilities/"
-            ],
-            "spaceName": "中ホール",
-            "value": 984,
-            "unit": "seats",
-            "capacityType": "total_seats"
-          },
-          {
-            "text": "小ホール：移動席・定員300名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/facilities/"
-            ],
-            "spaceName": "小ホール",
-            "value": 300,
-            "unit": "persons",
-            "capacityType": "maximum_capacity"
-          }
-        ],
-        "otherFacts": [
-          {
-            "text": "建物概要：敷地面積23,497㎡、建築面積9,280㎡、延床面積22,325㎡、SRC造・地下1階地上4階。本体工事期間は1980年9月～1982年10月。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/about/"
-            ]
-          },
-          {
-            "text": "2024年10月～2026年3月に照明LED化、大・中ホール舞台機構、外壁等の工事告知がある。2025年度にも別途工事告知があり、完了実績・利用休止期間は未確認。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.naganokenbun.jp/topics/12962/",
-              "https://www.naganokenbun.jp/topics/17226/"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第1グループ第3段階反映案（2026-12-03）。運営者公式資料に基づき開館日、愛称導入日、所在地、建物概要、ホール別定員を記録。大・中ホールのオーケストラピット席は各総席数の内数。2018年客席改修、2019年楽屋改修は区別し、後者は二次資料確認。2024-26年等の工事は別履歴で、完了状況未確認。"
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
+        "address": null,
+        "timeline": [],
+        "capacity": [],
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -29976,81 +29798,16 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：旧館は1958～1959年頃に整備・開館（市資料の西暦と和暦に不整合があり開館年月日は保留）。2001年7月閉館。跡地のまつもと市民芸術館は2004年開館の別建物。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "hall",
-        "operatingStatus": "closed",
-        "categoryVerification": "primary_confirmed",
-        "operatingStatusVerification": "primary_confirmed",
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [
-          {
-            "text": "1959年9月：松本市公式の市政年表は昭和34年9月に市民会館が深志公園内に竣工と記載。裁判所公開判決も昭和34年9月開館と記載。",
-            "type": "construction",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.matsumoto.nagano.jp/soshiki/214/5904.html",
-              "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6491.pdf#page=1"
-            ],
-            "eventCode": "construction_completed",
-            "date": "1959-09",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "1959年9月：裁判所公開判決は旧松本市民会館が昭和34年9月に開館したと記載。",
-            "type": "opening",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6491.pdf#page=1"
-            ],
-            "eventCode": "public_opening",
-            "date": "1959-09",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2001年7月：松本市公式文化施設年表に松本市民会館閉館と記載。閉館イベントの開催記録も掲載。",
-            "type": "closure",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.matsumoto.nagano.jp/uploaded/attachment/108222.pdf#page=59"
-            ],
-            "eventCode": "permanently_closed",
-            "date": "2001-07",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
+        "timeline": [],
         "capacity": [],
-        "otherFacts": [
-          {
-            "text": "客席規模：裁判所公開判決は「1,320席余り」と記載。正確な席数および固定席・補助席・車椅子席等の内訳は未確認。数値は概数表現のためcapacity.valueには転記しない。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6491.pdf#page=1"
-            ]
-          },
-          {
-            "text": "松本市公式「松本市の文化施設等のあゆみ」は「1958年10月 S34」と併記。西暦と和暦が一致せず、1958年10月が別工程か誤記かは未解決。昭和34年9月の竣工・開館記録と混同せず、原表記を保持する。",
-            "verification": "source_discrepancy",
-            "sources": [
-              "https://www.city.matsumoto.nagano.jp/uploaded/attachment/108222.pdf#page=59",
-              "https://www.city.matsumoto.nagano.jp/soshiki/214/5904.html",
-              "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6491.pdf#page=1"
-            ]
-          },
-          {
-            "text": "まつもと市民芸術館は2004年3月竣工・同年8月開館。旧松本市民会館の機能を継承するが、別建物・別施設。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.matsumoto.nagano.jp/uploaded/attachment/108222.pdf#page=59"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第2グループ第3段階反映（2026-12-03）。1959年9月竣工・開館、2001年7月閉館を記録。市公式年表の「1958年10月 S34」は西暦・和暦不一致としてotherFactsに保留。客席は裁判所資料の「1,320席余り」まで確認したが正確な数・内訳不明のためcapacity数値化せず。まつもと市民芸術館は別施設。所在地は本段階の報告根拠に含まれないため未登録。"
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -30068,75 +29825,16 @@
       "verification": "confirmed",
       "note": "2014年公演。2021年移転前の店舗。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "live_house",
-        "operatingStatus": "closed",
-        "categoryVerification": "secondary_confirmed",
-        "operatingStatusVerification": "secondary_confirmed",
-        "address": {
-          "value": "長野県長野市南長野北石堂町1429-1 ショッピングプラザagain 7階",
-          "label": "旧所在地",
-          "verification": "secondary_confirmed",
-          "sources": [
-            "https://www.fobkikaku.co.jp/hall.php?hid=166",
-            "https://nagano.mypl.net/article/open-close_nagano/52854",
-            "https://www.eventernote.com/places/2243"
-          ],
-          "note": "MyPL等では「南長野1429-1」、Eventernoteでは「北石堂町1429-1」と表記。1429-1・again 7階は整合し、上記は町名を含む詳細表記候補。"
-        },
-        "timeline": [
-          {
-            "text": "1999年10月開業との二次資料記載あり。開業当時の一次資料は未確認。",
-            "type": "opening",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.eventernote.com/places/2243"
-            ],
-            "eventCode": "public_opening",
-            "date": "1999-10",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2021年8月：旧again 7階店舗での営業終了。最終営業日・最終公演日は未確認。",
-            "type": "closure",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.livewalker.com/web/detail/2458"
-            ],
-            "eventCode": "permanently_closed",
-            "date": "2021-08",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2021年10月上旬：長野駅前の新店舗へ移転。旧店舗と移転後店舗は別IDで管理。",
-            "type": "relocation",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.fobkikaku.co.jp/hall.php?hid=114"
-            ],
-            "eventCode": "relocated",
-            "date": "2021-10",
-            "datePrecision": "month",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
+        "address": null,
+        "timeline": [],
         "capacity": [],
-        "otherFacts": [
-          {
-            "text": "旧店舗の定員について、LiveWalkerはスタンディング150～400人／座席40～100人と記載するが、旧店舗の公式仕様資料は未確認。移転後店舗の定員情報を旧店舗へ転用しない。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.livewalker.com/web/detail/2458",
-              "https://www.eventernote.com/places/2243"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第1グループ第3段階反映案（2026-12-03）。旧住所は複数資料の町名表記に粒度差があるが、1429-1・again 7階で整合。2021年8月に旧店舗営業終了、同年10月上旬に新店舗へ移転。正確な最終営業日・1999年開業の一次資料・旧店舗公式定員は未確認。移転後店舗は別ID。"
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -30154,114 +29852,16 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1961年開館、2011年閉館。長野市立図書館の調査記録と後継施設の資料を照合。長野市芸術館とは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "hall",
-        "operatingStatus": "closed",
-        "categoryVerification": "primary_confirmed",
-        "operatingStatusVerification": "primary_confirmed",
+        "reviewStatus": "uninspected",
+        "category": "unknown",
+        "operatingStatus": "unknown",
+        "categoryVerification": "uninspected",
+        "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [
-          {
-            "text": "1961年4月8日：竣工式・開館式を実施。長野県立長野図書館の調査回答が市公文書館資料等を根拠に日付を確認。",
-            "type": "opening",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000351444&page=ref_view"
-            ],
-            "eventCode": "public_opening",
-            "date": "1961-04-08",
-            "datePrecision": "day",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "2011年3月31日：閉館。長野県立長野図書館の調査回答は同日付新聞記事等を根拠に閉館日を確認。",
-            "type": "closure",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000351444&page=ref_view"
-            ],
-            "eventCode": "permanently_closed",
-            "date": "2011-03-31",
-            "datePrecision": "day",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
-        "capacity": [
-          {
-            "text": "ホール：固定席1,738席。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.nagano.nagano.jp/documents/3499/26973.pdf#page=4"
-            ],
-            "spaceName": "ホール",
-            "value": 1738,
-            "unit": "seats",
-            "capacityType": "fixed_seats"
-          },
-          {
-            "text": "ホール：補助席78席。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.nagano.nagano.jp/documents/3499/26973.pdf#page=4"
-            ],
-            "spaceName": "ホール",
-            "value": 78,
-            "unit": "seats",
-            "capacityType": "auxiliary_seats"
-          },
-          {
-            "text": "ホール：車椅子席12席。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.nagano.nagano.jp/documents/3499/26973.pdf#page=4"
-            ],
-            "spaceName": "ホール",
-            "value": 12,
-            "unit": "seats",
-            "capacityType": "wheelchair_seats"
-          },
-          {
-            "text": "ホール：合計1,828席（固定1,738席、補助78席、車椅子席12席）。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.nagano.nagano.jp/documents/3499/26973.pdf#page=4"
-            ],
-            "spaceName": "ホール",
-            "value": 1828,
-            "unit": "seats",
-            "capacityType": "total_seats"
-          },
-          {
-            "text": "集会室：200人収容。ホールの座席数とは別区分。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.city.nagano.nagano.jp/documents/3499/26973.pdf#page=4"
-            ],
-            "spaceName": "集会室",
-            "value": 200,
-            "unit": "persons",
-            "capacityType": "maximum_capacity"
-          }
-        ],
-        "otherFacts": [
-          {
-            "text": "旧館の名称は計画・設計段階から閉館まで「長野市民会館」。名称変更記録は確認されていない。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000351444&page=ref_view"
-            ]
-          },
-          {
-            "text": "長野市芸術館は旧館解体後の跡地利用施設。2016年5月3日に竣工式、同月8日に開館。旧長野市民会館とは別施設。",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000351444&page=ref_view"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第2グループ第3段階反映（2026-12-03）。1961-04-08開館、2011-03-31閉館、ホール1,828席（固定1,738・補助78・車椅子12）、集会室200人を記録。開館・閉館日は長野県立長野図書館の調査回答（NDLレファレンス協同DB掲載）に基づくためsecondary_confirmed。後継の長野市芸術館は別施設。所在地は本段階の報告根拠に含まれないため未登録。"
+        "timeline": [],
+        "capacity": [],
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -30279,214 +29879,16 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1990年開業。取材記事および施工会社資料を照合。開業月日、宴会場等の個別会場は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "partial",
-        "category": "hotel",
+        "reviewStatus": "uninspected",
+        "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "primary_confirmed",
+        "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
-        "address": {
-          "value": "〒399-8305 長野県安曇野市穂高牧2200-3",
-          "label": "所在地",
-          "verification": "primary_confirmed",
-          "sources": [
-            "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-          ],
-          "note": ""
-        },
-        "timeline": [
-          {
-            "text": "1990年：穂高ビューホテル竣工。施工会社の施工実績に竣工年として記載。",
-            "type": "construction",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.wave-nakano.co.jp/works/139"
-            ],
-            "eventCode": "construction_completed",
-            "date": "1990",
-            "datePrecision": "year",
-            "endDate": null,
-            "endDatePrecision": null
-          },
-          {
-            "text": "1990年：穂高ビューホテル開業。リコーの2023年インタビュー記事は1989年設立後、翌1990年にオープンしたと記載。正確な月日・初営業日は未確認。",
-            "type": "opening",
-            "verification": "secondary_confirmed",
-            "sources": [
-              "https://www.ricoh.co.jp/magazines/smb/casestudy/004285/"
-            ],
-            "eventCode": "public_opening",
-            "date": "1990",
-            "datePrecision": "year",
-            "endDate": null,
-            "endDatePrecision": null
-          }
-        ],
-        "capacity": [
-          {
-            "text": "ホテル全体の収容人員352名。宴会場・公演会場の定員ではない。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "ホテル全体",
-            "value": 352,
-            "unit": "persons",
-            "capacityType": "maximum_capacity"
-          },
-          {
-            "text": "宴会場「アルプス」全室：着席120名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "アルプス（全室・着席）",
-            "value": 120,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「アルプス」全室：立食160名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "アルプス（全室・立食）",
-            "value": 160,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「アルプス」全室：スクール型2人掛88名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "アルプス（全室・スクール型2人掛）",
-            "value": 88,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「アルプス」全室：スクール型3人掛132名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "アルプス（全室・スクール型3人掛）",
-            "value": 132,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「アルプス」全室：シアター型160名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "アルプス（全室・シアター型）",
-            "value": 160,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「しなの」全室：着席70名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "しなの（全室・着席）",
-            "value": 70,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「常念」全室：着席25名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "常念（全室・着席）",
-            "value": 25,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「常念」全室：立食35名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "常念（全室・立食）",
-            "value": 35,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「常念」全室：スクール型2人掛24名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "常念（全室・スクール型2人掛）",
-            "value": 24,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「常念」全室：スクール型3人掛36名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "常念（全室・スクール型3人掛）",
-            "value": 36,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          },
-          {
-            "text": "宴会場「常念」全室：シアター型50名。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ],
-            "spaceName": "常念（全室・シアター型）",
-            "value": 50,
-            "unit": "persons",
-            "capacityType": "layout_dependent_capacity"
-          }
-        ],
-        "otherFacts": [
-          {
-            "text": "建物：RC造、地上4階・地下1階。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ]
-          },
-          {
-            "text": "客室数：ホテル公式MICE資料は利用可能客室83室（ツイン24、和洋室47、和室12）と記載。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ]
-          },
-          {
-            "text": "客室数：リコーの2023年記事は「実稼働92室」と記載。公式資料の利用可能83室との定義・対象時点の差は未解決のため、数値を統合しない。",
-            "verification": "source_discrepancy",
-            "sources": [
-              "https://www.ricoh.co.jp/magazines/smb/casestudy/004285/",
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ]
-          },
-          {
-            "text": "公式MICE資料には、ほかに梓・有明・穂高・つばくろ等の宴会場・会議会場の記載がある。資料内の表により会場区分・レイアウト別定員の条件が異なるため、条件を伴わない単一定員には集約しない。",
-            "verification": "primary_confirmed",
-            "sources": [
-              "https://www.hotaka-view.co.jp/images/common/MICE.pdf"
-            ]
-          }
-        ],
-        "sourceNote": "長野県第2グループ第3段階反映（2026-12-03）。公式MICE資料に基づく所在地、RC造・地上4階地下1階、利用可能客室83室、ホテル全体収容352名、宴会場の形式別定員を記録。施工会社資料による1990年竣工、リコー記事による1990年開業も別項目で記録。客室83室／92室は資料相違として保持。正確な開業日と現行営業状態は未確認のため、operatingStatusはunknown。宴会場定員は形式別であり、C&Aが使用した会場を特定したものではない。"
+        "address": null,
+        "timeline": [],
+        "capacity": [],
+        "otherFacts": [],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
       }
     },
     {
@@ -30508,16 +29910,54 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：販売元の施設案内および2006年の公演記録で確認。開業時期の運営者資料は未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：地域施設紹介では2004年開業、2006年のイベント投稿に同名・岐阜市日ノ出町の所在地と電話番号。運営者の開業原典未取得のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式告知・主催者案内で2026年1月24日岐阜CLUB-G。開業年・移転歴の運営者原典は未取得。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：販売元所在地、2006年同所在地の公演資料と2026年1月24日Chage公式・主催者案内を照合。正確な開業年・移転歴は別課題。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "operating",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岐阜県岐阜市日ノ出町1-17",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://eplus.jp/sf/venue/5000080"
+          ],
+          "note": "e+会場案内による二次資料確認。施設公式アクセス案内で住所文字列の直接確認はできていない。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "公式サイトにライブ・イベント用途、会場図、2026年末～2027年の公演案内が掲載されている。現行営業は確認できる。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://club-g.jp/",
+              "https://club-g.jp/kaijouzu01.html"
+            ]
+          },
+          {
+            "text": "開業年2004年との記載が二次資料にあるが、運営者沿革・当時の一次資料を確認できていないため確定しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://map.yahoo.co.jp/v3/place/oGJCFEnDd6o"
+            ]
+          },
+          {
+            "text": "収容人数は媒体により約500人・600人等の相違があり、公式定員表を確認できていないため数値を採用しない。",
+            "verification": "conflicting",
+            "sources": [
+              "https://www.livewalker.com/web/detail/2217"
+            ]
+          },
+          {
+            "text": "映画館跡を改装したとの沿革記述は二次資料にとどまり、一次資料未確認。移転履歴も未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.livewalker.com/web/detail/2217"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第1グループ第3段階反映案（2026-12-03）。公式サイトで現行ライブ用途・営業案内を確認。住所はe+二次資料確認。開業年、定員、映画館跡の沿革、移転履歴は確定せず。"
       }
     },
     {
@@ -30536,16 +29976,86 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1967年2月1日開館。岐阜市。設計者の資料でも1967年竣工を確認。旧公会堂とは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "operating",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒500-8812 岐阜県岐阜市美江寺町2丁目6番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.gifu.lg.jp/info/shisetsu/1009631/1009633.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1967年2月1日：岐阜市民会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/036/145/r7_keizaikankyou1_miryoku.pdf#page=23"
+            ],
+            "eventCode": "public_opening",
+            "date": "1967-02-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月1日～2028年3月31日：ネーミングライツ愛称「ぎふしんフォーラム」を使用。正式施設名「岐阜市民会館」と区別する。",
+            "type": "name_change",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.gifu.lg.jp/info/kaikaku/1035576/1022686/1025734.html"
+            ],
+            "eventCode": "renamed",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,501席（車椅子席3席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gifu-civic.info/wp-content/uploads/2025/04/%E5%88%A9%E7%94%A8%E3%81%94%E6%A1%88%E5%86%85%EF%BC%882025.4%EF%BC%89.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1501,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建築延面積：8,265.74㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/036/145/r7_keizaikankyou1_miryoku.pdf#page=23"
+            ]
+          },
+          {
+            "text": "大ホールの階別内訳は資料により1階990席・2階511席、または1階987席・2階514席と相違する。合計1,501席は一致するため内訳は保留。",
+            "verification": "conflicting",
+            "sources": [
+              "https://gifu-civic.info/wp-content/uploads/2025/04/%E5%88%A9%E7%94%A8%E3%81%94%E6%A1%88%E5%86%85%EF%BC%882025.4%EF%BC%89.pdf",
+              "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/036/145/r7_keizaikankyou1_miryoku.pdf#page=23"
+            ]
+          },
+          {
+            "text": "2027年2月2日～3月31日の休止予定が案内されているが、基準日2026-12-03時点では将来予定であり、実施済み休館履歴には計上しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.gifu.lg.jp/info/shisetsu/1009631/1009633.html"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第1グループ第3段階反映案（2026-12-03）。正式名・住所・開館日・愛称期間・大ホール総席数・延床面積を記録。階別席数内訳の資料相違を保持。2027年の休止は将来予定として記録。"
       }
     },
     {
@@ -30564,16 +30074,85 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1982年11月1日開館。高山市民文化会館の小ホール。運営者の概要・設備案内で小ホールを確認。大ホールとは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "operating",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒506-0053 岐阜県高山市昭和町1-188-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.takayama.lg.jp/shisetsu/1004139/1000042/1001700.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1982年11月1日：高山市民文化会館が開館（全国公立文化施設協会掲載。二次資料確認）。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210740.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2007年：小ホールの舞台床面を改修。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takayama-bunka.org/kaikan/goriyou/shiyoryokin/"
+            ],
+            "eventCode": "renovated",
+            "date": "2007",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2010年1月：小ホール客席を全面入替え・改修。改修により客席数が減少。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takayama-bunka.org/kaikan/goriyou/shiyoryokin/"
+            ],
+            "eventCode": "renovated",
+            "date": "2010-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "小ホール：399席（固定席395席＋車椅子席4席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takayama-bunka.org/kaikan/goriyou/shiyoryokin/",
+              "https://www.city.takayama.lg.jp/shisetsu/1004139/1000042/1001700.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 399,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "小ホールの席数であり、大ホールの席数とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takayama-bunka.org/kaikan/goriyou/shiyoryokin/"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第1グループ第3段階反映案（2026-12-03）。小ホールの所在地・席数内訳・改修履歴を公式資料で記録。開館日は全国公立文化施設協会掲載の二次資料確認。"
       }
     },
     {
@@ -30593,16 +30172,106 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1995年9月1日開館。岐阜市。メインホール（さらさ～ら）を備える施設。ホール未指定の公演は特定せず、既存の施設単位集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "operating",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒502-0817 岐阜県岐阜市長良福光2695-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.g-ncc.jp/facilities/"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1995年9月1日：長良川国際会議場が開館（全国公立文化施設協会掲載。二次資料確認）。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210752.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2024年12月2日～2026年3月31日：改修工事に伴い休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.g-ncc.jp/%E9%95%B7%E8%89%AF%E5%B7%9D%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%A0%B4-%E5%86%8D%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E5%86%85%E8%A6%A7%E4%BC%9A/"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2024-12-02",
+            "datePrecision": "day",
+            "endDate": "2026-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "2026年4月：工事後に再オープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.g-ncc.jp/%E9%95%B7%E8%89%AF%E5%B7%9D%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%A0%B4-%E5%86%8D%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E5%86%85%E8%A6%A7%E4%BC%9A/"
+            ],
+            "eventCode": "reopened",
+            "date": "2026-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホール（さらさ～ら）：通常使用1,652席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.g-ncc.jp/facilities/main-hall/"
+            ],
+            "spaceName": "メインホール",
+            "value": 1652,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "メインホール（さらさ～ら）：最大収容1,897人（可動床等を使用した最大構成）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.g-ncc.jp/facilities/main-hall/"
+            ],
+            "spaceName": "メインホール",
+            "value": 1897,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "中ホール：1,258席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.g-ncc.jp/facilities/"
+            ],
+            "spaceName": "中ホール",
+            "value": 1258,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "過去資料に1,929席との数値があるが、対象時点・座席構成を特定できず、現行公式値とも一致しないため採用しない。",
+            "verification": "conflicting",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210752.html"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第1グループ第3段階反映案（2026-12-03）。所在地・現行ホール別定員・工事休館・2026年4月再開館を公式資料で記録。開館日は公文協掲載の二次資料確認。通常席数・最大人数・中ホール席数は別項目。"
       }
     },
     {
@@ -30620,16 +30289,129 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1982年4月25日開館。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "operating",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒509-5122 岐阜県土岐市土岐津町土岐口2121-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.toki.lg.jp/kanko/bunkazai/1006472/1004528.html",
+            "https://www.city.toki.lg.jp/shisei/shisetsu/1005014/1004649.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1982年：土岐市文化プラザの建物を建設。市公式個別施設計画による（開館日とは区別）。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/004/199/kobetusisetu2024.pdf#page=40"
+            ],
+            "eventCode": "constructed",
+            "date": "1982",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1982年4月25日：土岐市文化プラザ開館（全国公立文化施設協会掲載。二次資料確認）。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210741.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-04-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2019年度：天井耐震化実施設計・長寿命化調査。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/004/199/kobetusisetu2024.pdf#page=40"
+            ],
+            "eventCode": "renovation_planned",
+            "date": "2019",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2020～2021年度：サンホール・ホワイエ天井耐震化工事。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/004/199/kobetusisetu2024.pdf#page=40"
+            ],
+            "eventCode": "renovated",
+            "date": "2020",
+            "datePrecision": "year",
+            "endDate": "2021",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "2023～2025年度：文化プラザ空調設備改修工事（1～3期）。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/004/199/kobetusisetu2024.pdf#page=40"
+            ],
+            "eventCode": "renovated",
+            "date": "2023",
+            "datePrecision": "year",
+            "endDate": "2025",
+            "endDatePrecision": "year"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "サンホール：1,506席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210741.html"
+            ],
+            "spaceName": "サンホール",
+            "value": 1506,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "ルナホール：300席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0210741.html"
+            ],
+            "spaceName": "ルナホール",
+            "value": 300,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建物概要：鉄筋コンクリート造・地上5階。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/004/199/kobetusisetu2024.pdf#page=40"
+            ]
+          },
+          {
+            "text": "サンホールの固定席・可動席等の詳細内訳は二次資料に記載があるが、公式座席表原本の確認が不足しているため保留。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jfm.or.jp/musician/9554b9fa1b888465a53131dd905f778d5f4ee8bc.pdf#page=37"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第2グループ第3段階反映案（2026-12-03）。所在地・建物構造・建設年・改修履歴を市公式資料で記録。開館日とホール別席数は公文協の二次資料確認。建設年と開館日を区別し、サンホール席数内訳は保留。"
       }
     },
     {
@@ -30650,16 +30432,103 @@
       "verification": "provisional-location",
       "note": "旧南濃町を現在の海津市に分類。施設の詳細は未照合。 ／ 施設資料照合（2026-11-28）：旧町名での舞台施設一覧と現在の海津市文化会館の施設一覧に同じ所在地・電話番号。海津市公式は2025年3月末の支所移転に伴う施設利用停止を案内。開館日は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：海津市個別施設計画本文には文化会館1979年3月建築、旧称福祉会館の別棟1980年3月建築と記載。原ページ画像取得失敗につき開館日・旧町時代の同一性は確定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "岐阜県海津市南濃町駒野奥条入会地99-1",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.jassc.com/mt/hole/hole_06.html",
+            "https://core.jaled.or.jp/html/library/hall.php?pref=21"
+          ],
+          "note": "所在地候補。現行市公式アクセス案内で直接確認できていない。"
+        },
+        "timeline": [
+          {
+            "text": "1978年：海津市公式の公共施設見直し資料に「文化会館」完成と記載。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000002/2268/R4zissekihoukoku.pdf#page=35"
+            ],
+            "eventCode": "constructed",
+            "date": "1978",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1979年3月：「文化会館」建築と海津市公式個別施設計画に記載。1978年完成との資料相違を保持し、同一の定義・対象かは未解決。",
+            "type": "construction",
+            "verification": "conflicting",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000002/2161/2.syakaikyouikukei.pdf#page=4"
+            ],
+            "eventCode": "constructed",
+            "date": "1979-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2012年：市内の機能重複を理由にホール機能を廃止。建物全体の閉鎖・解体を意味しない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000002/2268/R4zissekihoukoku.pdf#page=35",
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000002/2268/zaiseisaiseipuroguramu.pdf#page=9"
+            ],
+            "eventCode": "function_discontinued",
+            "date": "2012",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年3月末：施設老朽化に伴う利用停止。城山支所は2025年3月31日から南濃総合福祉会館「ゆとりの森」へ移転。建物解体の実施は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/kurashi/0000003642.html",
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000003/3143/gyoukakupuran.pdf#page=24"
+            ],
+            "eventCode": "usage_suspended",
+            "date": "2025-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧町時代の「南濃町文化会館」と現行資料の「海津市文化会館」は、同じ所在地・電話番号を示す資料があるが、施設台帳上の同一性・正式な名称変更を直接証明する一次資料は不足。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jassc.com/mt/hole/hole_06.html",
+              "https://www.city.kaizu.lg.jp/kurashi/0000003642.html"
+            ]
+          },
+          {
+            "text": "2009年市議会資料で舞台機構の老朽化・修繕費が議論されている。審議・見積りの記録であり、修繕実施の証拠ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/753/H21_teirei3_1go.pdf#page=24"
+            ]
+          },
+          {
+            "text": "2025年3月末の利用停止後の建物現況、解体実施、跡地利用の実績は未確認。市資料の解体後活用は計画・検討記載。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000003/3143/gyoukakupuran.pdf#page=24"
+            ]
+          }
+        ],
+        "sourceNote": "岐阜県第2グループ第3段階反映案（2026-12-03）。2012年ホール機能廃止と2025年3月末利用停止を別履歴として記録。1978年完成／1979年3月建築の資料相違、旧町名と現名称の同一性、開館日、現況・解体実績は未解決。所在地は二次資料候補。"
       }
     },
     {
