@@ -32391,16 +32391,76 @@
       "verification": "confirmed",
       "note": "会場公式で所在地確認。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市港区金川町3番5号",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://portbase.co.jp/facility/",
+            "https://portbase.co.jp/schedule/20250320/",
+            "https://www.e-comtec.co.jp/information/908/",
+            "https://portbase.co.jp/wp-content/uploads/2026/03/ccpb_kyakusekizu_standing.pdf",
+            "https://www.kotobuki-seating.co.jp/projects/list/detail.html?pdid1=01382"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2025-03-20営業開始",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://portbase.co.jp/facility/",
+              "https://portbase.co.jp/schedule/20250320/",
+              "https://www.e-comtec.co.jp/information/908/",
+              "https://portbase.co.jp/wp-content/uploads/2026/03/ccpb_kyakusekizu_standing.pdf",
+              "https://www.kotobuki-seating.co.jp/projects/list/detail.html?pdid1=01382"
+            ]
+          },
+          {
+            "text": "2025-03-20こけら落とし（留保：初回公演として別事象）",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://portbase.co.jp/facility/",
+              "https://portbase.co.jp/schedule/20250320/",
+              "https://www.e-comtec.co.jp/information/908/",
+              "https://portbase.co.jp/wp-content/uploads/2026/03/ccpb_kyakusekizu_standing.pdf",
+              "https://www.kotobuki-seating.co.jp/projects/list/detail.html?pdid1=01382"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "2,286名／1,112名（留保：公式客席図2,244名、施工実績1,070席）",
+            "verification": "conflict",
+            "sources": [
+              "https://portbase.co.jp/facility/",
+              "https://portbase.co.jp/schedule/20250320/",
+              "https://www.e-comtec.co.jp/information/908/",
+              "https://portbase.co.jp/wp-content/uploads/2026/03/ccpb_kyakusekizu_standing.pdf",
+              "https://www.kotobuki-seating.co.jp/projects/list/detail.html?pdid1=01382"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://portbase.co.jp/facility/",
+              "https://portbase.co.jp/schedule/20250320/",
+              "https://www.e-comtec.co.jp/information/908/",
+              "https://portbase.co.jp/wp-content/uploads/2026/03/ccpb_kyakusekizu_standing.pdf",
+              "https://www.kotobuki-seating.co.jp/projects/list/detail.html?pdid1=01382"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32421,16 +32481,39 @@
       "verification": "provisional-location",
       "note": "【従前の備考】2005年長久手町のEXPOドーム。現在の長久手市に暫定分類。 ／ 施設資料照合（2026-11-28）：施工会社等の資料で2005年愛・地球博のEXPOドームを確認。施設固有の開閉場日、登録公演との照合は未実施。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式2005年年譜は愛・地球博の短編映画出展を記載。2007年の報道に2005年9月10日のEXPOドーム公演の記載あり。施設固有の公式開閉場資料未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "sports_venue",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unverified",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "万博全体会期2005-03-25〜09-25（留保：施設固有の開閉場日にしない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www2.taiyokogyo.co.jp/expo/05nagoya.html",
+              "https://www.env.go.jp/press/files/jp/1408.html",
+              "https://www.obayashi.co.jp/chronicle/works/43100.html",
+              "https://www.nomurakougei.co.jp/expo/exposition/detail?e_code=406"
+            ]
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www2.taiyokogyo.co.jp/expo/05nagoya.html",
+              "https://www.env.go.jp/press/files/jp/1408.html",
+              "https://www.obayashi.co.jp/chronicle/works/43100.html",
+              "https://www.nomurakougei.co.jp/expo/exposition/detail?e_code=406"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32448,16 +32531,81 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：2025年7月13日グランドオープン。旧愛知県体育館とは別施設。対象2件は開催予定であり開催済みとはしない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "sports_venue",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市北区名城一丁目2番22号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+            "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+            "https://aichi-sc.jp/facility/igarena/",
+            "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2025-05-31〜06-01オープニングDAYs",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+              "https://aichi-sc.jp/facility/igarena/",
+              "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+            ]
+          },
+          {
+            "text": "2025-07-13グランドオープン",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+              "https://aichi-sc.jp/facility/igarena/",
+              "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "最大17,000人（立見含む）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+              "https://aichi-sc.jp/facility/igarena/",
+              "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+            ]
+          },
+          {
+            "text": "メイン・サブアリーナ別席数（留保：最大収容と単純合算しない）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+              "https://aichi-sc.jp/facility/igarena/",
+              "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/kokusai-arena.html",
+              "https://www.pref.aichi.jp/soshiki/kokusai-arena/jigyo.html",
+              "https://aichi-sc.jp/facility/igarena/",
+              "https://www.ig-arena.jp/uploads/2025/07/250701_riyouannai.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32477,16 +32625,70 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2005年3月11日開業。名古屋市中村区。英字・日本語の表記差として集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市中村区平池町4-60-7",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.sme.co.jp/pressrelease/news/detail/NEWS000317.html",
+            "https://www.zepp.co.jp/zepp-nagoya-20th-anniversary/",
+            "https://www.zepp.co.jp/hall/nagoya/",
+            "https://www.sony.com/en/SonyInfo/IR/library/presen/irday/pdf/2013/20131126_E.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2005-03-11開業",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sme.co.jp/pressrelease/news/detail/NEWS000317.html",
+              "https://www.zepp.co.jp/zepp-nagoya-20th-anniversary/",
+              "https://www.zepp.co.jp/hall/nagoya/",
+              "https://www.sony.com/en/SonyInfo/IR/library/presen/irday/pdf/2013/20131126_E.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "開業時1,792／741（留保：2005年公式発表）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sme.co.jp/pressrelease/news/detail/NEWS000317.html",
+              "https://www.zepp.co.jp/zepp-nagoya-20th-anniversary/",
+              "https://www.zepp.co.jp/hall/nagoya/",
+              "https://www.sony.com/en/SonyInfo/IR/library/presen/irday/pdf/2013/20131126_E.pdf"
+            ]
+          },
+          {
+            "text": "現行1,864／741（留保：現行Zepp公式）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sme.co.jp/pressrelease/news/detail/NEWS000317.html",
+              "https://www.zepp.co.jp/zepp-nagoya-20th-anniversary/",
+              "https://www.zepp.co.jp/hall/nagoya/",
+              "https://www.sony.com/en/SonyInfo/IR/library/presen/irday/pdf/2013/20131126_E.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sme.co.jp/pressrelease/news/detail/NEWS000317.html",
+              "https://www.zepp.co.jp/zepp-nagoya-20th-anniversary/",
+              "https://www.zepp.co.jp/hall/nagoya/",
+              "https://www.sony.com/en/SonyInfo/IR/library/presen/irday/pdf/2013/20131126_E.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32503,16 +32705,88 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1996年12月1日開館。名古屋市青少年文化センターのホール（愛称アートピア・ホール）。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市中区栄三丁目18番1号、ナディアパーク内",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.bunka758.or.jp/facility/seishonen/",
+            "https://www.zenkoubun.jp/search/hall_0230807.html",
+            "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+            "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+            "https://www.bunka758.or.jp/facility/seishonen/document/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1996-12-01施設開館（留保：ホール単独日付ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.bunka758.or.jp/facility/seishonen/",
+              "https://www.zenkoubun.jp/search/hall_0230807.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+              "https://www.bunka758.or.jp/facility/seishonen/document/"
+            ]
+          },
+          {
+            "text": "2026-10全館利用休止、11-2027-01ホール利用休止（留保：対象施設・期間を分離）",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka758.or.jp/facility/seishonen/",
+              "https://www.zenkoubun.jp/search/hall_0230807.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+              "https://www.bunka758.or.jp/facility/seishonen/document/"
+            ]
+          },
+          {
+            "text": "2027-10-01〜2028-02-29全館休館予定（留保：予定）",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka758.or.jp/facility/seishonen/",
+              "https://www.zenkoubun.jp/search/hall_0230807.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+              "https://www.bunka758.or.jp/facility/seishonen/document/"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "724席（1階508・2階216）、車椅子席4（留保：算入関係未確認）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bunka758.or.jp/facility/seishonen/",
+              "https://www.zenkoubun.jp/search/hall_0230807.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+              "https://www.bunka758.or.jp/facility/seishonen/document/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.bunka758.or.jp/facility/seishonen/",
+              "https://www.zenkoubun.jp/search/hall_0230807.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/81091.html",
+              "https://www.bunka758.or.jp/news/seishonen/detail/910102.html",
+              "https://www.bunka758.or.jp/facility/seishonen/document/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32531,16 +32805,119 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：旧ホテルは1969年10月5日開業、2018年2月1日ホテルナゴヤキャッスルに改称（運営者発表）、2020年9月30日営業終了と当時報道。ウェスティン名の開始時期は資料に相違があり、建物の営業期間のみ検査。宴会場未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "demolished",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市西区樋の口町3番19号",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+            "https://www.castle.co.jp/pdf/20200610.pdf",
+            "https://www.castle.co.jp/pdf/20200923.pdf",
+            "https://www.espacionagoya.com/concept/",
+            "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+            "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1969-10-05開業",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          },
+          {
+            "text": "2000年ウェスティン名称使用開始（留保：月日未確定）",
+            "type": "other",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          },
+          {
+            "text": "2018-02-01ホテルナゴヤキャッスルへ改称",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          },
+          {
+            "text": "2020-09-30営業終了、10-01建替え休館",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          },
+          {
+            "text": "2021年1月時点で解体開始、2022-10-06時点で解体完了報道（留保：正確な工事日不明）",
+            "type": "other",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "エスパシオ ナゴヤキャッスル（2025-10-01開業）（留保：別施設・別ID）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.castle.co.jp/pdf/20170518_castle.pdf",
+              "https://www.castle.co.jp/pdf/20200610.pdf",
+              "https://www.castle.co.jp/pdf/20200923.pdf",
+              "https://www.espacionagoya.com/concept/",
+              "https://yume-sakae.com/2021/01/08/ついに建物の解体開始-「ナゴヤキャッスル」建替え/",
+              "https://yume-sakae.com/2022/10/06/基礎工事は終盤-「仮称エスパシオナゴヤキャッスル」新築工事/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32560,16 +32937,56 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：名古屋市中区新栄のDIAMOND HALL。2014年9月23日公演についてChage公式スタッフ記事で名古屋ダイアモンドホールの表記を確認。開業年・旧名の厳密な変遷は未確定のため記載しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市中区新栄2-1-9 雲竜フレックスビル西館5階",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://diamond.sflag.co.jp/rental/",
+            "https://diamond.sflag.co.jp/access/",
+            "https://www.livewalker.com/web/detail/2466"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "反映なし（留保：1992年・旧称・2014年・2015年の情報は二次資料のみ）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://diamond.sflag.co.jp/rental/",
+              "https://diamond.sflag.co.jp/access/",
+              "https://www.livewalker.com/web/detail/2466"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "1,000人収容可能（留保：現行公式の表示値。形式別定員ではない）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://diamond.sflag.co.jp/rental/",
+              "https://diamond.sflag.co.jp/access/",
+              "https://www.livewalker.com/web/detail/2466"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://diamond.sflag.co.jp/rental/",
+              "https://diamond.sflag.co.jp/access/",
+              "https://www.livewalker.com/web/detail/2466"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32588,16 +33005,76 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1989年6月17日開業。名古屋市千種区今池。運営者資料でボトムライン名古屋・ボトムライン表記を確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "名古屋市千種区今池4丁目7番11号",
+          "label": "候補所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.bottomline.co.jp/about/",
+            "https://bottomline.co.jp/hall/spec/",
+            "https://www.bottomline.co.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1989-06-17開店",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bottomline.co.jp/about/",
+              "https://bottomline.co.jp/hall/spec/",
+              "https://www.bottomline.co.jp/"
+            ]
+          },
+          {
+            "text": "1998-03店内リニューアル・キャパ増設",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bottomline.co.jp/about/",
+              "https://bottomline.co.jp/hall/spec/",
+              "https://www.bottomline.co.jp/"
+            ]
+          },
+          {
+            "text": "2017-10館内PAシステム更新（留保：音響設備更新）",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bottomline.co.jp/about/",
+              "https://bottomline.co.jp/hall/spec/",
+              "https://www.bottomline.co.jp/"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "テーブル約130／イス約230／立見約750／バルコニー約45（留保：利用形態別・非加算）",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bottomline.co.jp/about/",
+              "https://bottomline.co.jp/hall/spec/",
+              "https://www.bottomline.co.jp/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.bottomline.co.jp/about/",
+              "https://bottomline.co.jp/hall/spec/",
+              "https://www.bottomline.co.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32614,16 +33091,80 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：2023年4月開館、同年7月グランドオープン。名古屋市中区葵。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区葵三丁目21番19号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://meniconart.or.jp/aoi/floorguide/",
+            "https://meniconart.or.jp/aoi/rental/",
+            "https://meniconart.or.jp/aoi/about/",
+            "https://meniconart.or.jp/aoi/access/",
+            "https://meniconart.or.jp/aoi_info/メニコン-シアターaoi年末年始のお知らせ/",
+            "https://www.menicon.co.jp/company/news/vol1024.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2023年4月開館／2023年7月グランドオープン（留保：4月6日はビルのオープン日）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://meniconart.or.jp/aoi/floorguide/",
+              "https://meniconart.or.jp/aoi/rental/",
+              "https://meniconart.or.jp/aoi/about/",
+              "https://meniconart.or.jp/aoi/access/",
+              "https://meniconart.or.jp/aoi_info/メニコン-シアターaoi年末年始のお知らせ/",
+              "https://www.menicon.co.jp/company/news/vol1024.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "301席、車椅子スペース2、多目的室4（留保：算入関係不明）",
+            "verification": "unverified",
+            "sources": [
+              "https://meniconart.or.jp/aoi/floorguide/",
+              "https://meniconart.or.jp/aoi/rental/",
+              "https://meniconart.or.jp/aoi/about/",
+              "https://meniconart.or.jp/aoi/access/",
+              "https://meniconart.or.jp/aoi_info/メニコン-シアターaoi年末年始のお知らせ/",
+              "https://www.menicon.co.jp/company/news/vol1024.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "117席取り外し可能（留保：固定席数等への読み替え不可）",
+            "verification": "unverified",
+            "sources": [
+              "https://meniconart.or.jp/aoi/floorguide/",
+              "https://meniconart.or.jp/aoi/rental/",
+              "https://meniconart.or.jp/aoi/about/",
+              "https://meniconart.or.jp/aoi/access/",
+              "https://meniconart.or.jp/aoi_info/メニコン-シアターaoi年末年始のお知らせ/",
+              "https://www.menicon.co.jp/company/news/vol1024.html"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://meniconart.or.jp/aoi/floorguide/",
+              "https://meniconart.or.jp/aoi/rental/",
+              "https://meniconart.or.jp/aoi/about/",
+              "https://meniconart.or.jp/aoi/access/",
+              "https://meniconart.or.jp/aoi_info/メニコン-シアターaoi年末年始のお知らせ/",
+              "https://www.menicon.co.jp/company/news/vol1024.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32642,16 +33183,65 @@
       "verification": "confirmed",
       "note": "【従前の備考】公園所在地。具体的な会場区画は未確認。 ／ 施設資料照合（2026-11-28）：県・管理者公式で2006年7月15日第1期開園を確認。2005年万博会場および旧愛知青少年公園とは区別。個別区画の供用開始日は別途確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "park",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "長久手市茨ケ廻間乙1533-1",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.aichi-koen.com/moricoro/20th/history/",
+            "https://www.aichi-koen.com/moricoro/riyouannai/tokuchou/",
+            "https://www.pref.aichi.jp/uploaded/attachment/39735.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2006-07-15第1期、2007-03-25第2期、2007-10-01追加、2008年4・5月追加開園（留保：個別区画の供用日は別記）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.aichi-koen.com/moricoro/20th/history/",
+              "https://www.aichi-koen.com/moricoro/riyouannai/tokuchou/",
+              "https://www.pref.aichi.jp/uploaded/attachment/39735.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし（留保：公園全体の定員を設定しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.aichi-koen.com/moricoro/20th/history/",
+              "https://www.aichi-koen.com/moricoro/riyouannai/tokuchou/",
+              "https://www.pref.aichi.jp/uploaded/attachment/39735.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "未確定（留保：園内区画を推定しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.aichi-koen.com/moricoro/20th/history/",
+              "https://www.aichi-koen.com/moricoro/riyouannai/tokuchou/",
+              "https://www.pref.aichi.jp/uploaded/attachment/39735.pdf"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.aichi-koen.com/moricoro/20th/history/",
+              "https://www.aichi-koen.com/moricoro/riyouannai/tokuchou/",
+              "https://www.pref.aichi.jp/uploaded/attachment/39735.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32670,16 +33260,76 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：候補は愛知県勤労会館（名古屋市昭和区）。建築資料では1970年3月まで施工、二次資料では2010年3月閉館。開館日および登録名との同一性は追加確認待ち。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：建築空間デジタルアーカイブスに1970年3月竣工、辞典に2010年3月閉館の記載。登録名との当時の同一性・開館日未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "昭和区鶴舞一丁目2番32号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+            "https://www.daas.jp/architectural/aid-3518",
+            "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1970-06-01開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+              "https://www.daas.jp/architectural/aid-3518",
+              "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+            ]
+          },
+          {
+            "text": "2010-03-31閉館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+              "https://www.daas.jp/architectural/aid-3518",
+              "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+            ]
+          },
+          {
+            "text": "2013年度取壊し工事（留保：正確な工事日不明）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+              "https://www.daas.jp/architectural/aid-3518",
+              "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "講堂1,488席（留保：最大座席数表記）",
+            "verification": "unverified",
+            "sources": [
+              "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+              "https://www.daas.jp/architectural/aid-3518",
+              "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://happylibus.com/doc/857538/文化施設のあり方にかかる提言",
+              "https://www.daas.jp/architectural/aid-3518",
+              "https://www.pref.aichi.jp/uploaded/attachment/362669.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32697,16 +33347,76 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1992年10月30日開館。コンサートホールは大・小ホールと別区分。2016年度から段階的改修。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "東区東桜一丁目13番2号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www-stage.aac.pref.aichi.jp/facility/concert.html",
+            "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+            "https://www.aac.pref.aichi.jp/rent/item/c022.pdf",
+            "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html",
+            "https://www.zenkoubun.jp/search/hall_0230759.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1992-10-30センター・劇場開館（留保：ホール単独の初回公演日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/concert.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/item/c022.pdf",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html",
+              "https://www.zenkoubun.jp/search/hall_0230759.html"
+            ]
+          },
+          {
+            "text": "2017-08-01〜2018-11-25コンサートホール休館（留保：他ホールの休館期間と分離）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/concert.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/item/c022.pdf",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html",
+              "https://www.zenkoubun.jp/search/hall_0230759.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "1,800席（固定1,796・車椅子4）",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/concert.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/item/c022.pdf",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html",
+              "https://www.zenkoubun.jp/search/hall_0230759.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/concert.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/item/c022.pdf",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html",
+              "https://www.zenkoubun.jp/search/hall_0230759.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32724,16 +33434,66 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1992年10月30日開館。小ホールは大ホール・コンサートホールと別区分。2016年度から段階的改修。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市東区東桜一丁目13番2号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www-stage.aac.pref.aichi.jp/facility/mini.html",
+            "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+            "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1992年10月センター開館（留保：小ホール単独の初回公演日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/mini.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          },
+          {
+            "text": "2016-11-01～2017-10-13改修休館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/mini.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "標準282席・最大330席（留保：282席の構成も保持）",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/mini.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/mini.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32751,16 +33511,81 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1992年10月30日開館の愛知芸術文化センター愛知県芸術劇場内の大ホール。名古屋市東区。コンサートホール・小ホールとは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市東区東桜一丁目13番2号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+            "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+            "https://www.aac.pref.aichi.jp/rent/000037.html",
+            "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1992年10月センター開館（留保：大ホール単独の初回公演日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/000037.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          },
+          {
+            "text": "2018-04-01～2019-04-22改修休館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/000037.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大規模2,480席・中規模1,880席（留保：利用条件別）",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/000037.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "オーケストラピット使用時176席減",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/000037.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www-stage.aac.pref.aichi.jp/facility/main.html",
+              "https://www.aac.pref.aichi.jp/rent/theater/facility.html",
+              "https://www.aac.pref.aichi.jp/rent/000037.html",
+              "https://www.pref.aichi.jp/soshiki/bunka/bunka20220325.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32778,16 +33603,115 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1964年10月開場。2025年6月一般利用終了後も用途を限定して利用継続。2026年12月まで大会練習等に活用との県発表。一般利用終了と閉館を区別し、最終閉館日は未確定。IGアリーナとは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "sports_venue",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区二の丸1番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+            "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+            "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+            "https://www.aichi-kentai.com/ari-na.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1964年10月開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          },
+          {
+            "text": "2025年6月一般利用終了",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          },
+          {
+            "text": "2025年7月～2026年3月限定利用",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          },
+          {
+            "text": "2026年4月～12月大会練習会場等",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          },
+          {
+            "text": "2026年12月閉館予定（留保：日付未確定）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          },
+          {
+            "text": "2027年1月取壊し工事予定（留保：予定であり着工実績ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "第1競技場7,407人（留保：体育館全体の定員ではない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
+              "https://www.pref.aichi.jp/press-release/aichikentaiikukan.html",
+              "https://www.pref.aichi.jp/soshiki/kyougi-shisetsu/shisetsukyuushikikann.html",
+              "https://www.aichi-kentai.com/ari-na.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32804,16 +33728,82 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1974年5月1日開館。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "一宮市朝日2丁目5番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+            "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+            "https://www.zenkoubun.jp/search/hall_0230769.html",
+            "https://ichinomiya-hall.jp/ichinomiya/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1974-05-01開館（留保：竣工日1974-03-31とは区別）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+              "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+              "https://www.zenkoubun.jp/search/hall_0230769.html",
+              "https://ichinomiya-hall.jp/ichinomiya/"
+            ]
+          },
+          {
+            "text": "2025-04-01～2026-08-31改修休館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+              "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+              "https://www.zenkoubun.jp/search/hall_0230769.html",
+              "https://ichinomiya-hall.jp/ichinomiya/"
+            ]
+          },
+          {
+            "text": "2026-09-01リニューアルオープン（留保：実施済み）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+              "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+              "https://www.zenkoubun.jp/search/hall_0230769.html",
+              "https://ichinomiya-hall.jp/ichinomiya/"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "1階固定1,039・車椅子スペース注記・2階固定502（留保：総席数の単純合算を避ける）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+              "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+              "https://www.zenkoubun.jp/search/hall_0230769.html",
+              "https://ichinomiya-hall.jp/ichinomiya/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/shiteikanri/1044202/1076055.html",
+              "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/066/937/bosyuuyoukou.pdf",
+              "https://www.zenkoubun.jp/search/hall_0230769.html",
+              "https://ichinomiya-hall.jp/ichinomiya/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32832,16 +33822,85 @@
       "verification": "confirmed",
       "note": "【従前の備考】施設単位の暫定集計。大ホール明記の原記録は維持。 ／ 施設資料照合（2026-11-28）：2010年4月開館。旧刈谷市民会館の愛称アイリスを継承した別施設。ホール未指定記録と大ホール指定記録の既存集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "other",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "刈谷市若松町2丁目104番地",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.kariya-bunka.jp/about/outline/",
+            "https://www.kariya-bunka.jp/about/hall/",
+            "https://www.kariya-bunka.jp/about/hall_small/",
+            "https://www.kariya-bunka.jp/src/pdf/dl_hall_seat.pdf",
+            "https://www.kariya-bunka.jp/src/2025/03/dl_hall-s01_seat.pdf",
+            "https://www.zenkoubun.jp/search/hall_0232393.html",
+            "https://www.city.kariya.lg.jp/shisetsu/bunka/shimin_hall/1005397.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2010-04-03開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kariya-bunka.jp/about/outline/",
+              "https://www.kariya-bunka.jp/about/hall/",
+              "https://www.kariya-bunka.jp/about/hall_small/",
+              "https://www.kariya-bunka.jp/src/pdf/dl_hall_seat.pdf",
+              "https://www.kariya-bunka.jp/src/2025/03/dl_hall-s01_seat.pdf",
+              "https://www.zenkoubun.jp/search/hall_0232393.html",
+              "https://www.city.kariya.lg.jp/shisetsu/bunka/shimin_hall/1005397.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,541席・小ホール282席（留保：大ホール内訳の表示差に注意）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kariya-bunka.jp/about/outline/",
+              "https://www.kariya-bunka.jp/about/hall/",
+              "https://www.kariya-bunka.jp/about/hall_small/",
+              "https://www.kariya-bunka.jp/src/pdf/dl_hall_seat.pdf",
+              "https://www.kariya-bunka.jp/src/2025/03/dl_hall-s01_seat.pdf",
+              "https://www.zenkoubun.jp/search/hall_0232393.html",
+              "https://www.city.kariya.lg.jp/shisetsu/bunka/shimin_hall/1005397.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧刈谷市民会館の「アイリス」愛称継承（留保：建物・施設同一性とは別）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kariya-bunka.jp/about/outline/",
+              "https://www.kariya-bunka.jp/about/hall/",
+              "https://www.kariya-bunka.jp/about/hall_small/",
+              "https://www.kariya-bunka.jp/src/pdf/dl_hall_seat.pdf",
+              "https://www.kariya-bunka.jp/src/2025/03/dl_hall-s01_seat.pdf",
+              "https://www.zenkoubun.jp/search/hall_0232393.html",
+              "https://www.city.kariya.lg.jp/shisetsu/bunka/shimin_hall/1005397.html"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kariya-bunka.jp/about/outline/",
+              "https://www.kariya-bunka.jp/about/hall/",
+              "https://www.kariya-bunka.jp/about/hall_small/",
+              "https://www.kariya-bunka.jp/src/pdf/dl_hall_seat.pdf",
+              "https://www.kariya-bunka.jp/src/2025/03/dl_hall-s01_seat.pdf",
+              "https://www.zenkoubun.jp/search/hall_0232393.html",
+              "https://www.city.kariya.lg.jp/shisetsu/bunka/shimin_hall/1005397.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32860,25 +33919,92 @@
       "verification": "confirmed",
       "note": "1963年大府市に開学。1980年学園祭の具体的校地は未確認。 ／ 施設資料照合（2026-11-28）：大学公式および同窓会公式で1963年大府市に中京女子大学開設、2010年至学館大学へ改称を確認。学内公演会場の特定は未了。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：タレントの2010年回顧記事に1980年学園祭アーティスト一覧として中京女子への出演の記述。学内会場の直接資料ではないため暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：大学・同窓会公式の1963年大府市開設と1980年登録公演を照合。大学の校地単位であり、建物は未特定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "educational_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "大府市横根町名高山55",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.sgk.ac.jp/about/history/",
+            "https://www.sgk.ac.jp/dousoukai/about/history.html",
+            "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+            "https://www.sgk.ac.jp/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1963年中京女子大学開設",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sgk.ac.jp/about/history/",
+              "https://www.sgk.ac.jp/dousoukai/about/history.html",
+              "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+              "https://www.sgk.ac.jp/access/"
+            ]
+          },
+          {
+            "text": "2010-04-01至学館大学へ改称・共学化",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sgk.ac.jp/about/history/",
+              "https://www.sgk.ac.jp/dousoukai/about/history.html",
+              "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+              "https://www.sgk.ac.jp/access/"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sgk.ac.jp/about/history/",
+              "https://www.sgk.ac.jp/dousoukai/about/history.html",
+              "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+              "https://www.sgk.ac.jp/access/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "未確定（留保：1980年公演の建物を特定しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sgk.ac.jp/about/history/",
+              "https://www.sgk.ac.jp/dousoukai/about/history.html",
+              "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+              "https://www.sgk.ac.jp/access/"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.sgk.ac.jp/about/history/",
+              "https://www.sgk.ac.jp/dousoukai/about/history.html",
+              "https://www.mext.go.jp/a_menu/koutou/ninka/henkou/1294035.htm",
+              "https://www.sgk.ac.jp/access/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
       "id": "jp-chubu-101",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "中京大学文化市民会館プルニエホール",
+      "name": "Niterra日本特殊陶業市民会館 ビレッジホール",
       "aliases": [
-        "中京大学文化市民会館プルニエホール"
+        "中京大学文化市民会館プルニエホール",
+        "プルニエホール",
+        "名古屋市民会館 中ホール"
       ],
       "sources": [
         "https://www.sundayfolk.com/info/sundy/105/"
@@ -32886,16 +34012,119 @@
       "verification": "confirmed",
       "note": "名古屋市民会館 中ホール（現ビレッジホール）。大ホールやホール不明とは別集計。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区金山一丁目5番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+            "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+            "https://www.niterragroup.com/news/upload/20120409.pdf",
+            "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+            "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+            "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1972-10-01開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          },
+          {
+            "text": "2007-07-01～2012-06-30プルニエホール愛称",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          },
+          {
+            "text": "2012-07-01ビレッジホールへ変更",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          },
+          {
+            "text": "2028年3月末閉館予定（留保：会館全体の予定）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行ビレッジホール1,146席、車椅子席込み1,149席（留保：旧愛称時代の席数ではない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Niterra日本特殊陶業市民会館 ビレッジホール（留保：代表名称を現行名にする）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          },
+          {
+            "text": "Stage 3判断：ユーザー承認済みの現行代表名称候補。旧称はaliasesに保持。マスター反映は全候補承認後。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku.pdf",
+              "https://www.n-jcp.jp/wp-content/uploads/2011/01/20110127-142033-4d41011571390.pdf",
+              "https://www.niterragroup.com/news/upload/20120409.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/v-seatingchart.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32912,16 +34141,87 @@
       "verification": "confirmed",
       "note": "旧三好町を現在のみよし市に分類。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "educational_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "みよし市福谷町西ノ洞21番地233",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+            "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+            "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+            "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+            "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1995年三好校地取得・大学開設",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+              "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+              "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+            ]
+          },
+          {
+            "text": "1994年12月大学設置認可（留保：開学年と区別）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+              "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+              "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし",
+            "verification": "unverified",
+            "sources": [
+              "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+              "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+              "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "未確定（留保：現在の施設配置を遡及しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+              "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+              "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://houjin.tokaigakuen-u.ac.jp/guide/index.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/facilities/miyoshi_campus/",
+              "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+              "https://up-j.shigaku.go.jp/school/category08/00000000456401000.html",
+              "https://www.tokaigakuen-u.ac.jp/about_us/public_information/doc/inst/h26_health_nutrition02.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32939,25 +34239,81 @@
       "verification": "confirmed",
       "note": "名古屋市総合体育館の同一ホール。2026年の愛称変更を含む。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "sports_venue",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市南区東又兵ヱ町5丁目1番地の16",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.nespa.or.jp/sports-plaza/hall/outline/",
+            "https://top-sports.nespa.or.jp/sports-plaza/hall/opening-hours/",
+            "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003605.html",
+            "https://faq.city.nagoya.jp/faq/detail.aspx?id=722"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1987-07-19開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nespa.or.jp/sports-plaza/hall/outline/",
+              "https://top-sports.nespa.or.jp/sports-plaza/hall/opening-hours/",
+              "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003605.html",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=722"
+            ]
+          },
+          {
+            "text": "2026-04-01愛称変更（留保：過去記録へ遡及しない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nespa.or.jp/sports-plaza/hall/outline/",
+              "https://top-sports.nespa.or.jp/sports-plaza/hall/opening-hours/",
+              "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003605.html",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=722"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "最大10,000席（固定5,000・可動2,000・移動3,000）（留保：最大構成）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nespa.or.jp/sports-plaza/hall/outline/",
+              "https://top-sports.nespa.or.jp/sports-plaza/hall/opening-hours/",
+              "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003605.html",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=722"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nespa.or.jp/sports-plaza/hall/outline/",
+              "https://top-sports.nespa.or.jp/sports-plaza/hall/opening-hours/",
+              "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003605.html",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=722"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
       "id": "jp-chubu-104",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "日本特殊陶業市民会館 フォレストホール",
+      "name": "Niterra日本特殊陶業市民会館 フォレストホール",
       "aliases": [
-        "日本特殊陶業市民会館 フォレストホール"
+        "日本特殊陶業市民会館 フォレストホール",
+        "名古屋市民会館 大ホール"
       ],
       "sources": [
         "https://www.city.nagoya.jp/kankou/bunka/1034457/1016004/1016032.html"
@@ -32965,16 +34321,100 @@
       "verification": "confirmed",
       "note": "名古屋市民会館 大ホール。中ホール・ホール不明とは別集計。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区金山一丁目5番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+            "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+            "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+            "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+            "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1972-10-01施設開館（留保：ホール単独初回日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          },
+          {
+            "text": "2007-07-01オーロラホール愛称開始",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          },
+          {
+            "text": "2012-07-01フォレストホール愛称開始",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          },
+          {
+            "text": "2028年3月末会館全体閉館予定",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "2,291席、車椅子席5席（留保：別記）",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-shimin.hall-info.jp/kaikan/facility/forest_hall.html",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/032/461/kanayamakousou_honpenfull_2.pdf",
+              "https://nagoya-shimin.hall-info.jp/file/history_cityhall.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -32991,43 +34431,121 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：1988年1月8日開館。愛称雁宿ホール。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
-      }
-    },
-    {
-      "id": "jp-chubu-106",
-      "prefecture": "愛知県",
-      "municipality": "豊橋市",
-      "name": "豊橋勤労会館",
-      "aliases": [
-        "豊橋勤労会館"
-      ],
-      "sources": [
-        "https://www.city.toyohashi.lg.jp/17350.htm",
-        "https://www.pref.aichi.jp/soshiki/somubu-somu/0000047801.html"
-      ],
-      "verification": "provisional-location",
-      "note": "【従前の備考】豊橋勤労福祉会館との同一性は保留。 ／ 施設資料照合（2026-11-28）：市・県の資料で豊橋勤労福祉会館を確認したが、登録名「豊橋勤労会館」と同一施設か未確認。別IDを維持。 公演の個別原典確認を意味しない。",
-      "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "other",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "半田市雁宿町一丁目22番地の1",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0230789.html",
+            "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+            "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+            "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+            "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+            "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+            "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+            "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1988-01-08開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          },
+          {
+            "text": "2016年度天井改修、2018年度空調更新、2020年度吊物更新（留保：工事別に保持）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          },
+          {
+            "text": "2026年8～10月大ホール利用休止",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          },
+          {
+            "text": "2026年11月利用再開予定（留保：実績未確認）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,300席",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0230789.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002633/1002634.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002628/1002629.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1010628.html",
+              "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002621/1002624.html",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/661/honpenhandashifukushibunkakaikanchoujyumyoukakeikaku.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/257/gaiyou.pdf",
+              "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/276/2h28gaiyou.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -33036,7 +34554,8 @@
       "municipality": "豊橋市",
       "name": "豊橋勤労福祉会館",
       "aliases": [
-        "豊橋勤労福祉会館"
+        "豊橋勤労福祉会館",
+        "豊橋勤労会館"
       ],
       "sources": [
         "https://www.city.toyohashi.lg.jp/17350.htm",
@@ -33044,18 +34563,108 @@
         "https://www.axona-aichi.com/projects/archives/382"
       ],
       "verification": "confirmed",
-      "note": "【従前の備考】豊橋勤労会館との同一性は保留。 ／ 施設資料照合（2026-11-28）：1976年7月開館（市の歴史）、県施設として2012年4月1日廃止、改修後2013年4月アイプラザ豊橋開館（設備会社資料）。旧名称の使用終了日と閉館期間は未確定。 公演の個別原典確認を意味しない。",
+      "note": "【従前の備考】豊橋勤労会館との同一性は保留。 ／ 施設資料照合（2026-11-28）：1976年7月開館（市の歴史）、県施設として2012年4月1日廃止、改修後2013年4月アイプラザ豊橋開館（設備会社資料）。旧名称の使用終了日と閉館期間は未確定。 公演の個別原典確認を意味しない。 ／ 施設同定統合（2026-12-05）：旧登録「豊橋勤労会館」（旧ID jp-chubu-106）を同一施設記録として本IDへ統合。住所・沿革・施設継承の一致に基づく。旧IDは別名として保持。公演記録データ側の参照変更は本マスターに含まれず、別途確認が必要。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "other",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "豊橋市草間町字東山143-6",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+            "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+            "https://www.aiplaza-toyohashi.jp/facilities/",
+            "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+            "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+            "https://www.axona-aichi.com/projects/archives/382"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1976-07-21旧県施設設置",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          },
+          {
+            "text": "2012-04-01県施設廃止・市移管",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          },
+          {
+            "text": "2013年4月アイプラザ豊橋改修後供用開始",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行講堂1,469席（留保：旧1,492・納入1,461と区別）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "106との同一施設重複候補（留保：ID統合等は承認待ち）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          },
+          {
+            "text": "Stage 3判断：jp-chubu-106との同一施設重複候補。ID統合・改番・公演記録移動は行わず、別途ユーザー判断を要する。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.aichi.jp/uploaded/attachment/26592.pdf",
+              "https://www.city.toyohashi.lg.jp/secure/8989/H26-32.pdf",
+              "https://www.aiplaza-toyohashi.jp/facilities/",
+              "https://www.aiplaza-toyohashi.jp/facilities/auditorium/",
+              "https://www.city.toyohashi.lg.jp/secure/99988/9kanri.pdf",
+              "https://www.axona-aichi.com/projects/archives/382"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。 旧ID jp-chubu-106「豊橋勤労会館」を同一施設として統合。旧称・出典・注記はエントリー側に保持。公演データ参照の変更は未実施。"
       }
     },
     {
@@ -33075,16 +34684,100 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1990年4月28日設置。名古屋市熱田区。センチュリーホールを施設内の同一ホールとして扱う。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市熱田区熱田西町1番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://nagoya-congress-center.jp/about_us/",
+            "https://nagoya-congress-center.jp/facility/century_hall/",
+            "https://nagoya-congress-center.jp/info/ct26395/",
+            "https://nagoya-congress-center.jp/info/ct27549/",
+            "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1990-04-28第1期供用開始",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          },
+          {
+            "text": "1994-10-01第2期全館供用開始",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          },
+          {
+            "text": "2025-02-01～2027-03-31全館改修休場",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          },
+          {
+            "text": "2027-04-01再開予定（留保：予定であり実績ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "2027-04-01以降3,004席（留保：階別内訳・車椅子席条件を併記）",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://nagoya-congress-center.jp/about_us/",
+              "https://nagoya-congress-center.jp/facility/century_hall/",
+              "https://nagoya-congress-center.jp/info/ct26395/",
+              "https://nagoya-congress-center.jp/info/ct27549/",
+              "https://faq.city.nagoya.jp/faq/detail.aspx?id=929"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -33105,23 +34798,67 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：2002年11月開業、2020年8月15日廃業との当時報道（店の告知を引用）。営業終了前の休業と廃業を区別。運営者原典未取得につき暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2020年1月6日Chage公式公演告知・公式年譜と、2002年11月開業・2020年8月15日廃業を伝える既存報道が整合。名古屋市の旧店舗であり後継店と同一視しない。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "other",
+        "operatingStatus": "closed",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区錦三丁目22番20号 ダイテックサカエB2",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://amass.jp/137000/",
+            "https://www.cinra.net/news/20200720-nagoyabluenote",
+            "https://www.livewalker.com/web/detail/8021",
+            "https://chage.jp/biography/2020.php"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2002年11月開業、2020年3月休業、7月3日一時再開、7月14日再休業、8月15日廃業",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://amass.jp/137000/",
+              "https://www.cinra.net/news/20200720-nagoyabluenote",
+              "https://www.livewalker.com/web/detail/8021",
+              "https://chage.jp/biography/2020.php"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし（留保：二次情報の数値は採用しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://amass.jp/137000/",
+              "https://www.cinra.net/news/20200720-nagoyabluenote",
+              "https://www.livewalker.com/web/detail/8021",
+              "https://chage.jp/biography/2020.php"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://amass.jp/137000/",
+              "https://www.cinra.net/news/20200720-nagoyabluenote",
+              "https://www.livewalker.com/web/detail/8021",
+              "https://chage.jp/biography/2020.php"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
       "id": "jp-chubu-114",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "名古屋市民会館",
+      "name": "Niterra日本特殊陶業市民会館",
       "aliases": [
         "名古屋市民会館"
       ],
@@ -33131,16 +34868,65 @@
       "verification": "confirmed",
       "note": "名古屋市民会館。ホール未特定の記録として集計。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "other",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区金山一丁目5番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+            "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+            "https://nagoya-shimin.hall-info.jp/topics/202607a.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1972-10-01開館",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://nagoya-shimin.hall-info.jp/topics/202607a.html"
+            ]
+          },
+          {
+            "text": "2028年3月末閉館予定",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://nagoya-shimin.hall-info.jp/topics/202607a.html"
+            ]
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "101・104の施設全体レコード（留保：ホールへ割当しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://nagoya-shimin.hall-info.jp/topics/202607a.html"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/119/kihonkeikaku-an_honpen.pdf",
+              "https://nagoya-shimin.hall-info.jp/kaikan/index.html",
+              "https://nagoya-shimin.hall-info.jp/topics/202607a.html"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -33159,16 +34945,58 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：名古屋城公式の御深井丸を確認。登録名の表記と公演場所の原典は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：C&A公式HISTORYに1982年7月30日名古屋城深井丸、参考公演一覧に1986年8月1日も同名。城公式の御深井丸という名称と登録名の表記差を維持し、公演時の区画原典未取得のため暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "historic_site",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "反映なし（留保：使用範囲・最大人数不明）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/ofukemaru/",
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/nawabari/",
+              "https://www.nagoyajo.city.nagoya.jp/guide/chaseki/",
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "城公式「御深井丸」とC&A公式「名古屋城深井丸」の表記差（留保：名称を勝手に統一しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/ofukemaru/",
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/nawabari/",
+              "https://www.nagoyajo.city.nagoya.jp/guide/chaseki/",
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "1982-07-30公演動員6,000人（留保：施設定員ではない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/ofukemaru/",
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/nawabari/",
+              "https://www.nagoyajo.city.nagoya.jp/guide/chaseki/",
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/ofukemaru/",
+              "https://www.nagoyajo.city.nagoya.jp/learn/construction/nawabari/",
+              "https://www.nagoyajo.city.nagoya.jp/guide/chaseki/",
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -33187,16 +35015,94 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1957年7月開館、2015年3月閉館。名古屋市中村区の名鉄百貨店10階の旧劇場。開閉館・所在地は百科事典および運営者発表を報じた報道による。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中村区名駅一丁目2番1号",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+            "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+            "https://www.nagoyatv.com/news/?id=033010",
+            "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+            "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+            "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1957年7月開館（留保：日付までは未確定）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+              "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+              "https://www.nagoyatv.com/news/?id=033010",
+              "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+              "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+              "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+            ]
+          },
+          {
+            "text": "2015年3月末一般向け営業終了（留保：全面閉鎖日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+              "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+              "https://www.nagoyatv.com/news/?id=033010",
+              "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+              "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+              "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+            ]
+          },
+          {
+            "text": "2026-02-28百貨店店舗・チケットセンター営業終了（留保：ホール解体日ではない）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+              "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+              "https://www.nagoyatv.com/news/?id=033010",
+              "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+              "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+              "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし（留保：919～926席等を統一しない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+              "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+              "https://www.nagoyatv.com/news/?id=033010",
+              "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+              "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+              "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.meitetsu.co.jp/ir/reference/securities/__icsFiles/afieldfile/2024/06/27/yukashoken160.pdf",
+              "https://www.nikkansports.com/entertainment/news/f-et-tp0-20150127-1427109.html",
+              "https://www.nagoyatv.com/news/?id=033010",
+              "https://www.youtube.com/watch?v=dSzt6hcYb0w",
+              "https://mds.e-meitetsu.com/event/eigyousyuryogonoosihrase.html",
+              "https://www.meitetsu.co.jp/profile/company/plan/__icsFiles/afieldfile/2025/03/24/tekiji20250324.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
@@ -33215,16 +35121,92 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：名古屋市の施設案内で栄三丁目の所在地を確認。開園時期と公演時の具体的な場所は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：レーベル公式で2018年5月12・13日栄ミナミ音楽祭出演を確認。公演データベースには矢場公園の記載。出演当日の主催者タイムテーブル未取得のため暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "park",
+        "operatingStatus": "active",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "名古屋市中区栄三丁目",
+          "label": "候補所在地",
+          "verification": "unverified",
+          "sources": [
+            "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+            "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+            "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+            "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+            "https://www.livefans.jp/events/941221",
+            "https://www.hicbc.com/announcer/blog/archives/526/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1950年度開園（留保：日付は不明）",
+            "type": "other",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+              "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+              "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+              "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+              "https://www.livefans.jp/events/941221",
+              "https://www.hicbc.com/announcer/blog/archives/526/"
+            ]
+          }
+        ],
+        "capacity": [
+          {
+            "text": "反映なし（留保：イベント動員上限不明）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+              "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+              "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+              "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+              "https://www.livefans.jp/events/941221",
+              "https://www.hicbc.com/announcer/blog/archives/526/"
+            ]
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "面積0.59ha（留保：公園全体の面積）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+              "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+              "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+              "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+              "https://www.livefans.jp/events/941221",
+              "https://www.hicbc.com/announcer/blog/archives/526/"
+            ]
+          },
+          {
+            "text": "イベント独占利用には都市公園行為許可が必要（留保：一般制度であり個別許可ではない）",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+              "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+              "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+              "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+              "https://www.livefans.jp/events/941221",
+              "https://www.hicbc.com/announcer/blog/archives/526/"
+            ]
+          },
+          {
+            "text": "Stage 3判断：既存ID・公演記録を維持。未確定項目は推定補完しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/871/06_naka_20250401_.csv",
+              "https://www.city.nagoya.jp/kurashi/douro/1014853/1014871.html",
+              "https://www.kaigo-wel.city.nagoya.jp/view/wel/barrierfree/426/",
+              "https://www.city.nagoya.jp/kurashi/douro/1015622/1015676/1015689/1015693.html",
+              "https://www.livefans.jp/events/941221",
+              "https://www.hicbc.com/announcer/blog/archives/526/"
+            ]
+          }
+        ],
+        "sourceNote": "愛知県第23番 Stage 3（2026-12-05）。候補行の根拠・留保を保持。"
       }
     },
     {
