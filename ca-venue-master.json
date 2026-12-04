@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "coverage": [
     "北海道",
     "青森県",
@@ -30547,16 +30547,72 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2004年9月開店、2010年3月19日現施設へ移転（当時の報道）。対象記録は移転後。別フロアのカフェとは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒430-0928 静岡県浜松市中央区板屋町100-10",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://madowaku.com/",
+            "https://madowaku.com/about.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2004年9月：開店。浜松経済新聞の当時記事による。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/100/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2004-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2010年3月19日：現所在地へ移転・リニューアル。浜松経済新聞の当時記事による。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/1204/"
+            ],
+            "eventCode": "relocated",
+            "date": "2010-03-19",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "移転後のスタンディング約500人（2014年当時報道の参考値。公式定員ではない）。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/1204/"
+            ],
+            "spaceName": "ライブハウス",
+            "value": 500,
+            "unit": "people",
+            "capacityType": "approximate_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公式定員は未確認。外部サイトの450・500・550人等は資料相違として採用値を一つに統一しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://madowaku.com/about.html",
+              "https://hamamatsu.keizai.biz/headline/1204/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第1グループ第3段階。現行住所は施設公式、開店・移転は当時報道。約500人は当時報道の参考値で公式定員ではない。"
       }
     },
     {
@@ -30575,16 +30631,53 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：開発会社によれば2018年4月26日開業・開業式典。4月28日とする音楽報道もあり、開業と公演開始の扱いは区別。2026年1月にステージ拡張を運営者が告知。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒420-0851 静岡県静岡市葵区黒金町28-1-2",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://live-roxy.com/about/",
+            "https://live-roxy.com/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2018年4月26日17時30分：開業・オープニングセレモニー。開発主体の発表による。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.asty-shizuoka.co.jp/jsk/ur_blog/ur_blog-526/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2018-04-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "2026年1月30日付の運営者告知でステージ拡張済みを確認。告知日と工事竣工・供用開始日は区別し、日付未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://live-roxy.com/about/"
+            ]
+          },
+          {
+            "text": "拡張後の公式定員・レイアウト別収容数は未確認。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://live-roxy.com/about/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第1グループ第3段階。2018-04-26の開業式典を開業日として記録。4/28の初回公演、拡張工事完了日は未確認。"
       }
     },
     {
@@ -30604,16 +30697,77 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：公式資料で清水区エスパルスドリームプラザのライブイベントホールと確認。開業年月日・移転歴は未確認。日付下限は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：運営者公式施設案内とChage公式2024年11月9日・2025年12月14日告知を照合。登録全公演日が一致する場合のみ確認。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒424-0942 静岡県静岡市清水区入船町10-20",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://ark-soundshower.jp/about/",
+            "https://ark-soundshower.jp/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2010年3月：開業。運営者作成の施設概要PDFに記載。日単位は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ark-soundshower.jp/wp-content/uploads/e369bcbb7990a08599d06abd8124e04b.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "2010-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "立席最大600名（レイアウト別最大値）。固定席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ark-soundshower.jp/about/"
+            ],
+            "spaceName": "ホール",
+            "value": 600,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "イス席最大230席（レイアウト別最大値）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ark-soundshower.jp/about/"
+            ],
+            "spaceName": "ホール",
+            "value": 230,
+            "unit": "seats",
+            "capacityType": "maximum_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール面積130㎡。運営者公式施設案内。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ark-soundshower.jp/about/"
+            ]
+          },
+          {
+            "text": "2018年資料および現行公式案内で株式会社イースタイルとの関係を確認。全期間の運営継続性は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ark-soundshower.jp/wp-content/uploads/e369bcbb7990a08599d06abd8124e04b.pdf",
+              "https://ark-soundshower.jp/about/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第1グループ第3段階。開業は2010年3月（月単位）。立席600名・イス席230席は可変レイアウト別最大値。"
       }
     },
     {
@@ -30632,16 +30786,100 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1994年10月7日開館。浜松市。大ホール・中ホールを備える施設。大ホール未指定の記録のホールは断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県浜松市中央区板屋町111-1",
+          "label": "Aゾーン所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.actcity.jp/user/download/actcity_userguide.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1994年10月7日：施設全体開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220656.html",
+              "https://www.city.hamamatsu.shizuoka.jp/koho2/100ayumi/1994-3.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-10-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1995年4月：Dゾーン落成式。施設全体の開館日とは別のゾーン沿革。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.actcity.jp/user/download/actcity_userguide.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1995-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール通常配置2,336席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.actcity.jp/user/download/actcity_userguide.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 2336,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール・中規模利用時1,582席。独立した中ホールの席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.actcity.jp/user/download/actcity_userguide.pdf"
+            ],
+            "spaceName": "大ホール（中規模利用）",
+            "value": 1582,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール1,030席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220656.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 1030,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホールはオーケストラピット使用時に1階席128席減。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.actcity.jp/user/download/actcity_userguide.pdf"
+            ]
+          },
+          {
+            "text": "浜松市は2027年12月1日～2029年9月30日のAゾーン利用休止を予定として案内。将来計画であり、現時点の休館実績ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/bunka/act-info_riyou-kyushi.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第2グループ第3段階。施設全体開館日、ゾーン別落成、各ホール定員・大ホール中規模利用値を分離。将来のAゾーン休止は予定情報。"
       }
     },
     {
@@ -30659,16 +30897,83 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1999年3月13日開館。静岡県コンベンションアーツセンター。大ホール・海は中ホール等とは別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県静岡市駿河区東静岡二丁目3番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://granship.or.jp/visitors/guide/ocean.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1999年3月13日：施設全体開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220628.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999-03-13",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2020年8月1日～2021年2月28日：全館休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://granship.or.jp/files/archive/000659_9.pdf"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2020-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2021年10月1日：全館リニューアルオープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://granship.or.jp/files/archive/000659_9.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2021-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール・海4,626席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://granship.or.jp/visitors/guide/ocean.html"
+            ],
+            "spaceName": "大ホール・海",
+            "value": 4626,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "アリーナ利用時の床面積1,720㎡、可動席設置時の最大収容目安約4,600人。客席4,626席とは別の利用形態。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://granship.or.jp/visitors/guide/ocean.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第2グループ第3段階。施設全体開館、休館、全館リニューアル、客席数とアリーナ利用概数を分離。"
       }
     },
     {
@@ -30688,16 +30993,91 @@
       "verification": "confirmed",
       "note": "【従前の備考】施設代表所在地で分類。具体的な開催区画は未確認。 ／ 施設資料照合（2026-11-28）：現運営者公式で1974年5月1日開業。2016年12月25日ヤマハ時代の一般営業終了との報道あり。施設内の公演区画と再開日は未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：現運営者公式の1974年5月開業と2016年12月一般営業終了の資料に登録2公演が収まる。つま恋全体の登録施設単位、敷地内区画は未確定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒436-0011 静岡県掛川市満水2000",
+          "label": "施設代表所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hmihotelgroup.com/sainosato/outline/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1974年5月1日：つま恋施設全体の開業。個別施設の開設日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hmihotelgroup.com/sainosato/outline/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1974-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2016年12月25日：ヤマハリゾート時代の一般営業終了。二次報道による。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ryutsuu.biz/store/i090222.html"
+            ],
+            "eventCode": "function_discontinued",
+            "date": "2016-12-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2017年4月1日：HMIによる新営業開始予定日として2016年12月27日発表に記載。予定情報。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atpress.ne.jp/news/118763"
+            ],
+            "eventCode": "other",
+            "date": "2017-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2017年4月27日：グランドオープン。掛川観光協会記事。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kakegawa-kankou.com/news/5745/"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "2017-04-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現行名称は「つま恋リゾート 彩の郷」。敷地面積140万㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hmihotelgroup.com/sainosato/outline/index.html"
+            ]
+          },
+          {
+            "text": "個別ホール・広場の2016年末休止、2017年再開、改修履歴は未確認。施設全体の営業節目を個別会場へ転用しない。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://hmihotelgroup.com/sainosato/music/index.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第3グループ第3段階。施設全体の開業・運営切替の各日付を分離し、個別施設の休止・再開とは混同しない。"
       }
     },
     {
@@ -30718,16 +31098,65 @@
       "verification": "confirmed",
       "note": "【従前の備考】施設代表所在地で分類。開催当時のホール所在地の詳細は未確認。 ／ 施設資料照合（2026-11-28）：つま恋全体の開業日1974年5月1日を確認したが、個別ホールの開設日としては採用しない。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：ヤマハ音響関連会社の技術者回顧に1974年建設、ヤマハ音楽振興会の1982年5月16日ポプコン記録にエキジビションホール。C&A公式HISTORYは1982年8月8日、1986年7月20日とも同ホールと明記。施設全体の開業日をホール開場日には転用しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "outdoor_stage",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒436-0011 静岡県掛川市満水2000（つま恋敷地内）",
+          "label": "施設代表所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hmihotelgroup.com/sainosato/outline/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1974年：エキシビジョンHALL（EH）建設。音響技術者の回顧資料による。個別開場日は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.yamaha-ss.co.jp/the-10th-anniversary/message-03.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1974",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行イベントホール（EH）の収容人数約3,000人。現行施設案内値で、過去公演時の定員ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hmihotelgroup.com/sainosato/music/index.html"
+            ],
+            "spaceName": "イベントホール（EH）",
+            "value": 3000,
+            "unit": "people",
+            "capacityType": "approximate_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行EHは半屋外の屋根付き多目的ホール、約3,000㎡。歴史的エキシビジョンHALLと現行EHの連続性は強く支持されるが、建物改築・建替えの有無は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hmihotelgroup.com/sainosato/music/index.html",
+              "https://www.yamaha-ss.co.jp/the-10th-anniversary/message-03.html"
+            ]
+          },
+          {
+            "text": "CHAGE and ASKA公式HISTORYに1982年8月8日・1986年7月20日の同ホール公演記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第3グループ第3段階。1974年は建設年であり開場日ではない。現行EHの面積・収容規模は現在値として記録。"
       }
     },
     {
@@ -30747,16 +31176,51 @@
       "verification": "provisional-location",
       "note": "【従前の備考】多目的広場の所在地案内。 ／ 施設資料照合（2026-11-28）：施設公式でつま恋の音楽イベント史を確認。個別広場の開設時期や区画は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：主催者沿革に2008年7月19〜21日掛川市つま恋、共演者公式年譜には同フェス7月20日つま恋多目的広場。登録日19日の具体区画の主催者原典未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "outdoor_space",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒436-0011 静岡県掛川市満水2000（つま恋敷地内・広場の正確な区画未確定）",
+          "label": "敷地代表所在地",
+          "verification": "provisional",
+          "sources": [
+            "https://hmihotelgroup.com/sainosato/music/index.html"
+          ]
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "現行公式案内：面積33,000㎡、屋外コンサート3万人規模。区画範囲・最大定員の詳細は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hmihotelgroup.com/sainosato/music/index.html"
+            ],
+            "spaceName": "多目的広場",
+            "value": 30000,
+            "unit": "people",
+            "capacityType": "approximate_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1975年コンサートの観客数は資料相違：Sony Music公式は当時5万人（警察発表75,000人）、現運営者公式は65,000人。単一値に統一しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.sonymusic.co.jp/artist/takuro/discography/",
+              "https://hmihotelgroup.com/sainosato/music/index.html"
+            ]
+          },
+          {
+            "text": "2006・2010年ap bank fes資料ではライブエリアの多目的広場とフードエリアの第2多目的広場等を区別。歴史的ライブエリアと現行第1・第2広場の対応は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.apbank.jp/about/history/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第3グループ第3段階。現行面積・規模と1975年動員数の資料差、歴史的ライブエリアと現行区画の未対応を保持。"
       }
     },
     {
@@ -30774,16 +31238,31 @@
       "verification": "provisional-location",
       "note": "伊豆稲取の地名から東伊豆町に暫定分類。特設会場の正確な地点は未確認。 ／ 施設資料照合（2026-11-28）：C&A公式年譜で1988年7月2日の会場名を再確認。細野高原とする公演一覧はあるが当時の特設舞台の位置の一次資料なし。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "temporary_venue",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "unconfirmed",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "1988年7月2日「伊豆稲取リゾートライブ ’88」の会場表記は「伊豆稲取高原スポーツパーク野外特設会場」。住所・舞台位置・座標・現況は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "稲取細野高原を候補地とする第三者一覧はあるが、当時の特設会場との同一性を裏付ける一次資料は未確認。住所・座標に転用しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://ca.ladomi.net/live_ca"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第3グループ第3段階。公演日・公演名・公式会場表記のみ確定。稲取細野高原との同一性、住所・座標・現況は保留。"
       }
     },
     {
@@ -30802,16 +31281,73 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：市の写真資料由来の産業物産館（公会堂）を確認したが、登録公演当時の建物・開閉館時期を特定できず保留。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：三島市誌由来の写真資料解説では産業物産館が1957年4月開館、1985年公会堂へ名称変更。写真解説だけでは登録公演との対応を確定できないため暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1957年4月：旧三島市公会堂の前身施設（産業物産館／公会堂）開館。自治体資料由来の二次掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://openphoto.app/photo/2628",
+              "https://openphoto.app/photo/2663"
+            ],
+            "eventCode": "public_opening",
+            "date": "1957-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1985年：公会堂へ名称変更。自治体資料由来の二次掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://openphoto.app/c/mishimasepiacat/photo/2646"
+            ],
+            "eventCode": "renamed",
+            "date": "1985",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1989年：旧公会堂解体。自治体資料由来の二次掲載。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://openphoto.app/photo/2663"
+            ],
+            "eventCode": "other",
+            "date": "1989",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現ゆうゆうホールは旧公会堂とは別施設。市公式資料で1991年4月開館。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.mishima.shizuoka.jp/"
+            ]
+          },
+          {
+            "text": "旧公会堂の正式名称・客席数、1957・1985・1989年の原資料直接確認は未了。現ゆうゆうホールの日単位開館日も未確定。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://openphoto.app/photo/2628",
+              "https://openphoto.app/photo/2663"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第5グループ第3段階。旧公会堂と現ゆうゆうホールは別施設。旧沿革は自治体資料由来の二次掲載で、原資料直接確認済みとはしない。"
       }
     },
     {
@@ -30830,16 +31366,88 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2012年8月1日開館。静岡市清水文化会館（マリナート）。大・小ホールいずれかは記録から特定しない。旧清水市民文化会館と区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県静岡市清水区島崎町214",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.marinart.jp/spec/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2012年4月30日：施設完成・市への引渡し。開館日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2012-04-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2012年8月1日：開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.marinart.jp/spec/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2012-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール全面利用時1,513席。中ホール利用時は714席構成。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.marinart.jp/spec/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1513,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール292席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.marinart.jp/spec/"
+            ],
+            "spaceName": "小ホール",
+            "value": 292,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2012年8月1日に大ホールで祝祭第九演奏会を開催。開館当日の公演利用を示すが、会館全体のこけら落としとは断定しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.shimizu-phil.com/concerthistory/"
+            ]
+          },
+          {
+            "text": "旧清水文化センターとは移転改築による別建物・別施設。旧施設は2012年7月31日まで管理、2012年8月1日に管理運営終了。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第2グループ第3段階。完成引渡し日と開館日、ホール別席数、旧施設との別施設性を記録。"
       }
     },
     {
@@ -30857,16 +31465,89 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：候補施設の正式名称は静岡市民文化会館。1978年11月3日開館、2025年4月から改修休館。登録表記と当時の施設の同一性が未確認のため暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県静岡市葵区駿府町2-90",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1978年11月3日：静岡市民文化会館として開館。既存公演記録名「静岡市文化会館」は保持。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220629.html",
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月：改修のため全館休館。2028年1月一部開館・同年4月全部開館は計画上の予定。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "改修前・大ホール1,968席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1968,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "改修前・中ホール1,170席（市資料の値。別ID 074に資料相違の注記あり）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 1170,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "CHAGE and ASKA公式HISTORYには「静岡市文化会館」表記の公演がある。既存名称・IDは原表記保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "2028年1月の中ホール・ロビー棟一部開館、同年4月の全部開館は計画予定で、実績ではない。改修後仕様未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第4グループ第3段階。現行施設と公演表記を同定。改修前の席数を記録し、2025年4月からの休館と将来再開予定を区別。"
       }
     },
     {
@@ -30885,16 +31566,89 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1978年11月3日開館。静岡市。2025年4月から改修休館。施設単位の集計を維持し、ホール未指定の記録は断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県静岡市葵区駿府町2-90",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1978年11月3日：静岡市民文化会館として開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220629.html",
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月：改修のため全館休館。2028年1月一部開館・同年4月全部開館は計画上の予定。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "改修前・大ホール1,968席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s012509.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1968,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "改修前・中ホール1,170席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s012509.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 1170,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "jp-chubu-071と同一の施設実体を指す。公演履歴の「静岡市民文化会館」表記を保持するためID統合・削除・公演再付番はしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "2028年再開は市の計画予定。実績・改修後席数は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第4グループ第3段階。jp-chubu-071と同一施設実体だが、公式公演表記と既存参照を保護するためID維持。"
       }
     },
     {
@@ -30912,16 +31666,91 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1978年11月3日開館。中ホールを全国公立文化施設協会の施設情報で確認。2025年4月から改修のため全館休館（閉館とは区別）。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県静岡市葵区駿府町2-90（静岡市民文化会館内）",
+          "label": "施設内所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "親施設の静岡市民文化会館は1978年11月3日開館。中ホール単独の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220629.html",
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月：改修のため親施設全館休館。2028年1月一部開館予定は計画情報。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "改修前の中ホール定員1,170席／名（静岡市再整備資料・アーツカウンシルの値）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s012509.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 1170,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "改修前の中ホール定員1,184席／人（全国公立文化施設協会・静岡市文化振興財団過年度資料の値）。1,170との相違は未解決。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0220629.html",
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "spaceName": "中ホール",
+            "value": 1184,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1,170席と1,184席の差の理由は確認できていない。数え方・時点等を推定せず両値を保持。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s012509.html",
+              "https://www.zenkoubun.jp/search/hall_0220629.html"
+            ]
+          },
+          {
+            "text": "改修後の席数・仕様、中ホール単独の初回利用日は未確認。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/s9635/s012509.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第4グループ第3段階。親施設内の中ホールとして保持。1,170席／1,184席の資料相違を解消せず、単独開館日を推定しない。"
       }
     },
     {
@@ -30939,16 +31768,107 @@
       "verification": "provisional-location",
       "note": "括弧内の旧清水市会場を現在の静岡市に分類。 ／ 施設資料照合（2026-11-28）：NHK交響楽団の公演アーカイブおよび静岡市公式統計書に旧清水市民文化会館の表記あり。現マリナートとは区別し、学園祭当日の使用ホールおよび旧施設の開閉館日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "1966年6月1日：旧清水市民文化会館・大ホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1978年6月18日：旧清水市民文化会館・中ホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978-06-18",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2012年7月31日：旧清水文化センター本館棟の管理期間終了。2012年8月1日の施設廃止・管理運営終了とは区別。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "eventCode": "function_discontinued",
+            "date": "2012-07-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2012年8月1日：旧施設廃止に伴う管理運営終了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "eventCode": "abolition",
+            "date": "2012-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧大ホール1,520席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1520,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "旧中ホール510席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ],
+            "spaceName": "中ホール",
+            "value": 510,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "CHAGE and ASKA公式HISTORYの1981年11月19日表記は「静岡女子大（清水市民文化会館）」。括弧内を会場手掛かりとし、大学構内開催とは同定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "現マリナートは旧清水文化センターの移転改築による別建物・別施設。現施設は2012年4月30日完成引渡し、2012年8月1日開館。旧施設の解体日・完了は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.scpf.shizuoka-city.or.jp/profile/history/"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第4グループ第3段階。旧清水文化センターを現マリナートと別施設として記録。大・中ホールの開館日・席数、2012年の管理終了を区別。旧住所詳細・解体日は要確認。"
       }
     },
     {
@@ -30967,16 +31887,71 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。開催当時の所在地・施設同一性の個別原典照合は今後実施。 ／ 施設資料照合（2026-11-28）：2010年11月1日開業とみられる当時の報道があり、窓枠2階のカフェを確認。運営者資料で開業年を再確認するまで暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：Chage公式FCの2024年6月22日窓枠Cafe AOZORA告知と2010年開業時の報道・施設所在地資料を照合。本体ライブハウスと区別。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "live_restaurant",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unconfirmed",
+        "address": {
+          "value": "浜松窓枠2階（静岡県浜松市中央区板屋町100-10）",
+          "label": "施設内所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://madowaku.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2010年11月1日：開店。2010年11月11日付の当時報道に基づく。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/257/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2010-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "開店時38席（2010年当時報道。現行席数ではない）。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/257/"
+            ],
+            "spaceName": "Cafe AOZORA",
+            "value": 38,
+            "unit": "seats",
+            "capacityType": "seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "開店時はカフェ＆バー、約11坪。現行の通常営業・飲食提供・席数は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://hamamatsu.keizai.biz/headline/257/"
+            ]
+          },
+          {
+            "text": "浜松窓枠公式サイトは2階Cafe AOZORAを案内し、ランチ営業休止中と表示。ランチ休止を店舗全体の閉店とは解釈しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://madowaku.com/"
+            ]
+          },
+          {
+            "text": "2024～2026年にイベント会場としての利用告知・記録あり。一般営業の継続を意味しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://fanclub.chage.jp/sitenews_det.php?id=7521"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第1グループ第3段階。2010年開店時の席数・業態と現在のイベント利用を分離。通常営業状況は未確認。"
       }
     },
     {
@@ -30994,16 +31969,84 @@
       "verification": "provisional-location",
       "note": "【従前の備考】括弧内の会場所在地で分類。 ／ 施設資料照合（2026-11-28）：市公式で旧島田市民会館は2016年度に解体と確認。高校主催公演の使用施設・開閉館年月日の追加照合が必要。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "1967年3月：旧島田市民会館開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shimada.shizuoka.jp/gyosei-docs/shiminkaikan_ppp_research.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1967-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2013年10月：旧島田市民会館休館。最終営業日・休館日の日単位は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shimada.shizuoka.jp/fs/2/9/8/5/4/6/_/g_dayori52-1.pdf"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2013-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2016年度：旧島田市民会館除却・解体。着工日・完了日の日単位は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shimada.shizuoka.jp/gyosei-docs/shiminkaikan_ppp_research.html"
+            ],
+            "eventCode": "other",
+            "date": "2016年度",
+            "datePrecision": "fiscal_year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧島田市民会館1,467席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shimada.shizuoka.jp/gyosei-docs/shiminkaikan_ppp_research.html"
+            ],
+            "spaceName": "市民会館",
+            "value": 1467,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "CHAGE and ASKA公式HISTORYの1981年「学園祭ツアー」欄に11月18日「島田工業高校（島田市民会館）」と記載。学校・学園祭側の名称と括弧内の実会場表記を併記した履歴と読むのが自然。学園祭の正式名称・主催・詳細な開催形態は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          },
+          {
+            "text": "島田工業高校と旧市民会館は別施設。学校所在地を会館住所・座標に転用しない。旧会館の住所・座標は今回の施設沿革調査では確定していない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.shimada.shizuoka.jp/gyosei-docs/shiminkaikan_ppp_research.html",
+              "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003777/1003792/1003784/1003815/1003821/1031587.html"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第5グループ第3段階訂正版。1981-11-18の公式「学園祭ツアー」表記を反映。学校名と会場名を併記した公演履歴と解釈し、施設同一性とは扱わない。"
       }
     },
     {
@@ -31021,16 +32064,82 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1990年開館。浜松市。浜松市民会館・アクトシティ浜松とは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県浜松市中央区和田町808-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://hamamatsu-sports.or.jp/facilities/hamamatsu-arena"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1990年：開館。浜松市公式年表。日単位は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/koho2/100ayumi/1990-3.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1990",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1990年6月29日：建築年月日。開館日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/152505/hamamatsuarena_renewalconcept1.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1990-06-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインアリーナ7,600席（固定席3,544・ロールバック席1,056・仮設席3,000の施設構成値）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/152505/hamamatsuarena_renewalconcept1.pdf"
+            ],
+            "spaceName": "メインアリーナ",
+            "value": 7600,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "サブアリーナ1,399席（固定席319・仮設席1,080の施設構成値）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/152505/hamamatsuarena_renewalconcept1.pdf"
+            ],
+            "spaceName": "サブアリーナ",
+            "value": 1399,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建築年月日1990-06-29は開館日を示すものではない。CHAGE and ASKA公式履歴の会場表記は浜松アリーナで、メイン／サブの区分は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/152505/hamamatsuarena_renewalconcept1.pdf",
+              "https://www.chage-aska.net/history/1990.php"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第2グループ第3段階。開館年と建築年月日を分離。席数は仮設席等を含む施設構成値で、公演ごとの実使用席数ではない。"
       }
     },
     {
@@ -31048,16 +32157,103 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1984年4月9日開館、2026年3月31日閉館。勤労青少年ホームへの機能統合。館長告知と市の事後評価による。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "静岡県浜松市中央区城北一丁目8番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.workn.or.jp/u_hall/news/2025/05/post_5.php",
+            "https://www.city.hamamatsu.shizuoka.jp/sangyosomu/shiteikanri/r7hyoka/uhall.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1984年4月9日：開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.workn.or.jp/u_hall/news/2025/05/post_5.php"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-04-09",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2026年3月31日：閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.workn.or.jp/u_hall/news/2025/05/post_5.php",
+              "https://www.city.hamamatsu.shizuoka.jp/sangyosomu/shiteikanri/r7hyoka/uhall.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2026-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2026年：解体工事契約・工事案内あり。契約工期は2028年1月21日までだが、解体完了実績ではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2026",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定椅子549席＋車いす席3席＝合計552席。552席すべてを固定席とはしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.workn.or.jp/u_hall/news/2025/05/post_5.php"
+            ],
+            "spaceName": "ホール",
+            "value": 549,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "車いす席3席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.workn.or.jp/u_hall/news/2025/05/post_5.php"
+            ],
+            "spaceName": "ホール",
+            "value": 3,
+            "unit": "seats",
+            "capacityType": "wheelchair_spaces"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "勤労会館機能はアイミティ浜松へ統合。機能移転であり、物理的な後継建物・同一施設ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/sangyosomu/shiteikanri/r7hyoka/uhall.html"
+            ]
+          },
+          {
+            "text": "解体契約上の工期末は2028年1月21日。2026年12月5日時点で解体完了・跡地利用は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第5グループ第3段階。開館・閉館、固定席549と車いす席3、解体契約と完了実績を分離。"
       }
     },
     {
@@ -31076,16 +32272,109 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：浜松市史で1961年の市民会館整備を確認。後の教育文化会館（はまホール、2015年閉館）に関する劇場資料も照合。アクトシティ浜松とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "1961年7月1日：浜松市民会館の落成祝賀式。一般利用開始日・初回公演日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://adeac.jp/hamamatsu-city/texthtml/d100050/mp010050-100050/ht002570"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "1961-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1995年4月1日：浜松市教育文化会館（愛称・はまホール）として再オープン。同一建物の改修後の名称・用途。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://adeac.jp/hamamatsu-city/texthtml/d100040/mp010040-100040/ht203710"
+            ],
+            "eventCode": "reopened",
+            "date": "1995-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2015年3月末：休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://adeac.jp/hamamatsu-city/texthtml/d100040/mp010040-100040/ht203710"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2015-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2019年12月：旧教育文化会館の条例廃止。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/175666/a_r089tgian.pdf"
+            ],
+            "eventCode": "abolition",
+            "date": "2019-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2024年：解体工事契約。2026年7月の契約変更資料あり。契約・工期と解体完了実績は別。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/175666/a_r089tgian.pdf"
+            ],
+            "eventCode": "other",
+            "date": "2024",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定席1,500席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://gikyokutosyokan.com/venues/hamamatsu-shimin"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1961年7月1日は落成祝賀式であり、一般利用開始日・初回公演日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://adeac.jp/hamamatsu-city/texthtml/d100050/mp010050-100050/ht002570"
+            ]
+          },
+          {
+            "text": "2026年7月31日は契約上の工期末であり、解体完了日ではない。2026年12月5日時点で解体完了・跡地現況は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamamatsu.shizuoka.jp/documents/175666/a_r089tgian.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "静岡県第5グループ第3段階。落成祝賀式・再オープン・休館・条例廃止・解体契約を別事象として記録。解体完了は未確認。"
       }
     },
     {
