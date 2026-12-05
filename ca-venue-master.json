@@ -34761,16 +34761,108 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市・社会福祉協議会公式で御薗町長屋の施設と多目的ホールを確認。開館時期・公演時のホール区分は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：伊勢市条例に合併前の1992年御薗村条例第13号の記載あり。施設設置の時期を支持するが、実際の開館日と公演時のホール区分は未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式の2025年6月21日告知はハートプラザみその。指定管理者案内による多目的ホールの愛称変更は2025年10月1日以降。登録公演に後年の愛称を付けない。開館日は未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：正規販売元の2025年6月21日から22日の公演案内にハートプラザみそのを確認。既存公式資料を補強するが実際の使用室と開館日は未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：市・指定管理者の施設案内と2025年6月21日Chage公式・販売元の施設名が一致。施設単位で確認。使用室・開館日未確定、後年の愛称は付けない。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": {
+          "value": "三重県伊勢市小俣町元町536番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.ise.mie.jp/",
+            "https://ise-shakyo.jp/service/misono.html"
+          ],
+          "note": "現行施設案内に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "福祉棟・多目的ホールの建築完成日。1992年6月30日。開館日を示す日付ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1992-06-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "ホール愛称「ウェルフェアホール」の適用開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ],
+            "eventCode": "name_changed",
+            "date": "2025-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "多目的ホール：座席数264席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ],
+            "spaceName": "多目的ホール",
+            "value": 264,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "補助椅子120脚。固定席数とは区別して記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ],
+            "spaceName": "多目的ホール（補助椅子）",
+            "value": 120,
+            "unit": "chairs",
+            "capacityType": "supplemental_seating"
+          },
+          {
+            "text": "施設案内に収容人数400人との記載があるが、264席・補助椅子120脚との差異の説明は未確認。別数値として保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ],
+            "spaceName": "多目的ホール（案内上の収容人数）",
+            "value": 400,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "開館日は未確認。1992年6月30日は建築完成日としてのみ扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ]
+          },
+          {
+            "text": "収容人数400人と座席264席・補助椅子120脚の関係は未確認。根拠のない合算・推定を行わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.ise.mie.jp/",
+              "https://ise-shakyo.jp/service/misono.html"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。建築完成日と開館日を区別。座席数・補助椅子・案内上の収容人数の差異は未解決のまま保持。"
       }
     },
     {
@@ -34788,16 +34880,133 @@
       "verification": "provisional-location",
       "note": "【従前の備考】伊勢市の観光文化会館が候補。1982年の表記との同一性未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補の伊勢市観光文化会館は1971年8月25日開館。登録名との同一性を公演時資料で確認するまで暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県伊勢市岩渕一丁目13番15号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ise-kanbun.jp/about/outline/",
+            "https://www.zenkoubun.jp/search/hall_0240826.html"
+          ],
+          "note": "現行施設の所在地。旧伊勢会館とは施設段階を区別。"
+        },
+        "timeline": [
+          {
+            "text": "前身の伊勢会館が開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1957",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧伊勢会館を取り壊し、新会館建設に着手。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "demolition",
+            "date": "1970",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "新会館の建設工事完了。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1971-07-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "伊勢市観光文化会館として開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-08-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "全面改装工事期間。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "renovation",
+            "date": "1999-07-15",
+            "datePrecision": "day",
+            "endDate": "2001-03-05",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "改装後の会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "reopened",
+            "date": "2001-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "命名権による愛称の使用開始。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ],
+            "eventCode": "name_changed",
+            "date": "2017-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現施設の沿革と、過去の公演記録に記載された「伊勢観光会館」の会場同一性は別項目。公演ごとに当時のチラシ・プログラム等で確認し、一括して会場名を置換しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.ise-kanbun.jp/about/outline/",
+              "https://www.zenkoubun.jp/search/hall_0240826.html"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。前身伊勢会館と現施設の沿革を区別。過去公演の会場同定は個別確認を要するため部分確認。"
       }
     },
     {
@@ -34815,16 +35024,81 @@
       "verification": "confirmed",
       "note": "現自治体は志摩市（旧浜島町）。当該公演のシリーズ所属は別途保留。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "outdoor_venue",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
         "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "第1回合歓フェスティバルの会場として使用。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamaha-mf.or.jp/history/e-history/nemu_sf/",
+              "https://www.chage-aska.net/history/",
+              "https://www.nemuresort.com/"
+            ],
+            "eventCode": "venue_used",
+            "date": "1975-04-27",
+            "datePrecision": "day",
+            "endDate": "1975-04-29",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "合歓スプリング・フェスティバル'83。チャゲ＆飛鳥の出演を確認。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamaha-mf.or.jp/history/e-history/nemu_sf/",
+              "https://www.chage-aska.net/history/",
+              "https://www.nemuresort.com/"
+            ],
+            "eventCode": "venue_used",
+            "date": "1983-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "合歓スプリング・フェスティバル'84の会場として使用。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamaha-mf.or.jp/history/e-history/nemu_sf/",
+              "https://www.chage-aska.net/history/",
+              "https://www.nemuresort.com/"
+            ],
+            "eventCode": "venue_used",
+            "date": "1984-05-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "ヤマハ音楽振興会の「合歓スプリング・フェスティバル'86」ページは、ページタイトルと本文開催日（1985年5月4日）が不一致。1986年の開催実績として採用せず、年を未確定とする。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamaha-mf.or.jp/history/e-history/nemu_sf/",
+              "https://www.chage-aska.net/history/",
+              "https://www.nemuresort.com/"
+            ]
+          },
+          {
+            "text": "野外ホールの建設・開設日、閉鎖・撤去日、現在の状態、客席数・収容人数、現NEMU RESORT敷地内の正確な位置は未確認。",
+            "verification": "uninspected",
+            "sources": [
+              "https://www.yamaha-mf.or.jp/history/e-history/nemu_sf/",
+              "https://www.chage-aska.net/history/",
+              "https://www.nemuresort.com/"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。過去の使用実績を確認。施設自体の沿革・現況・位置・収容規模は未確認。"
       }
     },
     {
@@ -34842,16 +35116,63 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1994年開館の三重県総合文化センター内文化会館。津市。ホール未指定の記録は施設単位とし、大・中ホール指定のグループとは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_complex_hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県津市一身田上津部田1234番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.center-mie.or.jp/",
+            "https://www.pref.mie.lg.jp/"
+          ],
+          "note": "三重県総合文化センター内。"
+        },
+        "timeline": [
+          {
+            "text": "三重県総合文化センターの建物竣工。三重県文化会館の各ホール個別の初使用日を示すものではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/",
+              "https://www.pref.mie.lg.jp/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1994-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "三重県総合文化センター／三重県文化会館が開館。個別ホールの初使用日とは区別する。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/",
+              "https://www.pref.mie.lg.jp/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-10-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大ホール・中ホールの個別の初使用日・供用開始日は未確認。親施設の開館日を各ホールの日付として転用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/",
+              "https://www.pref.mie.lg.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。親施設の竣工・開館を記録し、各ホールの個別初使用日は未確認として分離。"
       }
     },
     {
@@ -34870,16 +35191,86 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1994年開館の三重県総合文化センター内文化会館の大ホール。津市。ホール未指定・中ホールとは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県津市一身田上津部田1234番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+            "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+          ],
+          "note": "三重県総合文化センター内。"
+        },
+        "timeline": [
+          {
+            "text": "音響設備改修。音響卓からスピーカーまでの機材更新と補強スピーカー設置。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "2016-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常客席数1,903席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1903,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "1階席のみ利用時1,171席（車いす使用者用8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+            ],
+            "spaceName": "大ホール（1階席のみ）",
+            "value": 1171,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "オーケストラピット全使用時1,705席（車いす使用者用8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット全使用）",
+            "value": 1705,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホール単独の開館日・初使用日は未確認。親施設の1994年開館日をそのまま転用しない。現行座席仕様が供用開始当初から同一だったかも未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall01.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall01.html"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。現行席数・利用形態別席数・2016年3月音響改修を確認。ホール個別初使用日は未確認。"
       }
     },
     {
@@ -34897,16 +35288,112 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：三重県総合文化センターは1994年10月7日開館。文化会館棟の中ホールを公式施設案内で確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "conflict",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県津市一身田上津部田1234番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+            "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+            "https://www.center-mie.or.jp/guide/hallseat.html",
+            "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+          ],
+          "note": "三重県総合文化センター内。"
+        },
+        "timeline": [
+          {
+            "text": "音響改修。音響卓からスピーカーまでの機材を一新し、バルコニー席の音響を改善。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "2017-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行施設案内・貸館案内・2025年版利用案内に記載された通常席数968席（1階766席・2階202席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ],
+            "spaceName": "中ホール",
+            "value": 968,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "公式ホール座席表案内ページには960席との記載。968席との不一致理由は未確認。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ],
+            "spaceName": "中ホール（座席表ページ記載）",
+            "value": 960,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "貸館案内に記載されたオーケストラピット全使用時788席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ],
+            "spaceName": "中ホール（オーケストラピット全使用）",
+            "value": 788,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "東芝ライテック技術資料に記載されたオーケストラピット使用時780席。788席との差異理由は未確認。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ],
+            "spaceName": "中ホール（技術資料記載）",
+            "value": 780,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "中ホール単独の開館日・初使用日は未確認。通常席数960席／968席、オーケストラピット使用時780席／788席の差異は資料記載のまま保持し、理由を推定して統一しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.center-mie.or.jp/guide/bunka/detail/hall02.html",
+              "https://www.center-mie.or.jp/rental/institution/detail/hall02.html",
+              "https://www.center-mie.or.jp/guide/hallseat.html",
+              "https://www.tlt.co.jp/tlt/products/art/facilities/stage/pdf/miebunkakaikan.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。968席を現行案内値として採用しつつ、960席およびピット780/788席の資料差異を明示。ホール個別初使用日は未確認。"
       }
     },
     {
@@ -34923,16 +35410,103 @@
       "verification": "confirmed",
       "note": "1982年8月開館。旧市民会館表記と混同しない。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": {
+          "value": "三重県四日市市安島二丁目5番3号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0240831.html",
+            "https://yonbun.com/info/162/",
+            "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+          ],
+          "note": "現・四日市市文化会館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "四日市市文化会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "給排水管改修等工事のため全館休館・全施設貸館停止。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2025-10-01",
+            "datePrecision": "day",
+            "endDate": "2026-09-30",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "第1ホール1,786席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ],
+            "spaceName": "第1ホール",
+            "value": 1786,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "第2ホール593席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ],
+            "spaceName": "第2ホール",
+            "value": 593,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2026年12月5日時点で、休館予定期間終了後の工事完了・再開館・貸館再開を明確に確認できる公式告知を確認できていない。予定期間終了を実際の再開と同一視せず、現況は未確認とする。",
+            "verification": "uninspected",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ]
+          },
+          {
+            "text": "設備更新履歴は、実施が明記された工事と計画・設計段階の記載を区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://yonbun.com/info/162/",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000530/simple/2021siryou2.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1982年8月1日開館と全館休館期間を確認。休館後の実際の再開状況は未確認。"
       }
     },
     {
@@ -34951,16 +35525,172 @@
       "verification": "confirmed",
       "note": "【従前の備考】第1と第一の表記差。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1982年8月1日開館。第1ホールを施設公式案内で確認。第一ホールは数字表記差。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "address": {
+          "value": "三重県四日市市安島二丁目5番3号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://yonbun.com/facilities/overview/1st-hall/",
+            "https://yonbun.com/info/162/",
+            "https://www.zenkoubun.jp/search/hall_0240831.html",
+            "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+          ],
+          "note": "四日市市文化会館内。"
+        },
+        "timeline": [
+          {
+            "text": "第1ホールの照明設備更新（四日市市資料の記載は平成10年度）。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "1998",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "第1ホールの調光設備更新。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "2000-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "客席照明のLED化。資料上、2018年・2019年の実施記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "2018",
+            "datePrecision": "year",
+            "endDate": "2019",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "舞台照明LED化・デジタルシステム対応を含む更新。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "2022-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "全館休館（給排水管改修等工事）。第1ホールも対象。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "eventCode": "renovation_closure",
+            "date": "2025-10-01",
+            "datePrecision": "day",
+            "endDate": "2026-09-30",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "総席数1,786席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "spaceName": "第1ホール",
+            "value": 1786,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "1階席1,246席（車いす席10席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "spaceName": "第1ホール（1階）",
+            "value": 1246,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "2階席540席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ],
+            "spaceName": "第1ホール（2階）",
+            "value": 540,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "第1ホール単独の開館日・初使用日は未確認。2025年10月〜2026年9月の全館休館後に利用が実際に再開した日は未確認。",
+            "verification": "uninspected",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ]
+          },
+          {
+            "text": "1998年度の照明設備更新と2000年3月の調光設備更新は、対象範囲の関係が未確認のため別々の履歴として保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonbun.com/facilities/overview/1st-hall/",
+              "https://yonbun.com/info/162/",
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://www.tlt.co.jp/tlt/lighting_design/proposal/lighting_scene_download/pdf/lighting_scene_022.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1,786席と内訳、設備更新履歴、全館休館期間を記録。ホール個別初使用日・休館後再開日は未確認。"
       }
     },
     {
@@ -34978,16 +35708,61 @@
       "verification": "provisional-location",
       "note": "1981年記録は現文化会館の開館前。1987年記録も含め施設同一性保留。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市公式年表の文化会館開館は1982年8月。既存の1981年公演と矛盾するため現在の文化会館への統合を行わない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "secondary_confirmed",
         "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "旧市民ホールは1959年建設、1,501席と中京大学リポジトリ掲載の劇場・ホール調査資料に記載。正式名称・開館日を示す一次資料は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000141/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1959",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧市民ホールの資料記載席数1,501席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000141/"
+            ],
+            "spaceName": "旧市民ホール",
+            "value": 1501,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧市民ホールの正式名称・所在地詳細、閉館日、解体日、跡地利用は未確認。資料上の名称「市民ホール」とマスター登録名「四日市市民会館」の正式な名称関係も未確定。",
+            "verification": "uninspected",
+            "sources": [
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000141/"
+            ]
+          },
+          {
+            "text": "1981年公演記録は現・四日市市文化会館の1982年開館前にあたるため、現施設へ統合しない。1987年公演記録も当時資料による会場同定が必要。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf",
+              "https://www.city.yokkaichi.lg.jp/www/contents/1001000000141/"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1959年建設・1,501席の旧市民ホール候補を記録。正式名称・所在地・閉館解体・跡地は未確認。現施設とは統合しない。"
       }
     },
     {
@@ -35004,16 +35779,82 @@
       "verification": "provisional-location",
       "note": "【従前の備考】現文化会館の別表記候補。未統合。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補の正式名称は四日市市文化会館、1982年8月1日開館。登録名との同一性、開催年の整合性は要照合。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県四日市市安島二丁目5番3号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0240831.html",
+            "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+          ],
+          "note": "現・四日市市文化会館と同一住所。歴史的表記と現行正式名称の関係は個別公演ごとに確認する。"
+        },
+        "timeline": [
+          {
+            "text": "現・四日市市文化会館の開館日。歴史的資料に「四日市市民文化会館」の表記が見られるが、現行正式名称は「四日市市文化会館」。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "第1ホール1,786席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+            ],
+            "spaceName": "第1ホール",
+            "value": 1786,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "第2ホール593席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+            ],
+            "spaceName": "第2ホール",
+            "value": 593,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "「四日市市民文化会館」は現・四日市市文化会館を指す歴史的表記・別表記候補として整合するが、ID統合・公演記録の一括移動は行わない。個々の公演は当時のチラシ・プログラム等で確認する。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+            ]
+          },
+          {
+            "text": "各ホールの個別初使用日は未確認。親施設の開館日と同一視しない。",
+            "verification": "uninspected",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0240831.html",
+              "https://chukyo-u.repo.nii.ac.jp/record/16242/files/KJ00004214999.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。現・四日市市文化会館と歴史的表記の整合を記録。ID統合・公演記録移動は保留。"
       }
     },
     {
@@ -35031,16 +35872,178 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1988年4月24日開館。けやきホールを確認。現愛称ハヤシユナイテッド文化ホール鈴鹿。鈴鹿市民会館とは別。愛称開始日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "三重県鈴鹿市飯野寺家町810番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+            "https://www.zenkoubun.jp/search/hall_0240837.html",
+            "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+            "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+            "https://www.suzuka-hall.jp/cultual-hall/about",
+            "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+          ],
+          "note": "鈴鹿市文化会館・けやきホール。鈴鹿市民会館とは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "鈴鹿市文化会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1988-04-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修工事が完了。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "eventCode": "renovation_completed",
+            "date": "2024-07-19",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "竣工式・記念セレモニーを実施。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "eventCode": "ceremony",
+            "date": "2024-07-19",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "一般向けリニューアルオープンイベント開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "eventCode": "reopened",
+            "date": "2024-07-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "愛称「ハヤシユナイテッド文化ホール鈴鹿」の使用開始。条例上の正式名称は変更せず。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "eventCode": "name_changed",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "けやきホールの現行席数466席（親子席7席・車いす席3席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "spaceName": "けやきホール",
+            "value": 466,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "全国公立文化施設協会の施設情報には506席との記載が残る。現行公式案内等の466席との差異理由は未確認。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ],
+            "spaceName": "けやきホール（旧資料記載）",
+            "value": 506,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行の市・施設公式案内および2026年版ホール便覧で466席を確認。506席は別資料に残る数値として差異を保持し、理由は断定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ]
+          },
+          {
+            "text": "鈴鹿市民会館（現・イスのサンケイホール鈴鹿、神戸一丁目18番18号）とは別施設。混同・統合しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.suzuka.lg.jp/shisei/shisetsu/1004346/1010343.html",
+              "https://www.zenkoubun.jp/search/hall_0240837.html",
+              "https://www.city.suzuka.lg.jp/shisei/mayor/1005122/1011323/1013113/1013628.html",
+              "https://www.city.suzuka.lg.jp/bunka/bunka/1013862/1014500.html",
+              "https://www.suzuka-hall.jp/cultual-hall/about",
+              "https://jfm.or.jp/yearbook/pdf/ensou2026hall_v1.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "三重県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1988年開館、2024年改修・竣工式・一般向け再開、2025年愛称開始を記録。現行466席と旧資料506席の差異を保持。"
       }
     },
     {
