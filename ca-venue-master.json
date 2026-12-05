@@ -36064,16 +36064,114 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1998年9月5日開館。大津市打出浜。大・中・小ホールを備え、登録名にホール指定のない公演は断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県大津市打出浜15-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.biwako-hall.or.jp/about",
+            "https://www.biwako-hall.or.jp/news/renovation",
+            "https://www.pref.shiga.lg.jp/sa00/29057.html",
+            "https://www.zenkoubun.jp/search/hall_0250851.html"
+          ],
+          "note": "滋賀県立芸術劇場びわ湖ホール。施設全体の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "施設開館。滋賀県立芸術劇場びわ湖ホール。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-09-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修工事に伴う全館休館開始。2028年2月末までの予定で、再開館は2028年3月以降の予定。閉館・廃止ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-07-01",
+            "datePrecision": "day",
+            "endDate": "2028-02",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,848席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1848,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：804席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 804,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：323席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 323,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大規模改修では建築物・舞台機構等の老朽化、特定天井改修、客席配置・設備・バリアフリー対応等が対象。工事完了・再開館実績は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about",
+              "https://www.biwako-hall.or.jp/news/renovation",
+              "https://www.pref.shiga.lg.jp/sa00/29057.html",
+              "https://www.zenkoubun.jp/search/hall_0250851.html"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。施設全体の開館日・住所・3ホールの席数を確認。2026-07-01からの全館休館は2028年2月末までの予定であり、閉館扱いにしない。"
       }
     },
     {
@@ -36091,16 +36189,94 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1998年9月5日開館。大ホールは中・小ホールと別区分。2026年7月1日から全館改修休館、2028年2月末まで予定（閉館ではない）。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県大津市打出浜15-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+            "https://www.biwako-hall.or.jp/about/rental-theater",
+            "https://www.biwako-hall.or.jp/news/renovation"
+          ],
+          "note": "滋賀県立芸術劇場びわ湖ホール内の大ホール。"
+        },
+        "timeline": [
+          {
+            "text": "施設全体の開館日。大ホール単独の別個の開場日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+              "https://www.biwako-hall.or.jp/about/rental-theater",
+              "https://www.biwako-hall.or.jp/news/renovation"
+            ],
+            "eventCode": "facility_opening",
+            "date": "1998-09-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設全体の大規模改修に伴い全館休館。2028年2月末までの予定。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+              "https://www.biwako-hall.or.jp/about/rental-theater",
+              "https://www.biwako-hall.or.jp/news/renovation"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-07-01",
+            "datePrecision": "day",
+            "endDate": "2028-02",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常時1,848席（車椅子席4席を含む）。階別の一般席合計1,844席に車椅子席4席を加えた総数。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+              "https://www.biwako-hall.or.jp/about/rental-theater",
+              "https://www.biwako-hall.or.jp/news/renovation"
+            ],
+            "spaceName": "大ホール（通常時）",
+            "value": 1848,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "オーケストラピット設営時1,712席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+              "https://www.biwako-hall.or.jp/about/rental-theater",
+              "https://www.biwako-hall.or.jp/news/renovation"
+            ],
+            "spaceName": "大ホール（オーケストラピット設営時）",
+            "value": 1712,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体ID jp-kinki-013とは別のホール単位ID。施設数の二重計上を避け、ホール指定の公演記録単位として維持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.biwako-hall.or.jp/about/facility/main-theatre",
+              "https://www.biwako-hall.or.jp/about/rental-theater",
+              "https://www.biwako-hall.or.jp/news/renovation"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。通常1,848席、オーケストラピット時1,712席。通常席数には車椅子席4席を含む。施設全体と別のホール単位。"
       }
     },
     {
@@ -36117,24 +36293,130 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1979年5月21日開館。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県近江八幡市出町366番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0250856.html",
+            "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+            "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+            "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+            "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+          ],
+          "note": "〒523-0892。"
+        },
+        "timeline": [
+          {
+            "text": "近江八幡市文化会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-05-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "長寿命化改修工事に伴い大ホールを閉鎖して運営した期間。2024年度主要施策資料では2025年2月からの閉鎖を記載。工事全体の完了日は未確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2025-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：定員1,130名。2025年9月からの座席表。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1130,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：常時200席（移動席・非固定式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 200,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：最大約230席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ],
+            "spaceName": "小ホール（最大時）",
+            "value": 230,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建築後45年経過時点で施設・設備の老朽化が指摘され、長寿命化改修工事を実施。工事の全期間・全項目・完了日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250856.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/1231.html",
+              "https://www.city.omihachiman.lg.jp/soshiki/kaikan/2/29811.html",
+              "https://www.city.omihachiman.lg.jp/material/files/group/104/daihallzasekinew.pdf",
+              "https://www.city.omihachiman.lg.jp/material/files/group/111/00_R6syuyosesaku_zigyoichiran.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1979-05-21開館。大ホール1,130名、小ホール常時200席・最大約230席。長寿命化改修の全工程・完了日は未確認。"
       }
     },
     {
       "id": "jp-kinki-016",
       "prefecture": "滋賀県",
       "municipality": "栗東市",
-      "name": "栗東芸術文化会館さきら大ホール",
+      "name": "栗東芸術文化会館さきら・大ホール",
       "aliases": [
+        "栗東芸術文化会館さきら・大ホール",
         "栗東芸術文化会館さきら大ホール"
       ],
       "sources": [
@@ -36144,16 +36426,108 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1999年10月1日開館。大ホールは中・小ホールと別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県栗東市綣二丁目1番28号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.sakira-ritto.net/about/outline/",
+            "https://www.sakira-ritto.net/about/hall_big/",
+            "https://www.zenkoubun.jp/search/hall_0250878.html",
+            "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+          ],
+          "note": "栗東芸術文化会館さきら内の大ホール。〒520-3031。"
+        },
+        "timeline": [
+          {
+            "text": "栗東芸術文化会館さきらが開館。大ホール単独の別個の開場日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ],
+            "eventCode": "facility_opening",
+            "date": "1999-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常時810席（1階682席、バルコニー114席、車椅子席6席、可動席8席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ],
+            "spaceName": "大ホール（通常時）",
+            "value": 810,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "全車椅子席対応時808席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ],
+            "spaceName": "大ホール（全車椅子席対応時）",
+            "value": 808,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "オーケストラピット対応時682席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット対応時）",
+            "value": 682,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "親子室10席・PA席16席対応の記載はあるが、通常時810席に加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ]
+          },
+          {
+            "text": "滋賀県紹介ページには固定席796席等の異なる内訳が掲載される。施設公式案内・公文協の810席との差の理由は未確認。数値差を保持する。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.sakira-ritto.net/about/outline/",
+              "https://www.sakira-ritto.net/about/hall_big/",
+              "https://www.zenkoubun.jp/search/hall_0250878.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18584.html"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。表示名に全角中黒を適用し、旧表示名をaliasesに保持。通常810席、全車椅子席対応808席、オーケストラピット時682席。県ページの796席等との資料差は未解決。"
       }
     },
     {
@@ -36172,16 +36546,50 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：販売元の会場案内で施設を確認。開業・移転時期の運営者資料は未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式公演アーカイブとファンクラブ案内で2026年6月14日の滋賀B-FLAT。開業時期は未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：販売元の所在地情報と2026年6月14日Chage公式公演アーカイブ・FC案内の会場名が一致。開業日は別課題。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県大津市浜大津2丁目3-11 パークサイドARK21ビル6階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://eplus.jp/sf/venue/5200120",
+            "https://t.pia.jp/pia/venue/venue.do?venueCd=LSCB"
+          ],
+          "note": "〒520-0047。正規販売元の会場案内で確認。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現行の公演会場として利用されていることを正規販売元の会場案内・公演掲載で確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://eplus.jp/sf/venue/5200120",
+              "https://t.pia.jp/pia/venue/venue.do?venueCd=LSCB"
+            ]
+          },
+          {
+            "text": "1999年開業・収容人数300人は二次資料に記載があるが、運営者・施設公式の一次資料で裏付けられていないため確定値として採用しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.livewalker.com/web/detail/8230",
+              "https://eventerlog.com/en/venues/ee7938dc-9607-48d0-981b-e826f2b11c23"
+            ]
+          },
+          {
+            "text": "改修・休業・移転履歴は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://eplus.jp/sf/venue/5200120",
+              "https://t.pia.jp/pia/venue/venue.do?venueCd=LSCB"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。所在地と現行利用を確認。1999年開業・300人は二次資料のみのため確定値にしない。"
       }
     },
     {
@@ -36198,24 +36606,77 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1986年11月23日開館。守山市市民文化会館。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県守山市三宅町125番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0250862.html",
+            "https://moriyamabuntai.com/wp/hall_schedule/",
+            "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/013/336/kohor070815thumbnail_3.pdf.pdf",
+            "https://www.city.moriyama.lg.jp/shichoushitsu/shiseihoushin/1014271/1014395.html",
+            "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/011/060/07yosan.pdf"
+          ],
+          "note": "守山市市民文化会館。通称・施設呼称は守山市民ホール。"
+        },
+        "timeline": [
+          {
+            "text": "守山市市民文化会館（守山市民ホール）が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250862.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1986-11-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修に伴う全館休館予定。市公式案内の予定期間は2027-04-01〜2029-10-31。進捗により変更の可能性があり、実績ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://moriyamabuntai.com/wp/hall_schedule/",
+              "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/013/336/kohor070815thumbnail_3.pdf.pdf",
+              "https://www.city.moriyama.lg.jp/shichoushitsu/shiseihoushin/1014271/1014395.html",
+              "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/011/060/07yosan.pdf"
+            ],
+            "eventCode": "planned_closure",
+            "date": "2027-04-01",
+            "datePrecision": "day",
+            "endDate": "2029-10-31",
+            "endDatePrecision": "day"
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大規模改修は2027年度着工、2029年秋の開館を目指す計画。2026年度は実施設計等の工程。工事完了・再開館の実績は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/013/336/kohor070815thumbnail_3.pdf.pdf",
+              "https://www.city.moriyama.lg.jp/shichoushitsu/shiseihoushin/1014271/1014395.html",
+              "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/011/060/07yosan.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。正式名称は守山市市民文化会館、通称は守山市民ホール。1986-11-23開館。2027-04-01〜2029-10-31は休館予定であり、実績と混同しない。"
       }
     },
     {
       "id": "jp-kinki-019",
       "prefecture": "滋賀県",
       "municipality": "守山市",
-      "name": "守山市民ホール 大ホール",
+      "name": "守山市民ホール・大ホール",
       "aliases": [
+        "守山市民ホール・大ホール",
         "守山市民ホール 大ホール"
       ],
       "sources": [
@@ -36224,16 +36685,106 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1986年11月23日開館。大ホールは小ホールと別区分。対象記録は開催予定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県守山市三宅町125番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://moriyamabuntai.com/wp/hall_schedule/",
+            "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_FLOOR.pdf",
+            "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_BUTAI_B.pdf",
+            "https://www.zenkoubun.jp/search/hall_0250862.html",
+            "https://www.pref.shiga.lg.jp/shiga-art/18583.html"
+          ],
+          "note": "守山市民ホール内の大ホール。"
+        },
+        "timeline": [
+          {
+            "text": "施設全体の開館日。大ホール単独の別個の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250862.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18583.html"
+            ],
+            "eventCode": "facility_opening",
+            "date": "1986-11-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設全体の大規模改修に伴う休館予定。2027-04-01〜2029-10-31。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://moriyamabuntai.com/wp/hall_schedule/",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_FLOOR.pdf",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_BUTAI_B.pdf"
+            ],
+            "eventCode": "planned_closure",
+            "date": "2027-04-01",
+            "datePrecision": "day",
+            "endDate": "2029-10-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "施設公式の現行予約案内・客席図面・舞台平面図に記載された定員・定席1,300。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://moriyamabuntai.com/wp/hall_schedule/",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_FLOOR.pdf",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_BUTAI_B.pdf"
+            ],
+            "spaceName": "大ホール（現行公式案内）",
+            "value": 1300,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "全国公立文化施設協会・滋賀県文化芸術ポータルには1,306席との記載。現行公式1,300との差の理由は未確認。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0250862.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18583.html"
+            ],
+            "spaceName": "大ホール（公文協・県ポータル記載）",
+            "value": 1306,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧表示名「守山市民ホール 大ホール」をaliasesに保持。施設全体ID jp-kinki-018とは別のホール単位ID。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://moriyamabuntai.com/wp/hall_schedule/",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_FLOOR.pdf",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_BUTAI_B.pdf",
+              "https://www.zenkoubun.jp/search/hall_0250862.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18583.html"
+            ]
+          },
+          {
+            "text": "1,300と1,306の数値差は資料相違として保持し、差の理由・対象時点・数え方は推定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_FLOOR.pdf",
+              "https://moriyamabuntai.com/wp/wp-content/uploads/PDF/LHALL_BUTAI_B.pdf",
+              "https://www.zenkoubun.jp/search/hall_0250862.html",
+              "https://www.pref.shiga.lg.jp/shiga-art/18583.html"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。表示名に全角中黒を適用し旧表記をaliasesに保持。現行公式案内1,300、全国公立文化施設協会・県ポータル1,306の資料差を保持。"
       }
     },
     {
@@ -36252,16 +36803,93 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1975年4月3日開館。大津市島の関。大・小ホールを備える施設として集計し、使用ホールは断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県大津市島の関14番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.otsu-city.net/shiminkaikan/civic-hall/sisetu.html",
+            "https://www.zenkoubun.jp/search/hall_0250853.html"
+          ],
+          "note": "〒520-0042。"
+        },
+        "timeline": [
+          {
+            "text": "大津市民会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.otsu-city.net/shiminkaikan/civic-hall/sisetu.html",
+              "https://www.zenkoubun.jp/search/hall_0250853.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1975-04-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：最大収容人員1,300名（固定席1,200席・可動100席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.otsu-city.net/shiminkaikan/civic-hall/sisetu.html",
+              "https://www.zenkoubun.jp/search/hall_0250853.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1300,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "大ホール：オーケストラピット使用時1,200名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.otsu-city.net/shiminkaikan/civic-hall/sisetu.html",
+              "https://www.zenkoubun.jp/search/hall_0250853.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット使用時）",
+            "value": 1200,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "小ホール：収容人員200名（移動席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.otsu-city.net/shiminkaikan/civic-hall/sisetu.html",
+              "https://www.zenkoubun.jp/search/hall_0250853.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 200,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2026年4月1日更新の市公式随意契約締結結果に「空調用熱源設備（吸収冷温水機1号機）更新業務」の契約公表あり。施工完了日・供用開始日は未確認で、完了済み改修として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.otsu.lg.jp/b/nk/kk/zk/010/52544.html"
+            ]
+          },
+          {
+            "text": "包括外部監査では施設・設備の老朽化、修繕計画、舞台音響設備の資産管理に関する所見がある。特定の改修完了履歴には変換しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.otsu.lg.jp/material/files/group/54/R7houkatsugaibukansahoukoku.pdf",
+              "https://www.city.otsu.lg.jp/material/files/group/115/05r6otsusiminkaikan.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1975-04-03開館。大ホール最大1,300名（固定1,200・可動100）、小ホール200名。空調熱源設備更新は契約公表まで確認、工事完了は未確認。"
       }
     },
     {
@@ -36279,16 +36907,78 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市の文化芸術ビジョンに1965年建設、2008年老朽化により閉館と記載。長浜文化芸術会館とは別施設。開館日・閉館日は未確定。 市資料のテキスト取得済み、原ページ画像未取得のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：1965〜2008年の旧市民会館の所在地に言及する地域史記事を確認。前回の市資料原ページ画像の確認は未了であり暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "demolished",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "長浜市民会館の建設。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000011/11253/art-vision.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1965",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "老朽化により閉館。市広報は2008年9月末閉館と記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000000/323/017730-000001.pdf"
+            ],
+            "eventCode": "closed",
+            "date": "2008-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "条例上の廃止日。閉館時期とは別項目。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000000/323/017730-000001.pdf"
+            ],
+            "eventCode": "abolished",
+            "date": "2008-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧建物解体後、跡地はコープながはま店として活用された。解体着工日・完了日、店舗の正確な開業日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000002/2175/04-1R51shiryoumatome.pdf"
+            ]
+          },
+          {
+            "text": "長浜市資料は「長浜地域で、当時最多の客席数」と説明するが、具体的な席数・ホール構成は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000011/11253/art-vision.pdf"
+            ]
+          },
+          {
+            "text": "旧敷地の売却対象地番は宮司町字北走1200番。売却対象地の地番であり、当時の住居表示・会館代表住所としては扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000006/6242/190401-0.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1965年建設、2008年9月末閉館、2008-10-01条例廃止。旧建物解体後の跡地活用を確認。具体的客席数・当時住所・解体日・店舗開業日は未確認。既存verification（provisional-location）は変更しない。"
       }
     },
     {
@@ -36306,16 +36996,112 @@
       "verification": "confirmed",
       "note": "【従前の備考】延暦寺の所在地は大津市。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：現大講堂は1964年に山麓坂本の讃仏堂を移築（寺院公式）。旧大講堂は1956年焼失との資料。移築月日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "conflict",
+        "category": "historic_site",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "滋賀県大津市坂本本町",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328",
+            "https://online.bunka.go.jp/db/heritages/detail/122337",
+            "https://www.hieizan.or.jp/grounds/toudou.html",
+            "https://crd.ndl.go.jp/reference/entry/index.php?id=1000102483&page=ref_view"
+          ],
+          "note": "文化庁データベースで確認できる所在地。番地を含む代表住所は未確認。"
+        },
+        "timeline": [
+          {
+            "text": "現存建物の建築年代。1634年（寛永11年）。現在地への移築年とは別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328",
+              "https://online.bunka.go.jp/db/heritages/detail/122337"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1634",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "現在地への移築。文化庁データベース・文化遺産オンライン・滋賀県立図書館レファレンス回答は1963年、延暦寺公式は1964年と記載。資料相違を保持。",
+            "type": "relocation",
+            "verification": "conflict",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328",
+              "https://online.bunka.go.jp/db/heritages/detail/122337",
+              "https://www.hieizan.or.jp/grounds/toudou.html",
+              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000102483&page=ref_view"
+            ],
+            "eventCode": "relocated",
+            "date": "1963",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大講堂の火災。1956年10月11日未明。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bpcj.or.jp/program/detail/N00187/"
+            ],
+            "eventCode": "destroyed_by_fire",
+            "date": "1956-10-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "重要文化財（建造物）指定日：1987年6月3日。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328"
+            ]
+          },
+          {
+            "text": "文化庁記載の構造：桁行七間・梁間六間、一重、入母屋造、向拝三間、銅板葺。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328"
+            ]
+          },
+          {
+            "text": "移築元の呼称は文化庁「旧東照宮本地堂」、延暦寺公式「山麓坂本の讃仏堂」。滋賀県立図書館レファレンス回答は東照宮本地堂として建立された讃仏堂との説明を紹介。名称差を保持し、別施設と断定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328",
+              "https://online.bunka.go.jp/db/heritages/detail/122337",
+              "https://www.hieizan.or.jp/grounds/toudou.html",
+              "https://crd.ndl.go.jp/reference/entry/index.php?id=1000102483&page=ref_view"
+            ]
+          },
+          {
+            "text": "移築工事報告書は1963年3月刊行の書誌情報のみ確認。本文未確認のため、竣工日等の根拠には採用しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://ci.nii.ac.jp/ncid/BN10149731"
+            ]
+          },
+          {
+            "text": "収容人数・公演時の利用区画・一般公演利用条件は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1328",
+              "https://online.bunka.go.jp/db/heritages/detail/122337",
+              "https://www.hieizan.or.jp/grounds/toudou.html"
+            ]
+          }
+        ],
+        "sourceNote": "滋賀県施設情報・沿革 Stage 1〜3（2026-12-05）を反映。1634年建築、重要文化財指定1987-06-03、旧大講堂火災1956-10-11未明。移築年1963/1964、移築元名称の資料差を保持。定員・公演利用区画は未確認。"
       }
     },
     {
