@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "coverage": [
     "北海道",
     "青森県",
@@ -38441,16 +38441,171 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者発表では1994年開業、府資料ではホール開業年1995年。複合施設全体は1994年4月開業。年の差異が解消するまで暫定維持。2024年改修の発表あり。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式2014年年譜に10月12日ATCホール（大阪南港）。公演時点の施設を支持するが、既存資料間の1994年・1995年開業差は未解消。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：運営者公式施設案内と2014年10月12日Chage公式年譜が一致。1994年と1995年の開業年差は当該公演より十分前であり、開業年自体は保留。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市住之江区南港北2丁目1-10 ATC O's棟南館B2F（入口1階）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.atc-co.com/office/facilities/",
+            "https://www.pref.osaka.lg.jp/documents/11152/ref220present.pdf",
+            "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "ATC複合施設全体の開業。1994年4月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/",
+              "https://www.pref.osaka.lg.jp/documents/11152/ref220present.pdf",
+              "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "ATCホール開業。大阪府MICE資料に1995年と記載。複合施設全体の開業とは別の沿革項目。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.osaka.lg.jp/documents/11152/ref220present.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "A・B・D・Eホールの利用停止・改修期間（告知上）：2024年7月31日～11月17日。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2024-07-31",
+            "datePrecision": "day",
+            "endDate": "2024-11-17",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "Cホールの利用停止・改修期間（告知上）：2024年7月29日～12月12日。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2024-07-29",
+            "datePrecision": "day",
+            "endDate": "2024-12-12",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "Aホール全体：スクール2,500名／シアター3,600名（レイアウト使用例。固定定員ではない）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Aホール全体",
+            "value": 2500,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          },
+          {
+            "text": "Aホール分割AL：スクール800名／シアター1,600名（レイアウト使用例）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Aホール AL",
+            "value": 800,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          },
+          {
+            "text": "Aホール分割AS：スクール700名／シアター1,400名（レイアウト使用例）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Aホール AS",
+            "value": 700,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          },
+          {
+            "text": "Cホール：スクール400名／シアター900名（レイアウト使用例）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Cホール",
+            "value": 400,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          },
+          {
+            "text": "Dホール：スクール160名／シアター250名（レイアウト使用例）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Dホール",
+            "value": 160,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          },
+          {
+            "text": "Eホール：スクール170名／シアター340名（レイアウト使用例）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ],
+            "spaceName": "Eホール",
+            "value": 170,
+            "unit": "persons",
+            "capacityType": "layout_example"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設はA～Eの5ホールで構成。各室面積はA 2,900㎡、B 1,130㎡、C 1,000㎡、D 270㎡、E 250㎡。合計5,550㎡と案内上の「最大総面積約7,000㎡」は対象範囲が同一と確認できず、合算・同一視しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/"
+            ]
+          },
+          {
+            "text": "2024年の利用停止告知は各ホール単位。会議室・ATCギャラリー等は通常営業とされ、ATC複合施設全体の閉館ではない。工事完了検査日・各ホールの実際の再開日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+            ]
+          },
+          {
+            "text": "1994年4月の複合施設開業と1995年のATCホール開業の差の理由は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.atc-co.com/office/facilities/",
+              "https://www.pref.osaka.lg.jp/documents/11152/ref220present.pdf",
+              "https://prtimes.jp/main/html/rd/p/000000052.000068158.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第1グループ Stage 1～3、2026-12-05）。レイアウト使用例人数は固定定員ではない。複合施設全体の開業とホール開業を区別。"
       }
     },
     {
@@ -38470,16 +38625,55 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：大阪市心斎橋のBIGSTEP4階のライブハウス。1999年にBIGCATとしてリニューアル開業（情報誌・イベント主催者資料）。旧名称との統合は行わない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市中央区西心斎橋1丁目6-14 心斎橋BIG STEP 4階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.big-step.co.jp/shop/detail/28",
+            "https://bigcat-live.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "BIGCATとして開業。1999年（開業月日未確認）。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.walkerplus.com/spot/ar0727s74420/",
+              "https://music-planet.jp/event-report/osaka_bigcat_superlive"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "BIG STEP 4階に所在するライブハウス。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.big-step.co.jp/shop/detail/28",
+              "https://bigcat-live.com/"
+            ]
+          },
+          {
+            "text": "公式FAQは公演ごとに座席形態が異なる旨を案内。固定の公式収容定員は確認できず、二次資料にある人数幅は採用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bigcat-live.com/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第1グループ Stage 1～3、2026-12-05）。開業年は1999年。固定定員・正確な開業日・改修履歴は未確認。"
       }
     },
     {
@@ -38498,16 +38692,66 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2001年開館（設計者資料・二次資料）。具体的開館日は未確定。NHK大阪放送会館・大阪歴史博物館との複合施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市中央区大手前4丁目1番20号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.nhk-osakahall.jp/",
+            "https://www.nihonsekkei.co.jp/projects/2028/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "NHK大阪ホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nhk-osakahall.jp/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2001-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "総客席数1,417席。1階965席（車いす席8席を含む）、2階452席。車いす席8席は1階席数の内数。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nhk-osakahall.jp/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 1417,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "NHK大阪放送会館・大阪歴史博物館との複合施設内に位置する。ホール個別の沿革と複合施設全体の建築沿革は区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/2028/"
+            ]
+          },
+          {
+            "text": "複合施設の竣工月について建築関係資料に2001年4月・5月の両表記があり、差の理由は未解決。ホール単独の設備更新・大規模改修履歴は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/2028/",
+              "https://kotobank.jp/word/nhk%E5%A4%A7%E9%98%AA%E3%83%9B%E3%83%BC%E3%83%AB-697598"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第1グループ Stage 1～3、2026-12-05）。車いす席8席は1階965席に含まれる。"
       }
     },
     {
@@ -38526,16 +38770,99 @@
       "verification": "confirmed",
       "note": "同一店舗の名称変更。2024年閉館。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区堂山町16-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://umeda-trad.com/index_php/",
+            "https://umeda.keizai.biz/headline/2459/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "umeda TRAD公式の回顧表現では「2009年8月より」営業開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://umeda-trad.com/index_php/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2009-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "外部資料でumeda AKASOのオープンを2009年9月と記載。公式回顧表現の2009年8月との差は未解決。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://umeda.keizai.biz/headline/2459/",
+              "https://www.hibino.co.jp/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2009-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "umeda AKASOからumeda TRADへ名称変更。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://umeda-trad.com/index_php/"
+            ],
+            "eventCode": "renamed",
+            "date": "2017-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "営業終了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://umeda-trad.com/index_php/"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2024-10-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング時の参考収容人数700名。着席時定員は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hibino.co.jp/",
+              "https://umeda.keizai.biz/headline/2459/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 700,
+            "unit": "persons",
+            "capacityType": "standing_reference"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧バナナホールから続く場所・建物の歴史的説明は可能だが、旧バナナホールは別営業期間・別会場記録として扱い、公演記録を自動移管しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://umeda.keizai.biz/headline/2459/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第1グループ Stage 1～3、2026-12-05）。2009年8月（公式回顧）／9月（外部資料）の差を保持。700名はスタンディング時の参考値。"
       }
     },
     {
@@ -38553,16 +38880,78 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2012年開業。大阪市浪速区。旧Zepp Osakaから移転した別建物。Zepp Osaka Baysideとも別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒556-0012 大阪府大阪市浪速区敷津東2丁目1-39",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zepp.co.jp/hall/namba/",
+            "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "Zepp Namba開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html",
+              "https://www.zepp.co.jp/hall/namba/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2012-04-27",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング：2,513人（1階2,073人、2階440人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/namba/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 2513,
+            "unit": "persons",
+            "capacityType": "standing"
+          },
+          {
+            "text": "椅子使用時：1,206人（1階766人、2階440人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/namba/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 1206,
+            "unit": "persons",
+            "capacityType": "seated"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧Zepp Osakaから移転して開業したが、所在地・建物が異なる別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/namba/",
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ]
+          },
+          {
+            "text": "大阪府の過去資料にはスタンディング2,530人・座席使用時1,236人の掲載がある。現行公式値との差の理由は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第2グループ Stage 1～3、2026-12-05）。現行の収容人数はZepp公式値。旧資料値との差は理由未確認。"
       }
     },
     {
@@ -38579,16 +38968,71 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1998年開業、2012年に浪速区へ移転しZepp Nambaとなった旧住之江区の施設。新施設とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市住之江区南港北（運営者公式で確認できる住所粒度。番地未確認）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+          ],
+          "note": "番地を含む詳細住所および閉館後の建物状況は未確認。"
+        },
+        "timeline": [
+          {
+            "text": "旧Zepp Osaka開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "Zepp Nambaへの移転に伴い、2012年春に営業終了予定と公式発表。実際の最終営業日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ],
+            "eventCode": "planned_closure",
+            "date": "2012",
+            "datePrecision": "season",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "当時の運営者公式発表による収容人員2,180名。スタンディング・椅子使用時の内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ],
+            "spaceName": "ホール全体",
+            "value": 2180,
+            "unit": "persons",
+            "capacityType": "unspecified"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "新Zepp Osaka（後のZepp Namba）は浪速区敷津東の別建物。系列上の移転・後継関係はあるが同一施設として統合しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.osaka.lg.jp/toshikeikaku/page/0000390675.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第2グループ Stage 1～3、2026-12-05）。2012年春は営業終了予定の発表であり、最終営業日ではない。"
       }
     },
     {
@@ -38607,16 +39051,72 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2017年2月17日開業。大阪市此花区。Zepp Namba・旧Zepp Osakaとは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒554-0031 大阪府大阪市此花区桜島1丁目1-61",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zepp.co.jp/hall/osakabayside/",
+            "https://www.jaled.or.jp/p_994/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "Zepp Osaka Bayside開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/osakabayside/",
+              "https://www.lmaga.jp/news/2017/02/20272/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2017-02-17",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング：2,801人（1階2,351人、2階座席310人、2階後方立見140人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/osakabayside/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 2801,
+            "unit": "persons",
+            "capacityType": "standing"
+          },
+          {
+            "text": "椅子使用時：1,198人（1階椅子888人、2階座席310人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/osakabayside/"
+            ],
+            "spaceName": "ホール全体",
+            "value": 1198,
+            "unit": "persons",
+            "capacityType": "seated"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "Zepp Namba・旧Zepp Osakaとは所在地・開業時期が異なる独立施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/hall/osakabayside/",
+              "https://www.jaled.or.jp/p_994/",
+              "https://www.lmaga.jp/news/2017/02/20272/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第2グループ Stage 1～3、2026-12-05）。開業後の改修・休館履歴は未確認。"
       }
     },
     {
@@ -38634,16 +39134,136 @@
       "verification": "confirmed",
       "note": "旧大ホールを改修し2012年再開。中ホール・ホール指定なしは別グループ。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市西区新町1丁目14番15号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+            "https://www.orix-theater.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "旧大阪厚生年金会館大ホール開業。1968年4月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大阪音楽大学の周年沿革資料に旧大ホール開業日を1968年4月12日と記載。月単位の運営者資料と併記。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.daion.ac.jp/about/anniversary/"
+            ],
+            "eventCode": "opening_date_detail",
+            "date": "1968-04-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大阪厚生年金会館全体が閉館。旧大ホールの最終公演日と同義ではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html"
+            ],
+            "eventCode": "facility_closure",
+            "date": "2010-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大ホール棟・楽屋を改修（一部増築）して継承。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html"
+            ],
+            "eventCode": "renovation",
+            "date": "2010",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "オリックス劇場としてリニューアルオープン。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix-theater.jp/"
+            ],
+            "eventCode": "reopening",
+            "date": "2012-04-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常時2,400席（1階1,255席、2階383席、3階762席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix-theater.jp/"
+            ],
+            "spaceName": "劇場全体",
+            "value": 2400,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "オーケストラピット使用時2,356席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix-theater.jp/"
+            ],
+            "spaceName": "劇場全体",
+            "value": 2356,
+            "unit": "seats",
+            "capacityType": "orchestra_pit"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧芸術ホール・クラブ棟等は解体。旧大阪厚生年金会館の他ホール・クラブ棟の公演記録を本レコードへ自動移管しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html"
+            ]
+          },
+          {
+            "text": "車いすスペースは上手6席・下手6席。通常席数へ単純加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix-theater.jp/"
+            ]
+          },
+          {
+            "text": "旧大ホール最終公演日として挙がる2010年3月28日は一次資料で裏付けられず未確定。改修工事の正確な着工日・完了日も未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.daion.ac.jp/about/anniversary/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第2グループ Stage 1～3、2026-12-05）。旧会館全体の閉館と旧大ホール最終公演日を区別。"
       }
     },
     {
@@ -38662,16 +39282,92 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2000年4月1日開館。大阪市中之島の大阪府立国際会議場（グランキューブ大阪）。ホール未指定は施設単位としメインホール指定とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島5丁目3番51号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.gco.co.jp/corporate/business/",
+            "https://www.gco.co.jp/feature/",
+            "https://www.gco.co.jp/facilities/5f/",
+            "https://www.gco.co.jp/visitor/seat-guide/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪府立国際会議場（グランキューブ大阪）開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/feature/",
+              "https://www.zenkoubun.jp/search/hall_0271828.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2000-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "全館休館を伴う大規模修繕期間。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/topics/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%912024%E5%B9%B44%E6%9C%881%E6%97%A5%E3%80%80%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E5%A4%A7/"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2023-12-01",
+            "datePrecision": "day",
+            "endDate": "2024-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "大規模修繕後のリニューアルオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/topics/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%912024%E5%B9%B44%E6%9C%881%E6%97%A5%E3%80%80%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E5%A4%A7/"
+            ],
+            "eventCode": "reopening",
+            "date": "2024-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "正式名称は大阪府立国際会議場、愛称はグランキューブ大阪。地下3階・地上13階の複合施設で、メインホール、イベントホール、会議室等を備える。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/corporate/business/",
+              "https://www.gco.co.jp/feature/",
+              "https://www.gco.co.jp/facilities/5f/"
+            ]
+          },
+          {
+            "text": "延床面積は運営者公式の概数で約67,000㎡。大阪府資料では建物所有者基準67,545㎡。集計範囲・表記精度の違いを注記し、単一値に統一しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/corporate/business/",
+              "https://www.pref.osaka.lg.jp/documents/12859/03_r0609_international_convention_center.pdf"
+            ]
+          },
+          {
+            "text": "メインホール単体の席数を施設全体の収容数として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第3グループ Stage 1～3、2026-12-05）。施設全体のレコード。メインホール単体の情報・公演記録とは区別。"
       }
     },
     {
@@ -38691,16 +39387,139 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：2000年4月1日開館の大阪国際会議場内メインホール。施設資料にはメインホールの分割大ホールも記載されるため、登録名「大阪国際会議場（グランキューブ大阪）大ホール」とメインホールの厳密な同一性は未確認。既存集計と暫定区分を維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：運営者公式で2000年4月1日開館、2024年4月1日大規模修繕後の再開を確認。分割大ホール表記との厳密な同一性は未確認のため暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島5丁目3番51号（グランキューブ大阪内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.gco.co.jp/corporate/business/",
+            "https://www.gco.co.jp/feature/",
+            "https://www.gco.co.jp/facilities/5f/",
+            "https://www.gco.co.jp/visitor/seat-guide/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪国際会議場メインホール開館。施設全体の開館日として2000年4月1日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/feature/",
+              "https://www.zenkoubun.jp/search/hall_0271828.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2000-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "全館休館を伴う大規模修繕期間。メインホールも休館対象。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/topics/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%912024%E5%B9%B44%E6%9C%881%E6%97%A5%E3%80%80%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E5%A4%A7/"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2023-12-01",
+            "datePrecision": "day",
+            "endDate": "2024-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "大規模修繕後の再開。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/topics/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%912024%E5%B9%B44%E6%9C%881%E6%97%A5%E3%80%80%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E5%A4%A7/"
+            ],
+            "eventCode": "reopening",
+            "date": "2024-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "全体利用時の最大席数2,754席（現行運営者公式値）。利用形態・ステージ形式で座席数は変動。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/",
+              "https://www.gco.co.jp/visitor/seat-guide/"
+            ],
+            "spaceName": "メインホール全体",
+            "value": 2754,
+            "unit": "seats",
+            "capacityType": "maximum_configuration"
+          },
+          {
+            "text": "分割利用時：大ホール2,248席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/"
+            ],
+            "spaceName": "分割大ホール",
+            "value": 2248,
+            "unit": "seats",
+            "capacityType": "split_configuration"
+          },
+          {
+            "text": "分割利用時：小ホール328席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/"
+            ],
+            "spaceName": "分割小ホール",
+            "value": 328,
+            "unit": "seats",
+            "capacityType": "split_configuration"
+          },
+          {
+            "text": "センターステージ型2,576席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/"
+            ],
+            "spaceName": "メインホール全体",
+            "value": 2576,
+            "unit": "seats",
+            "capacityType": "center_stage_configuration"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "座席数はステージ・分割利用形態で変動する。車いす席数も形態・催事により異なるため固定値を設定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/",
+              "https://www.gco.co.jp/visitor/seat-guide/"
+            ]
+          },
+          {
+            "text": "全国公立文化施設協会の施設情報は2,769席と記載するが、現行運営者公式の仕様・座席案内は2,754席。現行基本値は2,754席を採用し、差15席の理由は未確認として保持する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0271828.html",
+              "https://www.gco.co.jp/facilities/5f/",
+              "https://www.gco.co.jp/visitor/seat-guide/"
+            ]
+          },
+          {
+            "text": "既存aliasesの「大阪国際会議場（グランキューブ大阪）大ホール」がメインホール全体か分割大ホールかは未確定。既存名称・aliases・公演記録の範囲を変更しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.gco.co.jp/facilities/5f/",
+              "https://www.zenkoubun.jp/search/hall_0271828.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第3グループ Stage 1～3、2026-12-05）。現行公式最大2,754席を採用。公文協2,769席との差15席の理由は未解決。"
       }
     },
     {
@@ -38719,16 +39538,119 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2008年開場。大阪市北区西梅田。旧サンケイホール（1952～2005年）とは別施設として維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒530-0001 大阪府大阪市北区梅田2丁目4番9号 ブリーゼタワー7階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.sankeibldg.co.jp/company/history.html",
+            "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "旧サンケイホール開場。1952年。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1952",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧サンケイホール閉館。2005年7月（報道資料）。最終公演日は未確認。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.moon-light.ne.jp/news/2008/11/breeze.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2005-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大阪サンケイビル・サンケイホール解体工事期間。",
+            "type": "demolition",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kajima.co.jp/news/digest/dec_2007/site/site.htm"
+            ],
+            "eventCode": "demolition",
+            "date": "2005-08",
+            "datePrecision": "month",
+            "endDate": "2006-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "現サンケイホールブリーゼの開場記念式典。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.moon-light.ne.jp/news/2008/11/breeze.html"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "2008-11-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "新サンケイホールブリーゼ開場。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.daion.ac.jp/about/anniversary/2006-2015/",
+              "https://www.moon-light.ne.jp/news/2008/11/breeze.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2008-11-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "客席数912席（1階562席、2階306席、バルコニー44席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sankeibldg.co.jp/company/history.html"
+            ],
+            "spaceName": "ホール全体",
+            "value": 912,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧ホール建物を解体し、ブリーゼタワーを新築した現施設。文化的・名称上の継承はあるが、旧サンケイホールとは別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kajima.co.jp/news/digest/dec_2007/site/site.htm",
+              "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+            ]
+          },
+          {
+            "text": "車いす席は別途利用案内があるため、公式通常客席912席へ独自加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sankeibldg.co.jp/company/history.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第3グループ Stage 1～3、2026-12-05）。現施設開場2008-11-15。旧施設の最終公演日は未確認。"
       }
     },
     {
@@ -38745,16 +39667,111 @@
       "verification": "confirmed",
       "note": "施設公式所在地は島本町。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "other",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒618-0001 大阪府三島郡島本町山崎5丁目2番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/002/",
+            "https://www.suntory.co.jp/whisky/100th/history/",
+            "https://www.suntory.co.jp/news/article/14475.html",
+            "https://www.suntory.co.jp/whisky/yamazaki/distillery/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "山崎蒸溜所の建設着手。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/whisky/100th/history/",
+              "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/002/"
+            ],
+            "eventCode": "construction_started",
+            "date": "1923",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "山崎蒸溜所竣工。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/whisky/100th/history/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1924",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "蒸溜釜に最初の火が入り、操業開始の節目となる。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/002/"
+            ],
+            "eventCode": "operations_started",
+            "date": "1924-11-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "見学施設等のリニューアルと一般公開再開を発表。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/news/article/14475.html"
+            ],
+            "eventCode": "renovation_announced",
+            "date": "2023-10-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "リニューアルした見学施設の一般公開再開。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/news/article/14475.html"
+            ],
+            "eventCode": "public_reopening",
+            "date": "2023-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "2024年にかけて製造設備・一部建物等の改修も実施。2023年11月1日の見学施設一般公開再開と、蒸溜所全体の工事完了を同一視しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/news/article/14475.html"
+            ]
+          },
+          {
+            "text": "敷地内の個別建物の竣工年・改修履歴、C&A関連催事で使用した個別施設・場所・収容数は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/002/",
+              "https://www.suntory.co.jp/whisky/100th/history/",
+              "https://www.suntory.co.jp/news/article/14475.html",
+              "https://www.suntory.co.jp/whisky/yamazaki/distillery/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報点検（大阪府・第3グループ Stage 1～3、2026-12-05）。蒸溜所全体の沿革と見学施設リニューアルを区別。個別建物・催事使用場所・収容数は未確認。"
       }
     },
     {
@@ -38773,16 +39790,101 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1999年大阪MBS劇場として開館（当時報道）、2005年5月にシアターBRAVA!として再開。2016年5月29日同地で営業終了（MBS公式）。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪市中央区城見1丁目3-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.mbs.jp/brava/10th/",
+            "https://www.mbs.jp/brava/seat/",
+            "https://www.mbs.jp/brava/past/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪MBS劇場として開館。正確な開館日は未確認のため年のみ記録。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.mbs.jp/brava/10th/",
+              "https://www.mbs.jp/brava/seat/",
+              "https://www.mbs.jp/brava/past/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "改装後、シアターBRAVA!として開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mbs.jp/brava/10th/",
+              "https://www.mbs.jp/brava/seat/",
+              "https://www.mbs.jp/brava/past/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2005-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "シアターBRAVA!の現地営業終了。最終公演日とは区別する。",
+            "type": "permanently_closed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mbs.jp/brava/10th/",
+              "https://www.mbs.jp/brava/seat/",
+              "https://www.mbs.jp/brava/past/"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2016-05-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常配置1,136席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mbs.jp/brava/10th/",
+              "https://www.mbs.jp/brava/seat/",
+              "https://www.mbs.jp/brava/past/"
+            ],
+            "spaceName": "通常配置",
+            "value": 1136,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "オーケストラピット使用時1,099席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mbs.jp/brava/10th/",
+              "https://www.mbs.jp/brava/seat/",
+              "https://www.mbs.jp/brava/past/"
+            ],
+            "spaceName": "オーケストラピット使用時",
+            "value": 1099,
+            "unit": "seats",
+            "capacityType": "configuration_capacity"
+          }
+        ],
+        "otherFacts": [
+          "車いす席4席は公式資料で「別途」とされるため、上記席数へ独自加算しない。",
+          "大阪MBS劇場からシアターBRAVA!への変遷は同一所在地・建物の改装・転換。最終公演日は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第4グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38801,16 +39903,67 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2002年開業。大阪市浪速区湊町の湊町リバープレイス内。屋外広場とは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪市浪速区湊町1丁目3番1号（湊町リバープレイス）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.oud.co.jp/riverplace/about/namba-hatch.html",
+            "https://www.oud.co.jp/riverplace/about/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "なんばHatch開業。施設単体の正確な開業日は未確認。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.oud.co.jp/riverplace/about/namba-hatch.html",
+              "https://www.oud.co.jp/riverplace/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2002",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング最大1,931人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.oud.co.jp/riverplace/about/namba-hatch.html",
+              "https://www.oud.co.jp/riverplace/about/"
+            ],
+            "spaceName": "ホール全体（スタンディング）",
+            "value": 1931,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "椅子あり最大755人。固定座席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.oud.co.jp/riverplace/about/namba-hatch.html",
+              "https://www.oud.co.jp/riverplace/about/"
+            ],
+            "spaceName": "ホール全体（椅子あり）",
+            "value": 755,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          "湊町リバープレイス全体の開業は2002年7月。なんばHatch単体の正確な開業年月日は未確認。",
+          "5階のステージ・スタンディングホール、6階の座席設置階という構成。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第4グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38829,16 +39982,60 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年6月開業（報道）。2023年6月に旧名称での営業終了、7月1日にグランドプリンスホテル大阪ベイとして開業（新運営者公式）。宴会場は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒559-0034 大阪府大阪市住之江区南港北1-13-11",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hyattregencyosaka.com/company/profile.html",
+            "https://www.princehotels.co.jp/press/230607_01/",
+            "https://www.princehotels.co.jp/osakabay/facility/banquet/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "ハイアット リージェンシー 大阪として開業。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hyattregencyosaka.com/company/profile.html",
+              "https://www.princehotels.co.jp/press/230607_01/",
+              "https://www.princehotels.co.jp/osakabay/facility/banquet/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-06-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "グランドプリンスホテル大阪ベイとしてリブランド開業。",
+            "type": "rebranded_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hyattregencyosaka.com/company/profile.html",
+              "https://www.princehotels.co.jp/press/230607_01/",
+              "https://www.princehotels.co.jp/osakabay/facility/banquet/"
+            ],
+            "eventCode": "rebranded_opening",
+            "date": "2023-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "同一ホテル物件のブランド・運営変更として旧名称・現名称の沿革を記録。",
+          "宴会場数は旧ハイアット公式プロフィール19室、現グランドプリンス公式案内20室。対象時点・集計範囲が異なる可能性があり、差の理由は未確認。",
+          "2012年7月竣工棟と旧ホテル公式の「ザ・ゲストハウス」の同一性・用途は未確定。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第4グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38857,16 +40054,43 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2007年8月26日開業。大阪市北区梅田。大阪ブルーノートからリニューアルした施設だが、旧名義の記録との統合は今回行わない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "live_restaurant",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒530-0001 大阪市北区梅田2丁目2番22号 ハービスPLAZA ENT B2F",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hanshin.co.jp/company/press/pdf/20070424-1.pdf",
+            "https://www.billboard-live.com/osaka/info"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "ビルボードライブ大阪開業。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hanshin.co.jp/company/press/pdf/20070424-1.pdf",
+              "https://www.billboard-live.com/osaka/info"
+            ],
+            "eventCode": "public_opening",
+            "date": "2007-08-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "1990年から営業していた大阪ブルーノートをリニューアルした施設として沿革を扱う。",
+          "開業時の計画資料は約320席、同時期資料に約300席、取材記事にフル配置315席の記載がある。単一の確定定員・現行総席数として統一しない。",
+          "旧大阪ブルーノートの最終営業日・名称切替の正確な日付は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第4グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38883,16 +40107,119 @@
       "verification": "confirmed",
       "note": "2008年閉館後に建て替えた新施設。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島2丁目3番18号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.festivalhall.jp/about/",
+            "https://www.festivalhall.jp/faq/",
+            "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "現フェスティバルホール開業。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "eventCode": "public_opening",
+            "date": "2013-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "開業式典。",
+            "type": "opening_ceremony",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "2013-04-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "新ホール初公演。",
+            "type": "first_performance",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "eventCode": "first_performance",
+            "date": "2013-04-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧フェスティバルホール開館。",
+            "type": "predecessor_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "eventCode": "predecessor_opening",
+            "date": "1958-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "建替えに伴い旧フェスティバルホール一時閉館。",
+            "type": "predecessor_closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "eventCode": "predecessor_closure",
+            "date": "2008-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "公称収容規模2,700人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.festivalhall.jp/faq/",
+              "https://mice.osaka-info.jp/venue_search/festival-hall/index.php"
+            ],
+            "spaceName": "ホール全体",
+            "value": 2700,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          "現施設と旧施設は建替え前後の別建物。旧ホールの公演記録を現施設へ自動移管しない。",
+          "納入事例に「総席数2,000席」と階別内訳合計2,700席が同一ページに併存。公称2,700人を採用し、2,000席表記は資料内不整合として保持。",
+          "固定席数・オーケストラピット席176席との算定関係、催事ごとの販売可能席数は未確定。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第5グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38910,16 +40237,76 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：前身は1935年1月16日創業の新大阪ホテル。現中之島のホテルは1965年10月11日開業。現在の名称はリーガロイヤルホテル大阪 ヴィニェット コレクション。名称切替日と宴会場は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島5丁目3番68号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rihga.co.jp/osaka/about/",
+            "https://www.rihga.co.jp/osaka/renewal",
+            "https://corp.rihga.co.jp/company/history/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "現所在地のホテル開業。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/about/",
+              "https://www.rihga.co.jp/osaka/renewal",
+              "https://corp.rihga.co.jp/company/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1965-10-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "ロイヤルホテルが「リーガロイヤルホテル」へ名称変更。",
+            "type": "name_changed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/about/",
+              "https://www.rihga.co.jp/osaka/renewal",
+              "https://corp.rihga.co.jp/company/history/"
+            ],
+            "eventCode": "name_changed",
+            "date": "1997-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "リーガロイヤルホテル大阪 ヴィニェット コレクションとしてグランドオープン。",
+            "type": "rebranded_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/about/",
+              "https://www.rihga.co.jp/osaka/renewal",
+              "https://corp.rihga.co.jp/company/history/"
+            ],
+            "eventCode": "rebranded_opening",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "前身の新大阪ホテルは1935年1月16日開業だが、現所在地ホテルとは別所在地の前身施設であり、同一建物として扱わない。",
+          "現行公式概要：地上30階・地下2階、延床面積174,871㎡、客室1,001室、会議・宴会施設56か所。",
+          "旧資料の宴会場数19室・20室と現行公式の会議・宴会施設56か所は対象範囲・数え方・時点が異なる可能性があり、増減比較しない。",
+          "ホテル全体レコードに光琳の間の個別定員・仕様を混在させない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第5グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38938,16 +40325,102 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：現中之島のホテルは1965年10月11日開業。公式宴会場案内・会社沿革で光琳の間を確認。宴会場単独の開設時期は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島5丁目3番68号（リーガロイヤルホテル大阪 イーストウイング3階）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rihga.co.jp/osaka/party/venue/korin",
+            "https://www.j-hotel.or.jp/hall/41521/"
+          ]
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "面積1,360㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室",
+            "value": 1360,
+            "unit": "m2",
+            "capacityType": "area"
+          },
+          {
+            "text": "天井高5.75m。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室",
+            "value": 5.75,
+            "unit": "m",
+            "capacityType": "ceiling_height"
+          },
+          {
+            "text": "正餐600名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室（正餐）",
+            "value": 600,
+            "unit": "persons",
+            "capacityType": "seated_banquet"
+          },
+          {
+            "text": "ビュッフェ1,200名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室（ビュッフェ）",
+            "value": 1200,
+            "unit": "persons",
+            "capacityType": "standing_buffet"
+          },
+          {
+            "text": "スクール960名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室（スクール）",
+            "value": 960,
+            "unit": "persons",
+            "capacityType": "classroom"
+          },
+          {
+            "text": "シアター1,800名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/osaka/party/venue/korin",
+              "https://www.j-hotel.or.jp/hall/41521/"
+            ],
+            "spaceName": "光琳の間全室（シアター）",
+            "value": 1800,
+            "unit": "persons",
+            "capacityType": "theater"
+          }
+        ],
+        "otherFacts": [
+          "イーストウイング3階。3分割利用可能。",
+          "ホテル公式紹介文・日本ホテル協会は最大2,000名／立食2,000名とする一方、同じホテル公式ページの利用形態別表はビュッフェ1,200名。差の理由は未解決であり、両表記を保持。",
+          "3階全フロア貸切時のビュッフェ3,000名は光琳の間単体の定員ではない。",
+          "宴会場固有の開設日・改装履歴は未確認。ホテル本体の開業日を転用しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第5グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38964,16 +40437,59 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1993年5月1日開館。貝塚市民文化会館（コスモスシアター）の大ホール。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府貝塚市畠中1丁目18番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://cosmostheater.or.jp/",
+            "https://www.zenkoubun.jp/search/hall_0270946.html",
+            "https://mice.osaka-info.jp/en/venue_search/kaizuka-city-civic-cultural-hall-cosmos-theater/index.php"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "貝塚市民文化会館（コスモスシアター）施設全体開館。大ホール単独の供用開始日ではない。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://cosmostheater.or.jp/",
+              "https://www.zenkoubun.jp/search/hall_0270946.html",
+              "https://mice.osaka-info.jp/en/venue_search/kaizuka-city-civic-cultural-hall-cosmos-theater/index.php"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,224席。車いす席6席を含む。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://cosmostheater.or.jp/",
+              "https://www.zenkoubun.jp/search/hall_0270946.html",
+              "https://mice.osaka-info.jp/en/venue_search/kaizuka-city-civic-cultural-hall-cosmos-theater/index.php"
+            ],
+            "spaceName": "大ホール",
+            "value": 1224,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "正式名称は貝塚市民文化会館、愛称はコスモスシアター。",
+          "中ホール483席・小ホール100席は別ホールの仕様であり、大ホール定員に加算しない。",
+          "大ホール単独の供用開始日は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第5グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -38991,16 +40507,67 @@
       "verification": "confirmed",
       "note": "【従前の備考】同施設の略称。ホール指定なしを含む。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2002年4月4日開館。大ホールの存在を確認。ホール未指定記録は断定せず既存集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府岸和田市港緑町1番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://namikiri.jp/facility/mainhall/",
+            "https://www.zenkoubun.jp/search/hall_0272108.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "南海浪切ホール開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://namikiri.jp/facility/mainhall/",
+              "https://www.zenkoubun.jp/search/hall_0272108.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2002-04-04",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール現行1,558席。1階845席（車いす席8席・介助席6席を含む）、2階426席、3階287席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://namikiri.jp/facility/mainhall/",
+              "https://www.zenkoubun.jp/search/hall_0272108.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1558,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール288席。大ホールとは別。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://namikiri.jp/facility/mainhall/",
+              "https://www.zenkoubun.jp/search/hall_0272108.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 288,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "旧資料・MLIT資料は大ホール1,552席（1階839席、2階426席、3階287席）。現行公式1,558席との差6席は介助席数と一致するが、旧資料の算定方法は不明。資料差として保持。",
+          "現行愛称は南海浪切ホール。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第6グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39018,16 +40585,69 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：高槻市の市民会館は1964年開館、2022年7月閉館。後継の高槻城公園芸術文化劇場とは別施設。市と運営者の沿革による。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府高槻市野見町2番33号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.takatsuki-bsj.jp/theater/closing/index.html",
+            "https://www.takatsuki-bsj.jp/theater/img_up/rireki/0082.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "高槻市民会館開館。年単位。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.takatsuki-bsj.jp/theater/closing/index.html",
+              "https://www.takatsuki-bsj.jp/theater/img_up/rireki/0082.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1964",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "高槻市民会館閉館。建物内のすべてのホール機能が同時終了した日とは扱わない。",
+            "type": "facility_closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takatsuki-bsj.jp/theater/closing/index.html",
+              "https://www.takatsuki-bsj.jp/theater/img_up/rireki/0082.pdf"
+            ],
+            "eventCode": "facility_closure",
+            "date": "2022-07-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,564席（車いす席6席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.takatsuki-bsj.jp/theater/closing/index.html",
+              "https://www.takatsuki-bsj.jp/theater/img_up/rireki/0082.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1564,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "閉館後も市民会館内の一部ホール機能の利用が継続したとの運営者広報がある。",
+          "正確な開館日・初公演日は未確認。後継の高槻城公園芸術文化劇場は別施設。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第6グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39044,16 +40664,95 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1965年開館、2014年3月31日閉館（堺市公式）。建て替え後の施設とは区別。開館月日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "demolished",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府堺市堺区翁橋町2丁1番1号（旧施設所在地）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+            "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "堺市民会館開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1965-06-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "堺市民会館閉館。最終公演日とは区別。",
+            "type": "facility_closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+            ],
+            "eventCode": "facility_closure",
+            "date": "2014-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧市民会館の解体工事期間。",
+            "type": "demolition",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+            ],
+            "eventCode": "demolition",
+            "date": "2014-06",
+            "datePrecision": "month",
+            "endDate": "2015-04",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,395席（固定席1,387席、車いす席8席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1395,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール256席。大ホールとは別。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/heikan.html",
+              "https://www.city.sakai.lg.jp/kanko/bunka/bunka_kanren/geibunhall/koremadekeika/kaitaikouzi_joukyou.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 256,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "旧市民会館の最終公演日は未確認。閉館日を最終公演日と同一視しない。",
+          "フェニーチェ堺は後継の別施設であり、旧市民会館と統合しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第6グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39072,16 +40771,110 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：松下IMPビルは1990年3月竣工。大阪市中央区城見のイベントホール。ホール単独の開館日は未確認。運営者の施設案内を確認し、閉館とは記載しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市中央区城見1丁目3番7号 松下IMPビル内",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kanden-kaijyou.jp/event_hole/imp/",
+            "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+            "https://www.obp.gr.jp/buildings/matsushitaimp"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "松下IMPホール開館。年単位の二次資料情報。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "eventCode": "public_opening",
+            "date": "1990",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール面積544.4㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "spaceName": "ホール全体",
+            "value": 544.4,
+            "unit": "m2",
+            "capacityType": "area"
+          },
+          {
+            "text": "シアター形式857名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "spaceName": "ホール全体（シアター）",
+            "value": 857,
+            "unit": "persons",
+            "capacityType": "theater"
+          },
+          {
+            "text": "スクール形式450名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "spaceName": "ホール全体（スクール）",
+            "value": 450,
+            "unit": "persons",
+            "capacityType": "classroom"
+          },
+          {
+            "text": "宴会形式300名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "spaceName": "ホール全体（宴会）",
+            "value": 300,
+            "unit": "persons",
+            "capacityType": "banquet"
+          },
+          {
+            "text": "レセプション形式300名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanden-kaijyou.jp/event_hole/imp/",
+              "https://www.kanden-fa.co.jp/rent/matsushita_imp/",
+              "https://www.obp.gr.jp/buildings/matsushitaimp"
+            ],
+            "spaceName": "ホール全体（レセプション）",
+            "value": 300,
+            "unit": "persons",
+            "capacityType": "reception"
+          }
+        ],
+        "otherFacts": [
+          "ホール単独の正確な開館月日・初催事日は未確認。",
+          "IMPビルの竣工月は資料間で1990年2月／3月の差がある。ビル竣工日をホール開館日として転用しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第6グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39100,16 +40893,20 @@
       "verification": "provisional-location",
       "note": "難波W’OHOLが有力。1994年公演との同一性は暫定。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：公演データベースのMULTI MAX 1994年公演一覧に難波W’OHOLと記載。運営者・主催者の当時の資料および開閉館日は未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "難波W’OHOL／大阪ウォーホールの会場名候補・公演履歴を確認したが、正式な施設同一性は未確定。",
+          "イープラス掲載住所候補は大阪市浪速区難波中1-4-4 HEAVEN。別資料の区表記・所在地候補と一致しないため所在地を確定しない。",
+          "施設の開設日・閉館日・定員・運営主体は未確認。300人等の二次資料値を採用しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第7グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39127,16 +40924,61 @@
       "verification": "confirmed",
       "note": "【従前の備考】サンケイホールブリーゼと区別。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：旧サンケイホールは1952年開場、2005年まで営業（運営関係者インタビュー）。2008年開業のブリーゼタワー内サンケイホールブリーゼとは別。開閉館の月日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "旧大阪サンケイホール開館。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fujimediahd.co.jp/ir/pdf/integrated260129.pdf",
+              "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1952",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大阪サンケイホール閉館。報道資料では2005年夏。最終公演日は未確認。",
+            "type": "permanently_closed",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fujimediahd.co.jp/ir/pdf/integrated260129.pdf",
+              "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2005",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "約1,400席規模。企業資料に基づく概数。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fujimediahd.co.jp/ir/pdf/integrated260129.pdf",
+              "https://www.fujimediahd.co.jp/corporate/insidestory_006.html"
+            ],
+            "spaceName": "ホール全体",
+            "value": 1400,
+            "unit": "seats",
+            "capacityType": "approximate_capacity"
+          }
+        ],
+        "otherFacts": [
+          "閉館時期は報道資料で2005年夏とされる。正確な閉館日・最終公演日は未確認。",
+          "旧大阪サンケイホールは現サンケイホールブリーゼとは別建物・別施設。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第7グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39153,16 +40995,69 @@
       "verification": "confirmed",
       "note": "1958年開館・2008年閉館。現施設とは別集計。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区中之島2丁目3番18号（旧施設所在地）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.festivalhall.jp/about/",
+            "https://www.nagata.co.jp/news/news1305.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "旧フェスティバルホール開場。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.nagata.co.jp/news/news1305.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1958-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "建替えに伴い旧フェスティバルホール一時閉館。",
+            "type": "facility_closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.nagata.co.jp/news/news1305.html"
+            ],
+            "eventCode": "facility_closure",
+            "date": "2008-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧ホール客席数2,700席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.festivalhall.jp/about/",
+              "https://www.nagata.co.jp/news/news1305.html"
+            ],
+            "spaceName": "ホール全体",
+            "value": 2700,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "旧フェスティバルホールと2013年開館の新フェスティバルホールは建替え前後の別建物。公演記録を自動移管しない。",
+          "旧ホールの最終公演日は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第7グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39179,16 +41074,95 @@
       "verification": "confirmed",
       "note": "大・中ホールいずれか未指定。オリックス劇場と自動統合しない。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "大阪厚生年金会館開業。1968年4月。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix.co.jp/grp/pdf/newsroom/newsrelease/100324_ORIXG.pdf",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大阪厚生年金会館全体閉館。大ホール最終公演日とは区別。",
+            "type": "facility_closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix.co.jp/grp/pdf/newsroom/newsrelease/100324_ORIXG.pdf",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "eventCode": "facility_closure",
+            "date": "2010-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大ホール棟・楽屋を改修（一部増築）して継承。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix.co.jp/grp/pdf/newsroom/newsrelease/100324_ORIXG.pdf",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "eventCode": "renovation",
+            "date": "2010",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧大ホール棟がオリックス劇場としてリニューアルオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix.co.jp/grp/pdf/newsroom/newsrelease/100324_ORIXG.pdf",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "eventCode": "reopening",
+            "date": "2012-04-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧大ホールの客席規模2,400席。施設全体・中ホール等の定員ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.orix.co.jp/grp/company/newsroom/newsrelease/110617_ORIXG.html",
+              "https://www.orix.co.jp/grp/pdf/newsroom/newsrelease/100324_ORIXG.pdf",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "spaceName": "旧大ホール",
+            "value": 2400,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "会場登録名はホール指定なし。大ホールの情報を施設全体の定員として扱わない。",
+          "旧大ホール最終公演日2010年3月28日は報道ベースであり、一次資料確認ではない。",
+          "旧中ホール・芸術ホール・クラブ棟等の公演記録を本レコードへ自動統合しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第7グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39205,16 +41179,35 @@
       "verification": "confirmed",
       "note": "大ホールとは別施設。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "unverified",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "大阪厚生年金会館の改修履歴資料に中ホール改修の記載（1999年）。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.belca.or.jp/osakakou.htm",
+              "https://www.nagata.co.jp/news/news1205.html"
+            ],
+            "eventCode": "renovation",
+            "date": "1999",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "旧芸術ホールは1,100席とする資料があるが、マスター登録名の「中ホール」との名称対応・同一性が確定できないため定員へ転用しない。",
+          "大阪厚生年金会館全体は2010年3月31日閉館。中ホール固有の最終公演日・閉館日・解体日・後継施設は未確認。",
+          "オリックス劇場として継承された大ホールとは別施設。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第8グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39231,16 +41224,73 @@
       "verification": "confirmed",
       "note": "愛称変更。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市港区田中3丁目1番40号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://asue-group.com/jp/topics/337/",
+            "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000622/622991/namingrights20240315.pdf",
+            "https://mice.osaka-info.jp/venue_search/asue-arena-osaka/index.php"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪市中央体育館竣工。竣工日であり一般利用開始日ではない。",
+            "type": "construction_completed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://asue-group.com/jp/topics/337/",
+              "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000622/622991/namingrights20240315.pdf",
+              "https://mice.osaka-info.jp/venue_search/asue-arena-osaka/index.php"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1996-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "Asueアリーナ大阪の愛称使用開始。",
+            "type": "name_changed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://asue-group.com/jp/topics/337/",
+              "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000622/622991/namingrights20240315.pdf",
+              "https://mice.osaka-info.jp/venue_search/asue-arena-osaka/index.php"
+            ],
+            "eventCode": "name_changed",
+            "date": "2023-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "施設概要の最大収容人数10,000人。公演形式別の定員は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://asue-group.com/jp/topics/337/",
+              "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000622/622991/namingrights20240315.pdf",
+              "https://mice.osaka-info.jp/venue_search/asue-arena-osaka/index.php"
+            ],
+            "spaceName": "施設全体",
+            "value": 10000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          "正式施設名は大阪市中央体育館。Asueアリーナ大阪は愛称。",
+          "一般利用開始日・開館式日は未確認。コンサート形式別の定員は確認できていない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第8グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39258,16 +41308,99 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1983年10月1日開館。大阪市中央区。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市中央区大阪城3番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.osaka-johall.com/40th/",
+            "https://www.osaka-johall.com/seat/",
+            "https://www.osaka-johall.com/organizer/arena/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪城ホール竣工。",
+            "type": "construction_completed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osaka-johall.com/40th/",
+              "https://www.osaka-johall.com/seat/",
+              "https://www.osaka-johall.com/organizer/arena/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1983-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大阪城ホール開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osaka-johall.com/40th/",
+              "https://www.osaka-johall.com/seat/",
+              "https://www.osaka-johall.com/organizer/arena/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1983-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "コンサートAパターン最大6,200人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osaka-johall.com/40th/",
+              "https://www.osaka-johall.com/seat/",
+              "https://www.osaka-johall.com/organizer/arena/"
+            ],
+            "spaceName": "コンサートAパターン",
+            "value": 6200,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "コンサートBパターン最大11,200人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osaka-johall.com/40th/",
+              "https://www.osaka-johall.com/seat/",
+              "https://www.osaka-johall.com/organizer/arena/"
+            ],
+            "spaceName": "コンサートBパターン",
+            "value": 11200,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "コンサートCパターン最大16,000人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osaka-johall.com/40th/",
+              "https://www.osaka-johall.com/seat/",
+              "https://www.osaka-johall.com/organizer/arena/"
+            ],
+            "spaceName": "コンサートCパターン",
+            "value": 16000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          "最大16,000人はCパターンの最大値で、すべてのコンサートに共通する定員ではない。",
+          "アリーナ席は可動式で、公演ごとに配置が異なる。設備更新・大規模改修履歴の全容は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第8グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39287,16 +41420,56 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大阪城公園の公式案内で西の丸庭園を確認。庭園の開園時期・公演時の区画は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：大阪市市政だよりアーカイブに1965年5月開園と明記。公式観光案内も同年開園の芝生庭園を記載。公演区画の詳細は未特定だが登録施設そのものの所在地・開園時期を確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "park",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市中央区大阪城2番（大阪城公園内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.osakacastlepark.jp/articles/detail.html?id=72&lang=ja",
+            "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000649/649988/jigyouhoukokusyo1.pdf"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "大阪城西の丸庭園開園。資料は1965年5月までを示し、正確な日付は未確認。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osakacastlepark.jp/articles/detail.html?id=72&lang=ja",
+              "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000649/649988/jigyouhoukokusyo1.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1965-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "庭園面積約6.4ha。公演利用面積・収容人数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.osakacastlepark.jp/articles/detail.html?id=72&lang=ja",
+              "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000649/649988/jigyouhoukokusyo1.pdf"
+            ],
+            "spaceName": "庭園全体",
+            "value": 6.4,
+            "unit": "ha",
+            "capacityType": "area"
+          }
+        ],
+        "otherFacts": [
+          "2020年10～11月の野外音楽公演事業は4回・3,109人。公演動員実績であり施設定員ではない。",
+          "舞台位置・観客区画・実際の使用面積・公演定員は未確認。庭園全体面積を公演定員へ換算しない。",
+          "2022年大阪城夢祭の集計値は庭園内観客数か催事全体か判別できず、定員・収容人数として採用しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第8グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39314,16 +41487,20 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：他出演者の公式年譜と映像制作会社の沿革に施設名を確認。設営・廃止時期、登録公演当時の詳細は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "GLAY公式ページは「南港WTCオープンエアスタジアム」と「大阪南港WTC前特設ステージ」の両表記を使用。両者の同一性・別称関係は未確定。",
+          "2004年3月23日の公演動員8,000人は当該公演の動員数であり、施設定員ではない。",
+          "WTCビルの1995年開業を屋外会場固有の開設日として転用しない。施設の運営主体・範囲・開設日・閉鎖日・定員は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第9グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39340,16 +41517,73 @@
       "verification": "confirmed",
       "note": "吹田市の万博記念競技場。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "stadium",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府吹田市千里万博公園5番2号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.expo70-park.jp/sports/facility/arena/",
+            "https://www.pref.osaka.lg.jp/documents/31827/5shiryou.pdf",
+            "https://sports.pref.osaka.jp/campinfo/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E7%AB%B6%E6%8A%80%E5%A0%B4/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "初代の大阪万博記念競技場が開場した年として1972年の資料記載がある。",
+            "type": "public_opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.expo70-park.jp/sports/facility/arena/",
+              "https://www.pref.osaka.lg.jp/documents/31827/5shiryou.pdf",
+              "https://sports.pref.osaka.jp/campinfo/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E7%AB%B6%E6%8A%80%E5%A0%B4/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大阪府資料は昭和62年（1987年）の開設以降、第1種公認陸上競技場として記載。1972年の初代開場と同一事象かは未解決。",
+            "type": "certification_or_reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.expo70-park.jp/sports/facility/arena/",
+              "https://www.pref.osaka.lg.jp/documents/31827/5shiryou.pdf",
+              "https://sports.pref.osaka.jp/campinfo/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E7%AB%B6%E6%8A%80%E5%A0%B4/"
+            ],
+            "eventCode": "certification_or_reopening",
+            "date": "1987",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現在のスタンド全体収容数21,000人（メイン10,000、バック7,000、サイド各2,000）。公演定員ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.expo70-park.jp/sports/facility/arena/",
+              "https://www.pref.osaka.lg.jp/documents/31827/5shiryou.pdf",
+              "https://sports.pref.osaka.jp/campinfo/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E7%AB%B6%E6%8A%80%E5%A0%B4/"
+            ],
+            "spaceName": "スタンド全体",
+            "value": 21000,
+            "unit": "persons",
+            "capacityType": "stadium_stand_capacity"
+          }
+        ],
+        "otherFacts": [
+          "1972年開場と1987年の第1種公認競技場としての「開設」は資料上の記述対象が異なる可能性があり、工事・再供用の具体的経緯は未確認。",
+          "トラック改修後の検査・再供用日、2006年改修前後の収容数変遷は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第9グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39367,16 +41601,42 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1996年3月15日開業。帝国ホテル東京とは別施設。宴会場は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区天満橋1丁目8番50号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.imperialhotel.co.jp/about/history",
+            "https://www.imperialhotel.co.jp/osaka/message"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "帝国ホテル大阪開業。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/about/history",
+              "https://www.imperialhotel.co.jp/osaka/message"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-03-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          "建設着工・竣工・開業式の日付は今回確認した資料では確定できない。",
+          "ホテル全体の宴会場数・客室数等を個別宴会場の仕様やコンサート定員として転用しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第9グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39394,16 +41654,147 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：ホテルは1996年3月15日開業。孔雀の間を公式宴会場案内で確認。宴会場自体の開設日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府大阪市北区天満橋1丁目8番50号（帝国ホテル大阪内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+            "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+            "https://www.j-hotel.or.jp/hall/38975/"
+          ]
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "全室面積1,665㎡（前室440㎡＋主室1,225㎡）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室",
+            "value": 1665,
+            "unit": "m2",
+            "capacityType": "area"
+          },
+          {
+            "text": "天井高7.8m。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室",
+            "value": 7.8,
+            "unit": "m",
+            "capacityType": "ceiling_height"
+          },
+          {
+            "text": "正餐750名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（正餐）",
+            "value": 750,
+            "unit": "persons",
+            "capacityType": "seated_banquet"
+          },
+          {
+            "text": "立食1,500名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（立食）",
+            "value": 1500,
+            "unit": "persons",
+            "capacityType": "standing_buffet"
+          },
+          {
+            "text": "着席ブフェ560名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（着席ブフェ）",
+            "value": 560,
+            "unit": "persons",
+            "capacityType": "seated_buffet"
+          },
+          {
+            "text": "シアター1,200名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（シアター）",
+            "value": 1200,
+            "unit": "persons",
+            "capacityType": "theater"
+          },
+          {
+            "text": "スクール740名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（スクール）",
+            "value": 740,
+            "unit": "persons",
+            "capacityType": "classroom"
+          },
+          {
+            "text": "ロの字198名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（ロの字）",
+            "value": 198,
+            "unit": "persons",
+            "capacityType": "boardroom"
+          },
+          {
+            "text": "コの字156名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.imperialhotel.co.jp/osaka/banquet/room/kujaku",
+              "https://mice.jnto.go.jp/organizer-support/search/venue-detail/1028.html",
+              "https://www.j-hotel.or.jp/hall/38975/"
+            ],
+            "spaceName": "孔雀の間全室（コの字）",
+            "value": 156,
+            "unit": "persons",
+            "capacityType": "u_shape"
+          }
+        ],
+        "otherFacts": [
+          "東西分割利用：西890㎡・東775㎡。全室とは異なる利用条件。",
+          "宴会場固有の開設日・初利用日・改装履歴は未確認。ホテル本体の開業日を転用しない。",
+          "1,500名は立食形式の人数であり固定定員ではない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第9グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39420,16 +41811,123 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1988年11月10日開館。愛称プリズムホール。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府八尾市光町2丁目40番",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://prismhall.jp/prismhallabout2",
+            "https://prismhall.jp/renewal",
+            "https://prismhall.jp/shisetsu/mainhall",
+            "https://www.zenkoubun.jp/search/hall_0270919.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "八尾市文化会館竣工。",
+            "type": "construction_completed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1988-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "八尾市文化会館（プリズムホール）開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1988-11-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修のため全館休館開始。",
+            "type": "temporary_closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2021-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大規模改修後グランドオープン。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "eventCode": "reopening",
+            "date": "2022-08-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール現行1,317席（椅子席1,310＋車いす席7）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "spaceName": "大ホール（現行）",
+            "value": 1317,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール改修前1,440席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://prismhall.jp/prismhallabout2",
+              "https://prismhall.jp/renewal",
+              "https://prismhall.jp/shisetsu/mainhall",
+              "https://www.zenkoubun.jp/search/hall_0270919.html"
+            ],
+            "spaceName": "大ホール（改修前）",
+            "value": 1440,
+            "unit": "seats",
+            "capacityType": "historical_capacity"
+          }
+        ],
+        "otherFacts": [
+          "愛称はプリズムホール。会場登録はホール指定なしのため、大ホール1,317席を施設全体定員としない。",
+          "全国公立文化施設協会の1,326席は現行公式値1,317席と一致せず、掲載時点・算出条件が未確認の資料差として保持。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第10グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39448,16 +41946,43 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：公園管理者の公式案内で広場を確認。広場の供用開始時期、公演時の区画は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：主催FM802公式アーカイブに2003年7月27日、万博記念公園自然文化園もみじ川芝生広場、C&A出演が明記される。登録公演当日の広場の供用と同一性を直接確認。広場の開設年月日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "outdoor_space",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府吹田市千里万博公園（万博記念公園内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.expo70-park.jp/facility/reserve/nature-10/",
+            "https://www.pref.osaka.lg.jp/documents/29700/besshi11201-3.pdf",
+            "https://funky802.com/meet/archive/detail.php?year=2003"
+          ]
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "広場面積36,000㎡。天然芝生。収容人数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.expo70-park.jp/facility/reserve/nature-10/",
+              "https://www.pref.osaka.lg.jp/documents/29700/besshi11201-3.pdf",
+              "https://funky802.com/meet/archive/detail.php?year=2003"
+            ],
+            "spaceName": "もみじ川芝生広場",
+            "value": 36000,
+            "unit": "m2",
+            "capacityType": "area"
+          }
+        ],
+        "otherFacts": [
+          "大阪府・公園管理者資料で野外コンサートの専用使用施設として扱われる。",
+          "2003年7月27日「MEET THE WORLD BEAT 2003」が開催され、CHAGE and ASKAが出演。",
+          "広場の開設日、固定収容人数、公演時の舞台位置・使用範囲・実効面積は未確認。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第10グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
@@ -39475,16 +42000,73 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2021年8月1日開館。2025年5月1日から愛称東京建物 Brillia HALL 箕面。大ホールを確認。旧市民会館グリーンホールとは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大阪府箕面市船場東3丁目10番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://minoh-geino.jp/theater/",
+            "https://www.city.minoh.lg.jp/katudou/gekijouaisyou.html",
+            "https://www.city.minoh.lg.jp/shisetsu/halltanto/bunka-geino.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "箕面市立文化芸能劇場開館。",
+            "type": "public_opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://minoh-geino.jp/theater/",
+              "https://www.city.minoh.lg.jp/katudou/gekijouaisyou.html",
+              "https://www.city.minoh.lg.jp/shisetsu/halltanto/bunka-geino.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2021-08-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "愛称「東京建物 Brillia HALL 箕面」の使用開始。正式施設名称は変更なし。",
+            "type": "name_changed",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://minoh-geino.jp/theater/",
+              "https://www.city.minoh.lg.jp/katudou/gekijouaisyou.html",
+              "https://www.city.minoh.lg.jp/shisetsu/halltanto/bunka-geino.html"
+            ],
+            "eventCode": "name_changed",
+            "date": "2025-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,401席（1階935席、2階466席）。1階935席にはオーケストラピット128席・車いす席8席を含む。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://minoh-geino.jp/theater/",
+              "https://www.city.minoh.lg.jp/katudou/gekijouaisyou.html",
+              "https://www.city.minoh.lg.jp/shisetsu/halltanto/bunka-geino.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1401,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          "小ホール300席は別ホールの仕様であり、大ホール定員へ加算しない。",
+          "大ホール固有の改修履歴は未確認。舞台寸法は資料間で測定箇所・定義が異なる可能性があるため単一値に統合しない。"
+        ],
+        "sourceNote": "大阪府施設情報・沿革 Stage 1〜3（2026-12-07まで）を反映。未確認事項・資料相違はotherFactsに明記。根拠と詳細は大阪府第10グループ Stage 3 最終レビュー報告書を参照。"
       }
     },
     {
