@@ -42084,16 +42084,81 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2021年9月開館。姫路市文化コンベンションセンター（アクリエひめじ）の大ホール。旧姫路市文化センターとは別施設として維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県姫路市神屋町143-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.himeji-ccc.jp/organizer/policy.html",
+            "https://www.himeji-ccc.jp/organizer/large_hall.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【竣工・完成】2021年2月：アクリエひめじ施設全体の竣工。大ホール単独の完成日とは表現しない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://jatet.or.jp/journal/data/jatet_journal_2021-22_vol19.pdf#page=4",
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000004/4069/R3syuyougaiyou.pdf#page=42"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2021-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館・開業】2021年9月1日：アクリエひめじ施設全体の開館。大ホールの初公演・初利用日とは同一視しない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://jatet.or.jp/journal/data/jatet_journal_2021-22_vol19.pdf#page=4",
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000004/4069/R3syuyougaiyou.pdf#page=42"
+            ],
+            "eventCode": "public_opening",
+            "date": "2021-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席2,010席（1階1,230席、2階456席、3階324席）。車いす席・多目的鑑賞室は別枠案内であり加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.himeji-ccc.jp/organizer/large_hall.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2010,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "3層バルコニー形式・プロセニアム形式。舞台面積約360㎡、幅約20m、奥行約18m（施設公式仕様）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.himeji-ccc.jp/organizer/large_hall.html"
+            ]
+          },
+          {
+            "text": "大ホール単独の供用開始日・初利用日・初公演日は未確認。イベントごとの販売可能席数・ステージ構成による使用席数は変動する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.himeji-ccc.jp/organizer/large_hall.html",
+              "https://www.himeji-ccc.jp/organizer/policy.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第1グループ Stage 3確定内容。施設全体の竣工・開館と大ホール単独の初利用日を区別。reviewStatusは未確認事項が残るためpartial。"
       }
     },
     {
@@ -42113,16 +42178,171 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1980年9月11日開店。震災等を経て2008年に現店舗で営業再開。対象4記録は2014年以降。神戸市中央区。旧店舗を同一建物とは扱わない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区下山手通2丁目17-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.chicken-george.co.jp/hall/",
+            "https://www.chicken-george.co.jp/schedule/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【初代店舗開店】1980年9月11日：レコードをBGMにした飲食店として開店。本格的なライブハウス営業開始とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chicken-george.co.jp/1980/09/11/1/",
+              "https://chicken-george-40th.com/history/1980/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980-09-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【ライブハウス営業開始】1981年：改装・設備拡充後、本格的なライブハウスとして毎夜のライブを開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chicken-george-40th.com/history/1980/index.html"
+            ],
+            "eventCode": "other",
+            "date": "1981",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【初代店舗営業終了】1993年10月：同年11月に同じキャバレー建物内の別フロアへ移転。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chicken-george-40th.com/history/1990/index.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "1993-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【被災】1995年1月17日：阪神・淡路大震災により2代目店舗が全壊。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chicken-george-40th.com/history/1990/index.html"
+            ],
+            "eventCode": "other",
+            "date": "1995-01-17",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【3代目店舗再開】1995年12月：再開。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chicken-george-40th.com/history/1990/index.html"
+            ],
+            "eventCode": "reopened",
+            "date": "1995-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【3代目店舗営業終了】2005年：公式史記載。月日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chicken-george-40th.com/history/2000/index.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2005",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【現店舗再開】2008年5月1日：FM MOOVが日付を記載し「3度目のリニューアルオープン」と説明。ラジオ関西記事は現店舗を「4代目」と説明。二次資料確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fm-moov.com/shoukai/chicken_geroge.html",
+              "https://jocr.jp/raditopi/2022/03/26/418143/?detail-page=2"
+            ],
+            "eventCode": "reopened",
+            "date": "2008-05-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "立見形式：500名。公式レイアウト条件付きであり固定席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chicken-george.co.jp/wp-content/uploads/standing.pdf"
+            ],
+            "spaceName": "立見形式",
+            "value": 500,
+            "unit": "persons",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "椅子のみ：190席。立見形式とは別レイアウト。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chicken-george.co.jp/wp-content/uploads/chair.pdf"
+            ],
+            "spaceName": "椅子のみ",
+            "value": 190,
+            "unit": "seats",
+            "capacityType": "layout_capacity"
+          },
+          {
+            "text": "椅子・テーブル形式：150席。別レイアウト。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chicken-george.co.jp/wp-content/uploads/table_chair.pdf"
+            ],
+            "spaceName": "椅子・テーブル",
+            "value": 150,
+            "unit": "seats",
+            "capacityType": "layout_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現店舗は建て替え後のビル地下1階。「4代目」と「3度目のリニューアルオープン」は数え方が異なるため両方保持。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.chicken-george.co.jp/hall/",
+              "https://jocr.jp/raditopi/2022/03/26/418143/?detail-page=2",
+              "https://jocr.jp/raditopi/2022/03/26/418143/?detail-page=2"
+            ]
+          },
+          {
+            "text": "2008年5月1日の再開を示す施設自身の一次資料は未確認。各時代の建物・敷地境界の詳細も未確認。立見500名等はレイアウト別公称値で、催事ごとの実販売数ではない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fm-moov.com/shoukai/chicken_geroge.html",
+              "https://jocr.jp/raditopi/2022/03/26/418143/?detail-page=2",
+              "https://www.chicken-george.co.jp/wp-content/uploads/standing.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第1グループ Stage 3確定内容。各時代の店舗・建物を現店舗と同一視しない。2008年再開日は二次資料確認。"
       }
     },
     {
@@ -42142,16 +42362,53 @@
       "verification": "confirmed",
       "note": "1964年から神戸市の現校地。学内会場未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式沿革で1964年開学を再確認。学園祭当日の会場は不明。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：大学公式大学祭案内に第26回（1989年）以降10月第4土日と同窓会行事の同時開催を記載。1980年当時の会場・開催日をこの後年の規則から推定しない。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：大学公式沿革の1964年現校地開学と1980年登録公演を照合。神戸市の校地単位に限定し、当日建物・開催日原典は別途調査。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "university",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市東灘区森北町6丁目2-23",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.konan-wu.ac.jp/access/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【大学開学・校地移転】1964年：甲南女子大学開学、現在の神戸市東灘区校地へ移転。大学・校地単位の沿革であり個別ホールの開館記録ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.konan-wu.ac.jp/about/message/history.php"
+            ],
+            "eventCode": "establishment",
+            "date": "1964",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大学公式キャンパスマップは管理棟・3号館・渡廊下を村野藤吾設計、1964年完成と説明し、2019年3月29日付の登録有形文化財登録を案内。C&A公演会場だった証拠はなく、キャンパス参考情報としてのみ記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.konan-wu.ac.jp/institution/map/"
+            ]
+          },
+          {
+            "text": "1980年10月25日とされるC&A公演の開催日・開催実績を示す当時の一次資料、当日使用された具体的建物・講堂・屋外会場、個別ホールの定員・竣工年は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/",
+              "https://w.atwiki.jp/cavc/pages/41.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第1グループ Stage 3確定内容。大学・校地単位の情報のみ登録し、当日の建物・ホール・定員は推定しない。"
       }
     },
     {
@@ -42169,16 +42426,97 @@
       "verification": "confirmed",
       "note": "1981年六甲統合。旧校地も神戸市。公演当日の具体会場は未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学・学校法人公式に、1966年垂水区に大学設立、1981年六甲へ統合と記載。旧校地と現校地を区別し、学内公演会場は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：学院公式130年史で大学の垂水から六甲への移転が1981年4月、統合学舎落成式は11月9日と確認。11月15日登録公演を六甲校地単位で確認。建物未特定。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "university",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市灘区篠原伯母野山町1-2-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.shoin.ac.jp/guide/campus/access/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【六甲学舎へ移転】1981年4月：大学が垂水学舎から六甲学舎へ移転。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shoin.ac.jp/guide/outline/history.html",
+              "https://www.shoin.jp/130th/history/"
+            ],
+            "eventCode": "relocated",
+            "date": "1981-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【落成式】1981年11月9日：六甲統合学舎落成式。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shoin.ac.jp/guide/outline/history.html",
+              "https://www.shoin.jp/130th/history/"
+            ],
+            "eventCode": "opening_ceremony",
+            "date": "1981-11-09",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【チャペル第1回コンサート】1981年11月：大学チャペルの沿革に記載。C&A公演と同一の催事ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ksw.shoin.ac.jp/chapel/welcome/history.html"
+            ],
+            "eventCode": "other",
+            "date": "1981-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【共学化・名称変更】2025年：神戸松蔭大学へ名称変更。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shoin.ac.jp/guide/outline/history.html"
+            ],
+            "eventCode": "renamed",
+            "date": "2025",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "1981年11月15日のC&A登録公演について、二次資料間で所在地分類が「兵庫県」と「神奈川県」に相違。神奈川県の松蔭大学は別の学校で、公式沿革上2000年開学。1981年公演先を神奈川の現大学へ遡及的に結び付けない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.shoin.ac.jp/guide/outline/history.html",
+              "https://www.shoin-u.ac.jp/introduction/outline/",
+              "https://w.atwiki.jp/cavc/pages/42.html",
+              "https://ca.ladomi.net/live_ca"
+            ]
+          },
+          {
+            "text": "1981年11月15日の「松蔭女子大」が神戸の松蔭女子学院大学を指すか、当日の具体的建物が何かは原資料未確認。チャペルと推定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shoin.jp/130th/history/",
+              "https://ksw.shoin.ac.jp/chapel/welcome/history.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第1グループ Stage 3確定内容。1981年11月15日公演の所在地分類に矛盾があるため、会場同定・建物指定は保留。"
       }
     },
     {
@@ -42196,16 +42534,106 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1984年10月6日開館。神戸ポートアイランドホール（ワールド記念ホール）。神戸市公式資料と全国公立文化施設協会の施設案内を照合。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区港島中町6丁目12-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kobe.lg.jp/a27565/world.html",
+            "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1984年8月：神戸市スポーツ協会資料に基づく。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/documents/79677/20251028kobeshisportkyokai.pdf#page=42",
+              "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1984-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【供用開始】1984年10月：神戸市資料は月単位で記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/a27565/world.html",
+              "https://www.city.kobe.lg.jp/documents/79677/20251028kobeshisportkyokai.pdf#page=42"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開館年月日】1984年10月6日：全国公立文化施設協会の施設情報掲載日付。市資料は月単位のため、日付精度の根拠性格を注記。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0282213.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-10-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定席3,528席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou"
+            ],
+            "spaceName": "固定席",
+            "value": 3528,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "アリーナ仮設席約4,500席。イベント構成に依存する仮設席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou"
+            ],
+            "spaceName": "アリーナ仮設席",
+            "value": 4500,
+            "unit": "seats",
+            "capacityType": "temporary_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "正式名称表記として「神戸ポートアイランドホール（ワールド記念ホール）」を記録。アリーナ面積3,100㎡、縦82.5m×横42.5m、最高天井高約30m。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou",
+              "https://kobe-convention.jp/ja/planning/venues-and-accommodations/world-kobe/"
+            ]
+          },
+          {
+            "text": "最大約8,000人は仮設席を含むイベント構成上の概数であり、固定席数ではない。イベントごとの仮設席・販売可能席数は異なる。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-spokyo.jp/worldsp-kobe/about/gaiyou",
+              "https://kobe-convention.jp/ja/planning/venues-and-accommodations/world-kobe/"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第2グループ Stage 3確定内容。1984年10月6日は公文協掲載日付であり、市資料による供用開始確認は1984年10月まで。"
       }
     },
     {
@@ -42223,16 +42651,125 @@
       "verification": "provisional-location",
       "note": "【従前の備考】1995年被災・1999年再建。登録名が新旧にまたがるため同一建物として扱わない。現行マスター仕様では日付別分割不可。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者公式で1995年1月17日の震災により旧会館営業不能、1999年4月新会館開業。公演時の建物とホールを区別する必要があるため保留。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区御幸通8丁目1-6",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kih.co.jp/company"
+          ],
+          "note": "現行新会館の住所。旧会館時代に遡及適用しない。"
+        },
+        "timeline": [
+          {
+            "text": "【旧会館竣工・営業開始】1956年10月：旧神戸国際会館の建物竣工・営業開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.city.kobe.lg.jp/information/public/online/hyakkei/works/works03.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1956-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【旧会館営業休止・被災】1995年1月：阪神・淡路大震災により旧会館が全壊等の被害を受け、営業休止。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.city.kobe.lg.jp/information/public/online/hyakkei/works/works03.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "1995-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【旧建物解体開始】1995年2月：取り壊し決定・工事開始。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/information/public/online/hyakkei/works/works03.html"
+            ],
+            "eventCode": "other",
+            "date": "1995-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【新会館建設着手】1996年11月：新会館建設工事着手。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company"
+            ],
+            "eventCode": "construction_started",
+            "date": "1996-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【新会館竣工】1999年4月：新会館建物竣工、商業ゾーン・オフィス棟営業開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1999-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【新会館・こくさいホール営業開始】1999年5月：こくさいホールこけら落とし・全館営業開始。こけら落としコンサートは5月28日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.kobe-np.co.jp/rentoku/sinsai/05/199905/0005477198.shtml",
+              "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&id=1000317770&ldtl=1&mcmd=25&page=ref_view&pg=8&st=update&tcd=2210004&tcd_lk=1&tt=2210004&tt_lk=1"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧会館と新会館は別建物。現行住所を旧会館時代に遡及適用しない。jp-kinki-085は新旧の施設名をまたぐ施設レベルの記録、jp-kinki-086は新会館内のこくさいホールを表す別レコード。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.city.kobe.lg.jp/information/public/online/hyakkei/works/works03.html"
+            ]
+          },
+          {
+            "text": "旧会館の正確な住所表記、ホールの正式名称・構造・定員、旧会館時代の個別公演のホール指定は未確認。新旧会館を同一建物として扱わず、C&A公演記録の年代ごとの建物特定は別途原典確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.city.kobe.lg.jp/information/public/online/hyakkei/works/works03.html",
+              "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&id=1000317770&ldtl=1&mcmd=25&page=ref_view&pg=8&st=update&tcd=2210004&tcd_lk=1&tt=2210004&tt_lk=1"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第2グループ Stage 3確定内容。新旧会館は別建物。現行住所は新会館にのみ適用。"
       }
     },
     {
@@ -42249,16 +42786,106 @@
       "verification": "confirmed",
       "note": "再建後のこくさいホール。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区御幸通8丁目1-6",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kih.co.jp/company",
+            "https://www.kih.co.jp/kokusaihall/facilities/index"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【新会館建物竣工】1999年4月：新・神戸国際会館建物竣工。ホール単独の開館日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1999-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【こくさいホールこけら落とし・全館営業開始】1999年5月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.kobe-np.co.jp/rentoku/sinsai/05/199905/0005477198.shtml"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【こけら落としコンサート】1999年5月28日：朝比奈隆指揮・大阪フィルハーモニー交響楽団。同時代報道・国立国会図書館レファレンスで補強。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kobe-np.co.jp/rentoku/sinsai/05/199905/0005477198.shtml",
+              "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&id=1000317770&ldtl=1&mcmd=25&page=ref_view&pg=8&st=update&tcd=2210004&tcd_lk=1&tt=2210004&tt_lk=1"
+            ],
+            "eventCode": "other",
+            "date": "1999-05-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行定員2,112名（固定席2,022席・立見90名）。固定席と立見を分けて記録し、車椅子スペース等は単純加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/kokusaihall/facilities/index"
+            ],
+            "spaceName": "こくさいホール・固定席",
+            "value": 2022,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "立見90名。現行定員2,112名の内訳。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/kokusaihall/facilities/index"
+            ],
+            "spaceName": "こくさいホール・立見",
+            "value": 90,
+            "unit": "persons",
+            "capacityType": "standing_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "舞台間口21.6m、奥行18.0m、高さ9.5～12.6m（可動プロセニアム方式）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/kokusaihall/facilities/index",
+              "https://marumo.co.jp/pdf/datasheet/lds246.pdf#page=1"
+            ]
+          },
+          {
+            "text": "本レコードは1999年再建後の新会館内ホールを指す。1956年旧会館の沿革・施設情報を本ホールの開館情報として混同しない。2,112名は現行公式情報であり、1999年当時の座席数が同一だったことは未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kih.co.jp/company",
+              "https://www.kih.co.jp/kokusaihall/facilities/index"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第2グループ Stage 3確定内容。現行定員は固定席2,022席と立見90名の内訳。"
       }
     },
     {
@@ -42276,16 +42903,121 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年開館（報道、運営会社資料の検索表示も参照）。開館月日は原文未取得のため未確定。映画館転用を経て2023年9月にホールとして再開（報道）。休館期間の正確な日付は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区浪花町59番地（神戸朝日ビル4階）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kobe-asahihall.jp/access/",
+            "https://www.kobe-asahihall.jp/rental/outline.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1994年4月1日：神戸朝日ホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://asahibuilding.co.jp/hall.html",
+              "https://www.kobe-asahihall.jp/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【旧ホール休館】2004年4月：旧ホール休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://asahibuilding.co.jp/hall.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2004-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【映画館営業開始】2017年11月3日：旧ホール跡の4階部分が「シネ・リーブル神戸 アネックス」として営業開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ttcg.jp/cinelibre_kobe/event/images/news1026.pdf#page=1"
+            ],
+            "eventCode": "other",
+            "date": "2017-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【映画館営業終了】2020年10月18日：シネ・リーブル神戸 アネックス営業終了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ttcg.jp/topics/2020/09111500_12163.html",
+              "https://www.kobe-np.co.jp/news/sougou/202009/0013704875.shtml"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2020-10-18",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【再開館】2023年9月8日：神戸朝日ホール再開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-asahihall.jp/about/",
+              "https://www.kobe-np.co.jp/news/society/202309/0016764867.shtml"
+            ],
+            "eventCode": "reopened",
+            "date": "2023-09-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現行固定席505席。1994年開館当初の座席設備が2023年再開館後も継続したという意味ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-asahihall.jp/rental/outline.html"
+            ],
+            "spaceName": "ホール",
+            "value": 505,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行舞台仕様：間口20.5m、奥行10.0m、プロセニアム高9.0m、簀の子高12.3m。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-asahihall.jp/rental/outline.html"
+            ]
+          },
+          {
+            "text": "2004年休館から2017年映画館転用までの4階部分の用途、2020年映画館営業終了から2023年ホール再開館までの具体的用途は未確認。2023年再開館時に客席・舞台機器が一新されたとの報道があり、旧ホールと現行設備を同一視しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-np.co.jp/news/society/202309/0016764867.shtml",
+              "https://ttcg.jp/topics/2020/09111500_12163.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第2グループ Stage 3確定内容。1994年開館と2023年再開館を別イベントとして記録。"
       }
     },
     {
@@ -42303,16 +43035,69 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1973年10月1日開館、神戸市大倉山の施設。ホール未指定の11記録は施設単位とし、大・中ホールは断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区楠町4丁目2-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kobe-bunka.jp/hall/50th/history/",
+            "https://www.kobe-bunka.jp/hall/news/20672/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1973年10月1日：神戸文化ホール施設全体の開館日。個別ホールの独立開館日とは扱わない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-bunka.jp/hall/50th/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1973-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館予定】2028年3月：現・神戸文化ホール（大ホール・中ホール）閉館予定。神戸市公表の予定情報であり実績ではない。最終利用日・最終公演日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/a36708/press/455593855536.html",
+              "https://www.city.kobe.lg.jp/a36708/979368016156.html"
+            ],
+            "eventCode": "planned_closure",
+            "date": "2028-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "新・神戸文化ホールは三宮地区への移転施設であり、現施設とは別建物。新施設の2028年6月頃開館予定を、現施設の沿革・住所・営業実績に混在させない。既存IDは現・神戸文化ホールを指す。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/a36708/press/455593855536.html",
+              "https://www.city.kobe.lg.jp/a36708/kanko/bunka/gejutsu/bunkahallsebi/index.html"
+            ]
+          },
+          {
+            "text": "ホール未指定の公演記録について、大ホール・中ホールのいずれかを推定しない。新施設を別ID化するかは施設情報更新とは別の会場同定判断。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-bunka.jp/hall/50th/history/",
+              "https://www.city.kobe.lg.jp/a36708/press/455593855536.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第3グループ Stage 3確定内容。2028年3月閉館は予定情報であり実績ではない。"
       }
     },
     {
@@ -42331,16 +43116,80 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1973年10月1日開館の神戸文化ホール内大ホール。神戸市。大ホールと（大）の表記差を維持し、ホール未指定とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県神戸市中央区楠町4丁目2-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kobe-bunka.jp/hall/50th/about/large-hall/",
+            "https://www.kobe-bunka.jp/hall/50th/history/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【施設全体開館】1973年10月1日：神戸文化ホール施設全体の開館日。大ホール単独の初使用日・独立開館日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-bunka.jp/hall/50th/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1973-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大ホール閉館予定】2028年3月：現施設の閉館予定。最終利用日・最終公演日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/a36708/press/455593855536.html",
+              "https://www.kobe-bunka.jp/hall/50th/about/large-hall/"
+            ],
+            "eventCode": "planned_closure",
+            "date": "2028-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール現行固定席2,043席。現行施設資料の値であり1973年開館当初から不変とは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-bunka.jp/hall/50th/about/large-hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 2043,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "舞台間口22.2m、奥行16m、高さ8.8m（現行施設仕様）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kobe-bunka.jp/hall/50th/about/large-hall/"
+            ]
+          },
+          {
+            "text": "大ホール単独の開館日・初使用日は未確認。新・神戸文化ホールは別建物であり、新施設の住所・定員・沿革を本レコードに混在させない。個別C&A公演のホール指定も原典確認が必要。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kobe.lg.jp/a36708/press/455593855536.html",
+              "https://www.kobe-bunka.jp/hall/50th/about/large-hall/"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第3グループ Stage 3確定内容。1973年10月1日は施設全体の開館日。2028年3月閉館は予定。"
       }
     },
     {
@@ -42357,16 +43206,83 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1982年7月10日開館。尼崎市総合文化センターのアルカイックホール。中ホールは1993年11月10日開館で別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県尼崎市昭和通2丁目7-16",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.archaic.or.jp/center/arc/",
+            "https://www.city.amagasaki.hyogo.jp/map/1000380/1000421/1000840.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1982年7月10日：尼崎アルカイックホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.archaic.or.jp/center/arc/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-07-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【休館開始】2026年4月1日：文化棟・大ホール棟の利用停止。「当面の間」の休館であり、永久閉館・条例廃止・解体とは異なる。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.archaic.or.jp/important/detail.php?id=137",
+              "https://www.city.amagasaki.hyogo.jp/manabu/art/1040636.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "運営者公式の固定席定員1,820席。内訳：1階1,352席（通常客席1,234席＋オーケストラピット席118席）、2階468席。オーケストラピット席は催物によって使用できない場合がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.archaic.or.jp/center/arc/",
+              "https://www.archaic.or.jp/guide/seat.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1820,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "全国公立文化施設協会掲載の2,030席は運営者公式値1,820席と相違。差の理由は未解決であり、誤記と断定しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0280959.html",
+              "https://www.archaic.or.jp/center/arc/"
+            ]
+          },
+          {
+            "text": "2026年4月1日から「当面の間」休館。再開時期未定。尼崎市は耐震化事業を見直し、既存施設の改修に替わる再整備のあり方を検討中。operatingStatus=closedは休館中の現況を示し、永久閉館・廃止の意味ではない。中ホール「あましんアルカイックホール・オクト」は別ホールであり、大ホールの営業状態・定員に混在させない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.archaic.or.jp/important/detail.php?id=137",
+              "https://www.city.amagasaki.hyogo.jp/manabu/art/1040636.html",
+              "https://www.city.amagasaki.hyogo.jp/map/1000380/1000421/1000840.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第3グループ Stage 3確定内容。2026年4月1日以降は当面休館。永久閉館・廃止とは扱わない。"
       }
     },
     {
@@ -42385,16 +43301,94 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1972年開館、2021年12月28日閉館。姫路市。後継のアクリエひめじとは別施設。閉館告知の西暦1973年は昭和47年及び市公式年表と矛盾するため1972年を採用。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県姫路市西延末426番地1（手柄山中央公園内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000005/5881/R3siseinogaiyou.pdf",
+            "https://bunkacenter.himeji-culture.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】1972年10月：姫路市文化センター開館。市政概要の昭和47年10月と市公式年表の1972年開館が一致。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000005/5881/R3siseinogaiyou.pdf",
+              "https://www.city.himeji.lg.jp/shisei/0000007248.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館】2021年12月28日：施設管理者の閉館告知および財団事業報告に基づく。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bunkacenter.himeji-culture.jp/",
+              "https://himeji-culture.jp/wp/wp-content/uploads/2022/07/R0301jigyohokoku.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2021-12-28",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,657席（別途立見300人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000005/5881/R3siseinogaiyou.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1657,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：固定席493席（別途立見150人）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000005/5881/R3siseinogaiyou.pdf"
+            ],
+            "spaceName": "小ホール",
+            "value": 493,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "後継のアクリエひめじとは別施設・別建物として扱う。施設全体レコードのcapacityをホール別定員の合算値にしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000005/5881/R3siseinogaiyou.pdf",
+              "https://www.himeji-ccc.jp/organizer/large_hall.html"
+            ]
+          },
+          {
+            "text": "市資料にR4解体予定等の計画記載はあるが、解体完了日および建物撤去完了は確認できない。demolishedのtimelineは登録しない。跡地の具体的現況・用途も未確定。大ホール・小ホール単独の開館日・初使用日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.himeji.lg.jp/sangyo/cmsfiles/contents/0000014/14218/210727_01_koebtutaiwakekka.pdf",
+              "https://www.city.himeji.lg.jp/sangyo/cmsfiles/contents/0000014/14218/02shiryo16.pdf",
+              "https://himeji-culture.jp/wp/wp-content/uploads/2022/07/R0301jigyohokoku.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第4グループ Stage 3確定内容。1972年10月開館、2021年12月28日閉館。解体完了は未確認。"
       }
     },
     {
@@ -42414,16 +43408,92 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2005年10月開館。西宮市高松町。運営者の施設案内でKOBELCO大ホールを確認。大ホールの別表記は同じホールとして維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県西宮市高松町2-22",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www1.gcenter-hyogo.jp/access/",
+            "https://www1.gcenter-hyogo.jp/about/center.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【センター全体開館】2005年10月：兵庫県立芸術文化センター全体の開館年月。KOBELCO大ホール単独の初使用日・独立開館日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www1.gcenter-hyogo.jp/about/center.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2005-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【ネーミングライツ導入】2008年10月1日：「KOBELCO大ホール」の愛称導入。開館日とは区別する。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://web.pref.hyogo.lg.jp/kk18/press/documents/shiryou.pdf"
+            ],
+            "eventCode": "naming_rights_start",
+            "date": "2008-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【ネーミングライツ契約更新期間】2026年4月1日～2029年3月31日。現行愛称の契約継続期間。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://web.pref.hyogo.lg.jp/kk18/press/documents/shiryou.pdf"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2026-04-01",
+            "datePrecision": "day",
+            "endDate": "2029-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "通常総客席数2,001席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www1.gcenter-hyogo.jp/facilities/kobelco.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2001,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "オーケストラピット部を客席に転換した場合は2,141席。通常固定席数とは別条件であり、2,141席を標準定員として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www1.gcenter-hyogo.jp/facilities/kobelco.html"
+            ]
+          },
+          {
+            "text": "2005年10月はセンター全体の開館年月。大ホール単独の初使用日は未確認。2008年10月1日はネーミングライツ導入日。施設全期間を通じた大規模改修・休館履歴は網羅できていない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www1.gcenter-hyogo.jp/about/center.html",
+              "https://web.pref.hyogo.lg.jp/kk18/press/documents/shiryou.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第4グループ Stage 3確定内容。施設全体開館とホール単独の初使用、命名権導入日を区別。"
       }
     },
     {
@@ -42440,16 +43510,56 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1971年9月12日開館。愛称アワーズホール。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県明石市中崎1丁目3-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://akashi.hall-info.jp/akashi/",
+            "https://www.city.akashi.lg.jp/shisetsu/yoyaku/kashihall.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【施設全体開館】1971年9月12日：明石市立市民会館開館。施設全体の開館日であり、大ホール単独の初使用日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0280960.html",
+              "https://akashi.hall-info.jp/akashi/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-09-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "愛称は「アワーズホール」。施設は大ホール・中ホール、会議室等で構成。大ホール1,268席、中ホール450席は各ホールの定員であり、施設全体の単一capacityとして合算登録しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akashi.hall-info.jp/akashi/",
+              "https://www.city.akashi.lg.jp/documents/39378/keikakusoann.pdf"
+            ]
+          },
+          {
+            "text": "ホール指定なしの公演記録について、大ホール・中ホールのいずれかを推定しない。改修・設備更新の全履歴は今回確認資料だけでは網羅できない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akashi.hall-info.jp/akashi/",
+              "https://www.city.akashi.lg.jp/shisetsu/yoyaku/kashihall.html"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第4グループ Stage 3確定内容。施設全体レコード。ホール別定員は施設全体capacityに合算しない。"
       }
     },
     {
@@ -42466,16 +43576,68 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1971年9月12日開館。アワーズホールの大ホールは中ホールと別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "兵庫県明石市中崎1丁目3-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://akashi.hall-info.jp/akashi/seat/",
+            "https://akashi.hall-info.jp/akashi/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【市民会館施設全体開館】1971年9月12日：施設全体の開館日。大ホール単独の初使用日・独立開館日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0280960.html",
+              "https://akashi.hall-info.jp/akashi/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-09-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール標準定員1,268席（1階910席、2階358席）。施設公式の現行標準定員。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akashi.hall-info.jp/file/akashi_seat_dai.pdf",
+              "https://akashi.hall-info.jp/akashi/seat/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1268,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "可動席設置時は1,280名（1階922席）。標準定員1,268席とは異なる座席配置条件。オーケストラピット使用時はA～C列の90席を減席する。公演ごとの実際の座席配置は個別資料で確認する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://akashi.hall-info.jp/file/akashi_seat_dai.pdf"
+            ]
+          },
+          {
+            "text": "1971年9月12日は市民会館全体の開館日。大ホール単独の初使用日は未確認。1971年当初から現行座席仕様が不変だったとは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0280960.html",
+              "https://akashi.hall-info.jp/file/akashi_seat_dai.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "兵庫県第4グループ Stage 3確定内容。標準1,268席、可動席設置時1,280名、オーケストラピット使用時90席減を区別。"
       }
     },
     {
