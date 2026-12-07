@@ -44874,25 +44874,97 @@
       "verification": "confirmed",
       "note": "施設名と梨花ホールを確認。旧名称のホール指定なしとは区別。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒680-0017 鳥取県鳥取市尚徳町101-5",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+          ],
+          "note": "とりぎん文化会館内の梨花ホール所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1993年10月1日：とりぎん文化会館の開館日。梨花ホール単独の別日開場は確認できていない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【舞台設備改修】2007年12月～2008年3月：梨花ホール舞台設備改修に伴い利用停止。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "renovation",
+            "date": "2007-12",
+            "datePrecision": "month",
+            "endDate": "2008-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【大規模改修】2020年2月～10月：改修工事に伴い梨花ホール利用停止。工事の個別仕様は未確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "renovation",
+            "date": "2020-02",
+            "datePrecision": "month",
+            "endDate": "2020-10",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "梨花ホール最大収容人数2,000名。1階1,294席（車椅子席10席を含む）、2階固定席316席、3階固定席380席。オーケストラピット使用時は156席減。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/floor_guide/rika_hall/"
+            ],
+            "spaceName": "梨花ホール",
+            "value": 2000,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体の正式名称は鳥取県立県民文化会館、愛称はとりぎん文化会館。2026年4月からネーミングライツ第7期。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://db.pref.tottori.jp/PublicFacilityDBkoukai.nsf/61ed198a2e91aeb049257d01002bc9eb/78cd17b74efdb30849258cb9000157bb",
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "note": "本レコードは梨花ホール単位。施設全体の他ホール定員は含めない。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。梨花ホール単位のhallとしてactive。開館日・最大収容人数・舞台設備改修および2020年利用停止を公式資料で確認。改修工事の詳細仕様は未確認のためpartial。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-002",
       "prefecture": "鳥取県",
       "municipality": "鳥取市",
-      "name": "鳥取県立県民文化会館（とりぎん文化会館・ホール指定なし）",
+      "name": "とりぎん文化会館（施設全体）",
       "aliases": [
-        "鳥取県立県民文化会館"
+        "鳥取県立県民文化会館",
+        "とりぎん文化会館",
+        "鳥取県立県民文化会館（とりぎん文化会館・ホール指定なし）"
       ],
       "sources": [
         "https://db.pref.tottori.jp/PublicFacilityDBkoukai.nsf/61ed198a2e91aeb049257d01002bc9eb/78cd17b74efdb30849258cb9000157bb"
@@ -44900,16 +44972,94 @@
       "verification": "confirmed",
       "note": "同施設の正式名称。梨花ホールと断定しない。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒680-0017 鳥取県鳥取市尚徳町101-5",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://db.pref.tottori.jp/PublicFacilityDBkoukai.nsf/61ed198a2e91aeb049257d01002bc9eb/78cd17b74efdb30849258cb9000157bb"
+          ],
+          "note": "とりぎん文化会館（施設全体）の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1993年10月1日：とりぎん文化会館（鳥取県立県民文化会館）の施設全体開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【梨花ホール舞台設備改修】2007年12月～2008年3月：梨花ホール利用停止。施設全体の休館を意味しない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "renovation",
+            "date": "2007-12",
+            "datePrecision": "month",
+            "endDate": "2008-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【小ホール舞台設備改修】2009年1月～3月：小ホール利用停止。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "renovation",
+            "date": "2009-01",
+            "datePrecision": "month",
+            "endDate": "2009-03",
+            "endDatePrecision": "month"
+          },
+          {
+            "text": "【大規模改修】2020年：梨花ホールは2月～10月、小ホールは3月～7月に利用停止。施設全体の休館とは断定しない。工事内容の全容は未確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tottori-caf.or.jp/kenbun/facility/about/"
+            ],
+            "eventCode": "renovation",
+            "date": "2020-02",
+            "datePrecision": "month",
+            "endDate": "2020-10",
+            "endDatePrecision": "month"
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "施設全体の正式名称は「鳥取県立県民文化会館」、愛称は「とりぎん文化会館」。梨花ホール最大2,000名、小ホール最大500名。いずれも施設内の個別ホール定員であり、施設全体capacityとして合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://db.pref.tottori.jp/PublicFacilityDBkoukai.nsf/61ed198a2e91aeb049257d01002bc9eb/78cd17b74efdb30849258cb9000157bb",
+              "https://tottori-caf.or.jp/kenbun/reserve/guide/information/"
+            ],
+            "note": "建物面積は資料に19,515㎡／19,522.48㎡の差があるため、単一値を採用しない。"
+          },
+          {
+            "text": "指定管理者は公益財団法人鳥取県文化振興財団。指定期間は2024年4月1日～2029年3月31日。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://db.pref.tottori.jp/PublicFacilityDBkoukai.nsf/61ed198a2e91aeb049257d01002bc9eb/78cd17b74efdb30849258cb9000157bb"
+            ]
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。施設全体レコードとしてcultural_facility／active。会場名は「とりぎん文化会館（施設全体）」に統一し、正式名称「鳥取県立県民文化会館」と旧登録名をaliasesに保持する。個別ホール定員は合算せず、建物面積の資料差は未解決のためpartial。"
       }
     },
     {
@@ -44926,16 +45076,94 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：鳥取市公式施設案内で1967年開館の鳥取市民会館を確認。施設単位集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒680-0041 鳥取県鳥取市掛出町12番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.tottori.lg.jp/page/3111.html"
+          ],
+          "note": "鳥取市民会館所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1967年（昭和42年）：鳥取市公式資料は年単位で開館を確認。公文協登録の1967年1月12日は日単位の市公式一次資料で未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tottori.lg.jp/page/3111.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1967",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【耐震改修・リニューアル】2010年：耐震改修および客席拡充などを実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tottori.lg.jp/uploaded/attachment/31035.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2010",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館】2026年10月1日～2028年3月31日（予定）：空調等設備改修工事のため全館休館。2028年4月の貸出再開は予定であり、実績ではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tottori.lg.jp/page/20031.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-10-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール固定席930席。内訳は1階355席、2階325席、3階250席。別途車椅子席3席の案内あり。公文協登録の933席とは資料差があるが、市公式・運営者公式座席案内図の930席を採用。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tottori.lg.jp/page/3111.html",
+              "https://tottori-shinkoukai.or.jp/files/libs/1828/202204051439525870.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 930,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公文協施設情報は開館日を1967年1月12日、座席数を933席と登録している。市公式は開館年のみ、現行座席案内は930席のため、日付・席数の差異を注記として保持する。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0311052.html"
+            ],
+            "note": "1967年1月12日が当時の正式開館日か、933席の集計範囲は未解決。"
+          },
+          {
+            "text": "2026年10月1日～2028年3月31日（予定）の休館は設備改修に伴う一時休館であり、永久閉館ではない。改修後の設備仕様・座席数・実際の再開日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tottori.lg.jp/page/20031.html"
+            ],
+            "note": "2026年12月7日時点で休館期間中。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。鳥取市民会館はhall。設備改修による一時休館中のためoperatingStatus=closed。固定席930席を市公式・運営者公式座席図に基づき採用。開館日は1967年（年単位）まで、改修後仕様・実際の再開日は保留のためpartial。"
       }
     },
     {
@@ -44953,16 +45181,109 @@
       "verification": "confirmed",
       "note": "愛称の表記揺れ。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒683-0043 鳥取県米子市末広町294",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.bigship.or.jp/bigship/"
+          ],
+          "note": "米子コンベンションセンター（BiG SHiP）の施設所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1998年4月29日：米子コンベンションセンター開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0311060.html",
+              "https://www.bigship.or.jp/bigship/organizer/n262/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-04-29",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【ホール棟改修・一時休館】2019年6月1日～2020年3月5日：多目的ホール・小ホールを休館して特定天井耐震対策、舞台吊物機構設備・舞台照明設備等を改修。2020年3月6日に再オープン。会議棟は通常利用を継続し、全館休館ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bigship.or.jp/43/14/6/",
+              "https://www.bigship.or.jp/bigship/guest/18/improvement/s818/",
+              "https://www.bigship.or.jp/bigship/guest/18/improvement/y138/"
+            ],
+            "eventCode": "renovation",
+            "date": "2019-06-01",
+            "datePrecision": "day",
+            "endDate": "2020-03-05",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "多目的ホール：客席ホール仕様2,004席。平土間仕様では1,879㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bigship.or.jp/bigship/organizer/6/",
+              "https://www.zenkoubun.jp/search/hall_0311060.html"
+            ],
+            "spaceName": "多目的ホール",
+            "value": 2004,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：300席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bigship.or.jp/bigship/organizer/6/",
+              "https://www.zenkoubun.jp/search/hall_0311060.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 300,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "正式名称は「米子コンベンションセンター」、愛称は「BiG SHiP（ビッグシップ）」。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bigship.or.jp/bigship/organizer/n262/"
+            ],
+            "note": "正式名称と愛称は同一施設を指す。"
+          },
+          {
+            "text": "建設工期は1995年8月～1998年1月。建設工期の終期と開館日（1998年4月29日）は別項目として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://jccb.or.jp/system2/wp-content/uploads/2018/12/%E7%B1%B3%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%99%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E2%80%95%E3%83%BB%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf"
+            ]
+          },
+          {
+            "text": "施設構成は多目的ホール、小ホール、国際会議室、会議室、情報プラザ等。ホール別定員を施設全体の収容人数として合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.bigship.or.jp/bigship/organizer/6/"
+            ]
+          },
+          {
+            "text": "指定管理者は公益財団法人とっとりコンベンションビューロー。指定期間は2024～2028年度。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.tottori.lg.jp/31527.htm"
+            ]
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。米子コンベンションセンターはコンベンション施設としてconvention_hall／active。正式名称・愛称、所在地、開館日、ホール別定員、2019～2020年のホール棟改修を確認。改修休館は多目的ホール・小ホールが対象で、会議棟は通常利用継続。改修の全設備仕様・個別施設の現行条件に未確認事項が残るためpartial。"
       }
     },
     {
@@ -44980,16 +45301,123 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1991年10月1日開館。米子市末広町。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鳥取県米子市末広町293",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.yonago.lg.jp/secure/59999/R7-3gaiyo_hall.pdf",
+            "https://yonagobunka.net/culturehall/shisetsu/mainhall/"
+          ],
+          "note": "米子市文化ホールの所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1991年10月1日：米子市文化ホール開館。市の資料で開館日を確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0311055.html",
+              "https://www.city.yonago.lg.jp/secure/59999/R7-3gaiyo_hall.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【設備改修・修繕】2015～2019年度：空調設備、舞台照明・舞台系統空調、自動火災報知設備・スピーカー、舞台照明プラグ、音響卓等の改修・修繕を実施。個別年度の工事項目は市の個別施設計画に記載。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yonago.lg.jp/secure/57041/05Kohyou.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2015",
+            "datePrecision": "year",
+            "endDate": "2019",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "【維持修繕】2021年度：絨毯・敷石の補修、雨漏り対策、外壁・鉄扉の再塗装等を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yonagobunka.net/user/filer_public/9c/82/9c8248eb-05bd-4b0f-84c0-cfe3674473ae/wen-hua-horushi-ye-bao-gao-shu-r3.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2021",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【維持修繕】2024年度：メインホール座席の張替え・ネジ締め、館内外巡回および小修繕を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yonagobunka.net/user/filer_public/c3/db/c3db5a28-1b03-4362-8c1c-bfa7c3abe1a1/r6_culture.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2024",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホールの一般固定席は672席。車椅子スペース2席は固定席数と区別する。全国公立文化施設協会の702席表記は算定根拠・内訳を確認できず、固定席数として採用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yonagobunka.net/culturehall/shisetsu/mainhall/",
+              "https://www.city.yonago.lg.jp/secure/59999/R7-3gaiyo_hall.pdf"
+            ],
+            "spaceName": "メインホール",
+            "value": 672,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建物は鉄骨鉄筋コンクリート造、地上4階・地下1階、延床面積4,922.73㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yonago.lg.jp/secure/59999/R7-3gaiyo_hall.pdf"
+            ]
+          },
+          {
+            "text": "施設構成はメインホール、イベントホール、楽屋、練習室、展示室、研修室、和室、オープンスペース等。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yonago.lg.jp/secure/59999/R7-3gaiyo_hall.pdf"
+            ]
+          },
+          {
+            "text": "全国公立文化施設協会の施設検索は702席と記載するが、現行の施設公式案内および米子市指定管理資料はメインホール672席。702席の算定根拠・内訳は未確認のため、資料差異として保持する。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0311055.html"
+            ],
+            "note": "702席を現行固定席数として採用しない。Stage 1報告書にあった付添補助席4席・チャイルドルーム24名を含むという説明は、Stage 2で一次資料の裏付けを得られなかったため採用しない。"
+          },
+          {
+            "text": "米子市の個別施設計画に記載された特定天井・外壁・内装・地下ポンプ室・エレベーター等の課題は、計画資料作成時点の記録であり、現在も未対応と断定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yonago.lg.jp/secure/57041/05Kohyou.pdf"
+            ],
+            "note": "個々の課題の現在の対応状況は未確認。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。米子市文化ホールはhall／active。開館日、所在地、建物概要、施設構成、一般固定席672席を確認。車椅子スペース2席は固定席数と別扱い。公文協702席の根拠は未確認で、差異を保持する。2015～2019年度の設備改修・修繕、2021年度および2024年度の維持修繕を記録。個別施設計画の老朽化課題の現在の対応状況は未確認のためpartial。"
       }
     },
     {
