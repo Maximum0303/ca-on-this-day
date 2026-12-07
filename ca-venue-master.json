@@ -43654,16 +43654,103 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2019年8月31日開業、同年8月竣工（運営者公式）。奈良市三条町553番地。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県奈良市三条町553番地（EVANS KINGDOM内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://evans-kingdom.com/hall/about/",
+            "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+            "https://evans-kingdom.com/hall/schedule/",
+            "https://evans-kingdom.com/hall/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】2019年8月31日：EVANS CASTLE HALL開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2019-08-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール（スタンディング）：550名。消防法に基づく公式案内の人数。着席時とは異なるレイアウト条件。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ],
+            "spaceName": "ホール（スタンディング）",
+            "value": 550,
+            "unit": "persons",
+            "capacityType": "standing"
+          },
+          {
+            "text": "ホール（着席）：190席（ロールバックチェア144席＋平置き椅子46席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ],
+            "spaceName": "ホール（着席）",
+            "value": 190,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建物は2019年8月竣工、鉄骨ALC造・地上2階建て。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ]
+          },
+          {
+            "text": "バルコニーシート15名は公式案内に独立記載。着席190席への包含関係および全区画同時使用時の総定員は未確認のため、190席に加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ]
+          },
+          {
+            "text": "2026年12月の公式スケジュール・お知らせを確認し、現行運営中と判断。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://evans-kingdom.com/hall/about/",
+              "https://evans-kingdom.com/hall/wp-content/uploads/2022/04/evans-castle-hall01.pdf",
+              "https://evans-kingdom.com/hall/schedule/",
+              "https://evans-kingdom.com/hall/"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。運営者公式資料で名称・所在地・2019-08-31開業・構造・レイアウト別収容数を確認。スタンディング550名と着席190席は別条件。バルコニー15名の包含関係と同時使用時総定員は未確認。個別公演の実施・会場区画の確認を意味しない。"
       }
     },
     {
@@ -43680,16 +43767,74 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1996年7月1日開館。橿原市文化ホール（かしはら万葉ホール）。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県橿原市小房町11番5号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kashihara.nara.jp/kanko_bunka_sports/bunkahall/4/11058.html",
+            "https://www.city.kashihara.nara.jp/section/reiki/H408901010001/H408901010001_j.html",
+            "https://www.city.kashihara.nara.jp/soshiki/2020/gyoumuannai/7/3/1/2509.html",
+            "https://www.zenkoubun.jp/search/hall_0291029.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1996年7月1日：かしはら万葉ホール供用開始。施設全体の開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashihara.nara.jp/kanko_bunka_sports/bunkahall/4/11058.html",
+              "https://www.city.kashihara.nara.jp/section/reiki/H408901010001/H408901010001_j.html",
+              "https://www.city.kashihara.nara.jp/soshiki/2020/gyoumuannai/7/3/1/2509.html",
+              "https://www.zenkoubun.jp/search/hall_0291029.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "かしはら万葉ホールは橿原市文化ホール・橿原市こども科学館・橿原市立図書館で構成される複合施設。建物は地下1階・地上5階、延床面積約19,286㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashihara.nara.jp/kanko_bunka_sports/bunkahall/4/11058.html",
+              "https://www.city.kashihara.nara.jp/section/reiki/H408901010001/H408901010001_j.html",
+              "https://www.city.kashihara.nara.jp/soshiki/2020/gyoumuannai/7/3/1/2509.html",
+              "https://www.zenkoubun.jp/search/hall_0291029.html"
+            ]
+          },
+          {
+            "text": "ロマントピアホールは849名（固定席843席＋車いす対応移動席6席）。レセプションホールは482席。いずれも個別区画の定員であり、施設全体のcapacityには転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashihara.nara.jp/kanko_bunka_sports/bunkahall/4/11058.html",
+              "https://www.city.kashihara.nara.jp/section/reiki/H408901010001/H408901010001_j.html",
+              "https://www.city.kashihara.nara.jp/soshiki/2020/gyoumuannai/7/3/1/2509.html",
+              "https://www.zenkoubun.jp/search/hall_0291029.html"
+            ]
+          },
+          {
+            "text": "既存マスターの使用ホールは未特定のまま維持。個別公演がロマントピアホールで開催されたとは推定しない。市公式の施設・ホール案内に基づき現行運営中と判断。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kashihara.nara.jp/kanko_bunka_sports/bunkahall/4/11058.html",
+              "https://www.city.kashihara.nara.jp/section/reiki/H408901010001/H408901010001_j.html",
+              "https://www.city.kashihara.nara.jp/soshiki/2020/gyoumuannai/7/3/1/2509.html",
+              "https://www.zenkoubun.jp/search/hall_0291029.html"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。橿原市公式施設概要・条例・ホール案内で複合施設構成、所在地、1996-07-01供用開始を確認。ロマントピアホール849名・レセプションホール482席は各区画固有の値で、施設全体capacityは設定しない。個別公演の使用ホール特定を意味しない。"
       }
     },
     {
@@ -43706,16 +43851,109 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1999年2月1日開館。大ホールは中ホールと別区分。2026年11月29日の記録は開催予定として維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県奈良市三条宮前町7番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.nara100.com/summary.html",
+            "https://www.nara100.com/introduce_1.html",
+            "https://www.city.nara.lg.jp/soshiki/111/1815.html",
+            "https://www.city.nara.lg.jp/uploaded/attachment/201643.pdf",
+            "https://www.city.nara.lg.jp/uploaded/attachment/100617.pdf",
+            "https://www.zenkoubun.jp/search/hall_0291036.html",
+            "https://sogozaidan.nara.jp/kanri/nara100/",
+            "https://www.city.nara.lg.jp/site/shimindayori/261225.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1999年2月1日：なら100年会館施設全体の開館日。大ホール単独の初使用日・こけら落とし日とは区別する。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nara100.com/summary.html",
+              "https://www.nara100.com/introduce_1.html",
+              "https://www.city.nara.lg.jp/soshiki/111/1815.html",
+              "https://www.city.nara.lg.jp/uploaded/attachment/201643.pdf",
+              "https://www.city.nara.lg.jp/uploaded/attachment/100617.pdf",
+              "https://www.zenkoubun.jp/search/hall_0291036.html",
+              "https://sogozaidan.nara.jp/kanri/nara100/",
+              "https://www.city.nara.lg.jp/site/shimindayori/261225.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999-02-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール（全席使用）：1,476席。現行の運営者公式案内に記載。車いすスペースは別記載であり、包含・加算を推定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nara100.com/introduce_1.html",
+              "https://sogozaidan.nara.jp/kanri/nara100/"
+            ],
+            "spaceName": "大ホール（全席使用）",
+            "value": 1476,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホール部分使用時は885席（1階席のみ）。全席使用時1,476席とは異なる利用条件。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nara100.com/introduce_1.html"
+            ]
+          },
+          {
+            "text": "奈良市の2026年座席プレート仕様書は大ホール座席プレート1,476枚。これは座席番号プレート数であり、車いすスペース・補助席・立見等を含む最大収容人員を示すものではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nara.lg.jp/uploaded/attachment/201643.pdf"
+            ]
+          },
+          {
+            "text": "過年度資料には1,692人（奈良市2002年度包括外部監査報告書）および1,720人（奈良市公式建設紹介・全国公立文化施設協会）が記載される。1,476席との数値差の原因・変更時期・最大収容人員は未解決のため、資料の時点・条件差として併記し、一本化・合算しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.nara.lg.jp/uploaded/attachment/100617.pdf",
+              "https://www.city.nara.lg.jp/soshiki/111/1815.html",
+              "https://www.zenkoubun.jp/search/hall_0291036.html"
+            ]
+          },
+          {
+            "text": "2026年3月24日からの座席列・番号表記変更は、座席数の変更と同義ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nara.lg.jp/site/shimindayori/261225.html"
+            ]
+          },
+          {
+            "text": "1999年2月1日は施設全体の開館日であり、大ホール単独の初使用日・こけら落とし日は未確認。公式施設・運営者の現行案内と2026年催事情報に基づき運営中と判断。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nara100.com/summary.html",
+              "https://www.nara100.com/introduce_1.html",
+              "https://www.city.nara.lg.jp/soshiki/111/1815.html",
+              "https://www.city.nara.lg.jp/uploaded/attachment/201643.pdf",
+              "https://www.city.nara.lg.jp/uploaded/attachment/100617.pdf",
+              "https://www.zenkoubun.jp/search/hall_0291036.html",
+              "https://sogozaidan.nara.jp/kanri/nara100/",
+              "https://www.city.nara.lg.jp/site/shimindayori/261225.html"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。なら100年会館公式・奈良市資料・公文協情報を照合。現行案内の大ホール全席使用1,476席、部分使用885席を区別。過年度資料の1,692人・1,720人との差異は原因・時期未解決のため保持。1999-02-01は施設全体の開館日で、大ホール単独の初使用日ではない。個別公演の実施確認を意味しない。"
       }
     },
     {
@@ -43732,16 +43970,147 @@
       "verification": "confirmed",
       "note": "公園全域は明日香村。開催地区は未確認。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県高市郡明日香村（祝戸・石舞台・甘樫丘・高松塚周辺・キトラ古墳周辺の5地区）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+            "https://www.asuka-park.jp/about/history-2/",
+            "https://www.kkr.mlit.go.jp/asuka/about.html",
+            "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+          ],
+          "note": "5地区からなる広域公園。公園事務所の所在地を全域の代表住所・座標として代用しない。"
+        },
+        "timeline": [
+          {
+            "text": "【開園】1974年：祝戸地区開園。国営飛鳥歴史公園で最初に開園した地区。公園全体の単一開園日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1974",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開園】1976年：石舞台地区開園。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1976",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開園】1980年：甘樫丘地区開園。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1980",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開園】1985年：高松塚周辺地区開園。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【開園】2016年9月24日：キトラ古墳周辺地区開園。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "2016-09-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "国土交通省が整備・管理する5地区構成の国営公園。現行の国交省近畿地方整備局「国営飛鳥歴史公園の概要」は祝戸7.4ha、石舞台4.5ha、甘樫丘25.1ha、高松塚周辺9.1ha、キトラ古墳周辺13.6ha、合計59.9haと記載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ]
+          },
+          {
+            "text": "国交省事務所概要の別ページには合計59.7ha、キトラ古墳周辺13.8haとの記載が残る。差の理由・測定時点は未確認。59.9haと59.7haを統合・換算しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html"
+            ]
+          },
+          {
+            "text": "公園全体の単一capacityは設定しない。既存C&A公演記録の具体的地区・広場・仮設ステージ位置も未特定。公園事務所の住所・座標を全域代表値として代用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ]
+          },
+          {
+            "text": "公園内の個別施設の休館・改修は公園全体の運営状態と区別する。個別施設の利用休止をもって公園全体を休園扱いしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/about.html",
+              "https://www.asuka-park.jp/about/history-2/",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://www.kkr.mlit.go.jp/asuka/initiatives-asuka/pdf/iwaido-pfi_01.pdf#page=5"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。国土交通省近畿地方整備局等の公式資料で5地区と地区別開園沿革を確認。面積は現行概要59.9haと別ページ59.7haの差が未解決。広域公園のため単一capacity・代表住所・代表座標を設定せず、個別C&A公演の具体的区画も未特定。"
       }
     },
     {
@@ -43758,16 +44127,106 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1996年9月6日開館。大和高田市文化会館（大和高田さざんかホール）。大ホール区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県大和高田市本郷町6番36号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+            "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+            "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+            "https://www.zenkoubun.jp/search/hall_0291031.html",
+            "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1996年9月6日：大和高田市文化会館（さざんかホール）施設全体の開館日。大ホール単独の初使用日・こけら落とし日とは区別する。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-09-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール総客席：1,040席（固定椅子席1,032席、車いす席4席、親子席4席を含む総客席数）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ],
+            "spaceName": "大ホール（総客席）",
+            "value": 1040,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "総客席1,040席の内訳は固定椅子席1,032席（1階766席＋2階266席）、車いす席4席、親子席4席。市公式施設案内PDFは1階774席（固定席766＋車いす4＋親子4）、2階266席と示す。1,040席に別途加算して1,048席とはしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ]
+          },
+          {
+            "text": "舞台はプロセニアム形式。市公式現行値は間口16m、奥行13.5m、開口高7～9m（可変）。公文協掲載の奥行13mとの差は資料差として保持し、市公式現行値を優先候補とする。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ]
+          },
+          {
+            "text": "小ホール238席は別ホールの情報であり、本IDのcapacityに含めない。施設全体の開館日と大ホール単独の初使用日を混同しない。親子席のイベント時の販売・利用条件の詳細は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ]
+          },
+          {
+            "text": "市公式イベントカレンダー等の現行案内に基づき運営中と判断。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamatotakada.nara.jp/sazankahall/shisetsunogoannai/sonohokanokannaishisetsu/2495.html",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/shisetsuannnai.pdf#page=2",
+              "https://www.city.yamatotakada.nara.jp/material/files/group/23/zasekihyou1.pdf#page=1",
+              "https://www.zenkoubun.jp/search/hall_0291031.html",
+              "https://www.jafra.or.jp/library/letter/backnumber/1996/17/3/8.html"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。大和高田市公式資料で所在地・客席内訳・現行舞台仕様を確認。大ホール総客席1,040席は固定椅子1,032席、車いす4席、親子4席を含む。施設全体の1996-09-06開館日と大ホール単独の初使用日は区別。"
       }
     },
     {
@@ -43785,16 +44244,96 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1968年6月1日開館。奈良市登大路町。奈良県橿原文化会館とは別施設。ホール未指定の記録は施設単位。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県奈良市登大路町6番2号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.nara.lg.jp/n042/1717.html",
+            "https://www.pref.nara.lg.jp/n042/22928.html",
+            "https://www.zenkoubun.jp/search/hall_0291011.html",
+            "https://www.pref.nara.lg.jp/n034/p101024.html",
+            "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館・開業】1968年6月1日：奈良県文化会館開館。日付は全国公立文化施設協会登録情報で確認。県公式改修事業資料は1968年6月開館を裏付けるが、開館日当日の一次資料は未取得。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.pref.nara.lg.jp/n042/1717.html",
+              "https://www.pref.nara.lg.jp/n042/22928.html",
+              "https://www.zenkoubun.jp/search/hall_0291011.html",
+              "https://www.pref.nara.lg.jp/n034/p101024.html",
+              "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【休館】2023年4月1日：リニューアル整備工事に伴う全館休館開始。永久閉館・廃止ではなく工事休館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.nara.lg.jp/n042/1717.html",
+              "https://www.pref.nara.lg.jp/n042/22928.html",
+              "https://www.zenkoubun.jp/search/hall_0291011.html",
+              "https://www.pref.nara.lg.jp/n034/p101024.html",
+              "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2023-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "2026年2月27日更新の県公式ページは、2023年4月1日から全館休館中、リニューアルオープンは2027年度中の予定と案内。再開予定は実績として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.nara.lg.jp/n042/1717.html",
+              "https://www.pref.nara.lg.jp/n042/22928.html",
+              "https://www.zenkoubun.jp/search/hall_0291011.html",
+              "https://www.pref.nara.lg.jp/n034/p101024.html",
+              "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+            ]
+          },
+          {
+            "text": "休館前の施設案内では国際ホール1,313名（固定1,179席、可動124席、車いす対応移動席10席）、小ホール通常288席・最大300席まで増設可能。いずれも個別ホールの仕様であり施設全体capacityには合算・転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.nara.lg.jp/n042/1717.html",
+              "https://www.pref.nara.lg.jp/n042/22928.html",
+              "https://www.zenkoubun.jp/search/hall_0291011.html",
+              "https://www.pref.nara.lg.jp/n034/p101024.html",
+              "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+            ]
+          },
+          {
+            "text": "県知事講演資料（2026年4月15日）は2027年3月末完成予定、2027年度中再開予定とする。建物完成予定と一般利用再開予定は別段階。改修後の客席数・仕様および完成・再開実績は将来再確認する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.nara.lg.jp/n042/1717.html",
+              "https://www.pref.nara.lg.jp/n042/22928.html",
+              "https://www.zenkoubun.jp/search/hall_0291011.html",
+              "https://www.pref.nara.lg.jp/n034/p101024.html",
+              "https://www.pref.nara.lg.jp/documents/14276/20260417160603.pdf#page=56"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。奈良県公式資料で所在地・1968年6月開館・2023-04-01からの全館工事休館を確認。operatingStatusは休館中を示すclosedであり、永久閉館を意味しない。2027年度中の再開は予定情報。改修後仕様は未確認。"
       }
     },
     {
@@ -43815,16 +44354,141 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：国・県公式で特別史跡と公園整備を確認。2018年3月24日の一部公園開園を史跡全体の開場日とはしない。公演区画未特定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式告知で2018年10月20日平城京天平祭の奈良市平城宮跡。開催後の報道も同所。特設ステージ区画の直接資料は未取得。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：国・県の所在地資料と2018年10月20日Chage公式・開催後報道を照合。平城宮跡の登録施設単位、特設ステージは未特定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "outdoor",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "奈良県奈良市二条大路南・佐紀町など（広域の史跡・公園区域）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.heijo-park.jp/about/",
+            "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+            "https://www.pref.nara.lg.jp/n153/25286.html",
+            "https://www.kkr.mlit.go.jp/asuka/about.html",
+            "https://chage.jp/information/live/detail-306.php",
+            "https://www.billboard-japan.com/d%20news/detail/69016",
+            "https://nara-pla.com/archives/12468892.html"
+          ],
+          "note": "広域区域のため単一番地・代表座標は設定しない。"
+        },
+        "timeline": [
+          {
+            "text": "【史跡指定】1952年：平城宮跡が特別史跡に指定。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ],
+            "eventCode": "designation",
+            "date": "1952",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【世界遺産登録】1998年：「古都奈良の文化財」の構成資産として登録。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ],
+            "eventCode": "designation",
+            "date": "1998",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一部区域開園】2018年3月24日：朱雀門ひろば等の一部区域が開園。史跡全域・国営公園全域の全面開園日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2018-03-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "平城宮跡は特別史跡であり、世界遺産「古都奈良の文化財」の構成資産。国営公園区域約122haと周辺の県整備区域約10haを合わせた約132haの一体的整備として案内される。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ]
+          },
+          {
+            "text": "2018年3月24日に開園したのは朱雀門ひろば等の一部区域。史跡全域・公園全域の全面開園とは表現しない。国営区域と県営区域、朱雀門ひろば・平城宮いざない館・第一次大極殿院等の個別区域・施設を区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ]
+          },
+          {
+            "text": "2018年10月20日のChage公式告知は開催地を「奈良市平城宮跡」と記載し、開催後報道も同所でのイベント開催を確認。一方、「朱雀門前」は二次資料にある候補位置であり、主催者・管理者の一次資料による直接確認がないため確定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ]
+          },
+          {
+            "text": "公園全域の単一番地住所・代表座標を設定しない。管理事務所や個別施設の座標を全域の代表地点として代用しない。公演全体の単一capacityも設定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.heijo-park.jp/about/",
+              "https://www.kkr.mlit.go.jp/news/top/press/2017/20180315-4.html",
+              "https://www.pref.nara.lg.jp/n153/25286.html",
+              "https://www.kkr.mlit.go.jp/asuka/about.html",
+              "https://chage.jp/information/live/detail-306.php",
+              "https://www.billboard-japan.com/d%20news/detail/69016",
+              "https://nara-pla.com/archives/12468892.html"
+            ]
+          }
+        ],
+        "sourceNote": "奈良県施設情報整備（2026-12-07）Stage 1～3完了。国営平城宮跡歴史公園・国交省・奈良県公式資料とChage公式告知を照合。2018-03-24は朱雀門ひろば等の一部区域開園日。2018-10-20の公演開催地は「奈良市平城宮跡」まで確認、「朱雀門前」は二次資料の候補に留める。広域史跡・公園の単一capacity・代表住所・代表座標は設定しない。"
       }
     },
     {
