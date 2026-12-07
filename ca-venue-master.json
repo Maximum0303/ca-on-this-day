@@ -45439,16 +45439,74 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：販売元の施設案内と2005年開業とする二次資料を確認。運営者による開業資料は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：地元報道では2025年6月開業20周年。出演者公式告知にも2025年6月の20周年記念公演。2005年6月開業を支持するが運営者の沿革・移転歴未確認のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式年譜・公式公演アーカイブの2025年9月28日出雲APOLLOを確認。会場公式へのリンクは取得失敗、移転歴・開業原典は未確認のため暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：正規販売元の会場所在地、地元報道の20周年記事と2025年9月28日Chage公式年譜・公演アーカイブを照合。運営者の開業原典は別課題。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "〒693-0058 島根県出雲市矢野町935-1",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://eplus.jp/sf/venue/6930000",
+            "https://t.pia.jp/pia/venue/venue.do?venueCd=IAPL"
+          ],
+          "note": "プレイガイドの会場案内で所在地が一致。公式サイト本文からの直接確認は未達。"
+        },
+        "timeline": [
+          {
+            "text": "【開業】2005年：複数の関係者・ライブハウス紹介資料で2005年オープンとされる。運営者による開業告知・正確な開業日は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jungle.ne.jp/sp_post/splivehouse/",
+              "https://burstmax.jp/index.html",
+              "https://www.sotwe.com/IZUMO_APOLLO"
+            ],
+            "eventCode": "opening",
+            "date": "2005",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング250人：複数のライブハウス紹介資料で一致。椅子席／シッティングは80人または100人の資料差があるため登録しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.jungle.ne.jp/sp_post/splivehouse/",
+              "https://www.tokyo-dancelife.com/club/shimane/apollo.html",
+              "https://www.livewalker.com/web/detail/2221"
+            ],
+            "spaceName": "ライブホール（スタンディング）",
+            "value": 250,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公式SNSプロフィールの転載表示には、イベントホールのほか練習スタジオ2室を併設するとある。公式サイト本文での直接確認はできていない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.sotwe.com/IZUMO_APOLLO"
+            ],
+            "note": "施設構成の補助情報。"
+          },
+          {
+            "text": "椅子席／シッティング収容人数は資料に80人・100人の差があり、公式一次資料で確定できない。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://www.jungle.ne.jp/sp_post/splivehouse/",
+              "https://www.tokyo-dancelife.com/club/shimane/apollo.html",
+              "https://www.livewalker.com/web/detail/2221"
+            ],
+            "note": "確定定員として扱わない。公式サイト本文も取得できず。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。出雲APOLLOはライブハウスとして営業継続を確認。category・operatingStatusは関係者資料および公式SNS転載表示等による補助確認のためsecondary_confirmed。所在地はプレイガイド複数資料で一致。2005年開業は年単位の二次資料情報として記録し、開業月日を確定しない。スタンディング250人は複数資料で一致するが、椅子席80/100人の差および公式一次資料未確認のためpartial。"
       }
     },
     {
@@ -45465,16 +45523,131 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1981年11月3日開館。出雲市塩冶有原町。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒693-0023 島根県出雲市塩冶有原町2丁目15番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.izumo-zaidan.jp/civichall/civichall_floor/171"
+          ],
+          "note": "出雲市民会館公式施設概要。"
+        },
+        "timeline": [
+          {
+            "text": "【竣工】1981年10月24日：施設公式概要に記載。出雲市監査資料では同日を供用開始・建設年月日としている。公文協の開館年月日1981年11月3日とは定義・日付の差が残るため別情報として扱う。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.izumo-zaidan.jp/civichall/civichall_floor/171",
+              "https://www.city.izumo.shimane.jp/www/contents/1521186087567/simple/h25houkatu_05.pdf"
+            ],
+            "eventCode": "construction_completion",
+            "date": "1981-10-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【公文協登録の開館日】1981年11月3日：全国公立文化施設協会の登録日。竣工日・供用開始日とは別項目として保持し、実際の一般開館日との関係は未解決。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0321065.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-11-03",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【大ホール天井耐震化】2017～2018年度（平成29～30年度）：大ホール天井の耐震化工事を実施・完了。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.izumo.shimane.jp/www/contents/1647219572159/files/shiryo5-2.pdf",
+              "https://www.city.izumo.shimane.jp/www/contents/1518504452193/files/anken2.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2017",
+            "datePrecision": "year",
+            "endDate": "2018",
+            "endDatePrecision": "year"
+          },
+          {
+            "text": "【1階トイレ洋式化】2025年度：出雲市の2026年8月20日付市政提案回答で工事実施を確認。全館の洋式化ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.izumo.shimane.jp/www/contents/1786329982249/index.html"
+            ],
+            "eventCode": "renovation",
+            "date": "2025",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【予定臨時休館】2027年1月12日～16日：改修工事に伴う臨時休館。恒久閉館ではなく、期間限定の休館。工事の詳細範囲は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.izumo-zaidan.jp/civichall/civichall_news/3465"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2027-01-12",
+            "datePrecision": "day",
+            "endDate": "2027-01-16",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,210席。オーケストラピット内可動席122席を含む。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.izumo-zaidan.jp/civichall/civichall_floor/civic_floor_info"
+            ],
+            "spaceName": "大ホール",
+            "value": 1210,
+            "unit": "seats",
+            "capacityType": "seats_including_orchestra_pit"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設公式概要の延床面積は7,521.66㎡。出雲市公共施設概要（令和5年度）は7,392㎡としており、資料差の理由・集計範囲は未確認のため両値を統合しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.izumo-zaidan.jp/civichall/civichall_floor/171",
+              "https://www.city.izumo.shimane.jp/www/contents/1538374421662/simple/R5_1shiminbunkakei.pdf"
+            ],
+            "note": "面積は単一の確定値に統合しない。"
+          },
+          {
+            "text": "出雲市包括外部監査資料は1981年10月24日を供用開始年月日・建設年月日として記載。一方、全国公立文化施設協会は1981年11月3日を開館年月日としている。日付の定義差は未解決。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.izumo.shimane.jp/www/contents/1521186087567/simple/h25houkatu_05.pdf",
+              "https://www.zenkoubun.jp/search/hall_0321065.html"
+            ],
+            "note": "竣工・供用開始・公文協開館日を混同しない。"
+          },
+          {
+            "text": "2027年1月12日～16日の臨時休館は改修工事に伴う予定であり、施設の運営状態はactiveとして扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.izumo-zaidan.jp/civichall/civichall_news/3465"
+            ],
+            "note": "2026年12月7日時点で将来予定。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。出雲市民会館はhall／active。大ホール1,210席、所在地、天井耐震化、2025年度トイレ洋式化、2027年1月の予定臨時休館を公式・行政資料で確認。竣工・供用開始日と公文協開館日、延床面積の資料差が残るためpartial。"
       }
     },
     {
@@ -45492,16 +45665,92 @@
       "verification": "confirmed",
       "note": "括弧の表記差。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒698-0022 島根県益田市有明町5番15号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.grandtoit.jp/about/",
+            "https://www.grandtoit.jp/guide/"
+          ],
+          "note": "グラントワ公式施設案内。会場レコードは複合施設内の大ホールを対象とする。"
+        },
+        "timeline": [
+          {
+            "text": "【複合施設開館】2005年10月8日：島根県芸術文化センター「グラントワ」の開館日。大ホールが属する複合施設の沿革として記録し、大ホール独自の別開館日とは断定しない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2005-10-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【耐震改修に伴う休館】2021年11月から約1年6か月：大ホール・小ホールが耐震改修工事のため休館。2023年5月に再開。複合施設全体の閉館ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/uploads/2025/03/gn73.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2021-11",
+            "datePrecision": "month",
+            "endDate": "2023-05",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール通常客席1,500席（固定席1,496席：1階993席・2階503席、車いす席4席）。立見最大85人を含む総収容人員1,585人は通常座席数と区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/floorguide/372-2/",
+              "https://www.grandtoit.jp/uploads/2025/03/large_hall_seat_plan.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "seats_including_wheelchair_spaces"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "グラントワは島根県立石見美術館と島根県立いわみ芸術劇場からなる複合施設。本会場レコードは施設全体ではなく、いわみ芸術劇場の大ホールを対象とする。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/about/",
+              "https://www.grandtoit.jp/floorguide/372-2/"
+            ],
+            "note": "施設全体の機能・情報を本ホールの情報と混同しない。"
+          },
+          {
+            "text": "公式座席平面図は立見最大85人、立見を含む総収容人員1,585人と記載。通常客席1,500席とは別の最大値であり、通常capacityには含めない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/uploads/2025/03/large_hall_seat_plan.pdf"
+            ],
+            "note": "立見可能範囲・公演条件に依存。"
+          },
+          {
+            "text": "大ホールの通常客席1,500席の内訳は固定席1,496席と車いす席4席。1階997席の表示は固定席993席＋車いす席4席の合計。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandtoit.jp/floorguide/372-2/",
+              "https://www.grandtoit.jp/uploads/2025/03/large_hall_seat_plan.pdf"
+            ],
+            "note": "固定席と車いす席の内訳を分けて保持。"
+          }
+        ],
+        "sourceNote": "Stage 3登録判断。グラントワ大ホールはhall／active。複合施設開館日、通常客席1,500席（固定1,496＋車いす4）、耐震改修による2021年11月～約1年6か月の休館と2023年5月再開を公式資料で確認。立見を含む最大1,585人は通常座席数と分離。施設複合体とホールのスコープを区別し、partial。"
       }
     },
     {
@@ -45519,16 +45768,89 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1968年9月25日開館。松江市。ホール指定なしの登録は施設単位の集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒690-0887 島根県松江市殿町158",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.shimane.lg.jp/kankyousomu/index.data/R08.10.01-02_05_kankyoukousei.pdf#page=5",
+            "https://www.pref.shimane.lg.jp/press_release/2026/kn8hxf6zsq9l.html"
+          ],
+          "note": "施設全体の所在地。ホール指定なしの既存レコードに対応。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1968年9月25日：島根県民会館の開館日。既存マスターの施設資料照合記録および公文協施設情報に基づく。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0321063.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-09-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【全館休館】2026年6月1日から大規模改修工事に伴い全館休館。中ホール・会議室等は2027年10月末まで休館し2027年11月利用開始予定、大ホールは2027年12月末まで休館し2028年1月利用開始予定。予定であり、再開実績ではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.shimane.lg.jp/press_release/2026/kn8hxf6zsq9l.html",
+              "https://www.pref.shimane.lg.jp/kankyousomu/index.data/R08.10.01-02_05_kankyoukousei.pdf#page=5"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【改修・再開予定】中ホール・会議室等は2027年11月、大ホールは2028年1月に利用開始予定。2026年8月末時点の工事進捗は県資料で確認できるが、完成実績・改修後の確定座席数は未確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.shimane.lg.jp/kankyousomu/index.data/R08.10.01-02_05_kankyoukousei.pdf#page=5"
+            ],
+            "eventCode": "renovation",
+            "date": "2026-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "施設状態：2026年12月7日時点で大規模改修工事に伴う全館休館中。県資料は2026年8月末時点の工事進捗を公表し、おおむね計画どおりと説明。中ホール・会議室等と大ホールで利用再開予定月が異なる。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.shimane.lg.jp/kankyousomu/index.data/R08.10.01-02_05_kankyoukousei.pdf#page=5",
+              "https://www.pref.shimane.lg.jp/press_release/2026/kn8hxf6zsq9l.html"
+            ]
+          },
+          {
+            "text": "改修前の公文協掲載定員は大ホール1,537席、中ホール576席。改修後の客席数・配置は未確認のため、改修後の確定定員として扱わない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0321063.html"
+            ]
+          },
+          {
+            "text": "改修工事の進捗率は2026年8月末時点の値。2026年12月7日時点の最新進捗率・完成実績は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.shimane.lg.jp/kankyousomu/index.data/R08.10.01-02_05_kankyoukousei.pdf#page=5"
+            ]
+          }
+        ],
+        "sourceNote": "島根県 第2グループ Stage 1～3（2026-12-07）。施設全体・ホール指定なしのレコード。大規模改修による全館休館中のため operatingStatus=closed とし、恒久閉館ではないこと、施設別の利用再開予定が異なることをtimeline/otherFactsに明記。改修後の座席数・完成実績は未確認。"
       }
     },
     {
@@ -45546,16 +45868,80 @@
       "verification": "provisional-location",
       "note": "市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：浜田市公式地域協議会記録に市役所隣の旧浜田市民会館跡地、島根県立浜田ろう学校の沿革に同会館大ホール使用記録。旧施設の実在と位置を支持するが開閉館日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "【完成】1964年（昭和39年）：浜田市広報の写真キャプションに「昭和39年 完成当時の浜田市民会館」と記載。完成年であり、開館日・供用開始日を示すものではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000018/simple/170930.pdf#page=3"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1964",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【利用記録】1975年11月16日：島根県立浜田ろう学校の沿革に「浜田市民会館大ホール」で学習発表会を開催した記録。施設の過去の利用実績を示すもので、開館日ではない。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hamarou.ed.jp/about/13"
+            ],
+            "eventCode": "historical_use",
+            "date": "1975-11-16",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館】閉館年月日は未確認。2010年2月18日の浜田市公式議事録では「旧浜田市民会館の跡地（現：市役所駐車場）」と記載され、同日までに旧敷地が駐車場として扱われていたことを確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000665/index.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": null,
+            "datePrecision": null,
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧施設。2010年2月18日開催の浜田市公式地域協議会議事録は、旧浜田市民会館の跡地を「現：市役所駐車場」と記載。旧建物の解体完了年月日や解体工事期間までは確定できない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000665/index.html"
+            ]
+          },
+          {
+            "text": "旧施設の正確な所在地番、住所、建物構造、延床面積、大ホール座席数は未確認。市役所隣の旧敷地という位置関係のみ確認できるため、住所は空欄とする。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000665/index.html"
+            ]
+          },
+          {
+            "text": "施設区分は大ホールを有した市民会館として hall とする。1964年は完成年であり開館年としては扱わない。閉館日・解体年月は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000018/simple/170930.pdf#page=3",
+              "https://www.hamarou.ed.jp/about/13",
+              "https://www.city.hamada.shimane.jp/www/contents/1001000000665/index.html"
+            ]
+          }
+        ],
+        "sourceNote": "島根県 第2グループ Stage 1～3（2026-12-07）。閉館済み旧施設として登録。1964年は完成年、1975年は大ホール利用記録、2010年資料は跡地が市役所駐車場であることを示す。開館日・閉館日・解体年月・正確な住所・座席数・建物概要は未確認。後継施設等の情報を転用しない。"
       }
     },
     {
