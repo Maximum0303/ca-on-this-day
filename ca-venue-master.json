@@ -44505,16 +44505,45 @@
       "verification": "confirmed",
       "note": "施設公式所在地は和歌山市。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "和歌山県和歌山市ふじと台104 ふじと台ステーションビル エスタシオン西棟1階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.wakayama-shelter.com/access.html"
+          ],
+          "note": "運営者公式アクセス案内の所在地。EventBank掲載の「和歌山市中573-5」と表記差があり、同一住所の別表記かは未解決。"
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "スタンディング最大400人。運営者公式フロア案内の最大人数。着席定員・通常定員を示す値ではない。チケットぴあの約300人とは条件差が未解決。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.wakayama-shelter.com/floor.html"
+            ],
+            "spaceName": "SHELTER",
+            "value": 400,
+            "unit": "people",
+            "capacityType": "standing"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "運営継続：公式スケジュール導線等で運営継続を確認。施設の開業年・開業日は未確認。EventBank記載の運営会社設立2012年を施設開業年に転用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.wakayama-shelter.com/schedule.html"
+            ],
+            "note": "住所表記差およびチケットぴあの約300人との収容人数差は未解決。"
+          }
+        ],
+        "sourceNote": "Stage 3確定内容を反映。開業年未確認、住所表記差、約300人と最大400人の条件差が残るためpartial。"
       }
     },
     {
@@ -44531,16 +44560,72 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1984年6月18日開館。大ホールは小ホールと別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒646-0033 和歌山県田辺市新屋敷町1番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/1_3/2109.html"
+          ],
+          "note": "紀南文化会館 大ホールの所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1984年6月：田辺市公式資料の月単位記載。公文協は1984年6月18日とするが、日単位の一次資料確認は未了。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/1_3/2109.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【一時休館】2026年4月1日～2027年6月30日（予定）：大規模改修工事に伴う休館。終了日は予定であり、再開実績・確定日を意味しない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kinanbunkakaikan.jp/info/detail.html?id=4393"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-04-01",
+            "datePrecision": "day",
+            "endDate": "2027-06-30",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：改修前の公式座席表に基づく1,224席（1階866席：固定742・ビット114・車いす10、2階358）。改修後の席数は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kinanbunkakaikan.jp/outline/pdf/main_seat.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1224,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "小ホール450席は本レコード（大ホール）の収容人数に含めない。2027年6月30日は休館終了予定日であり、再開日として確定していない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kinanbunkakaikan.jp/info/detail.html?id=4393"
+            ],
+            "note": "改修後の座席数・設備・再開日は未確認。"
+          }
+        ],
+        "sourceNote": "Stage 3確定内容を反映。工事による一時休館をoperatingStatus=closedとして表現。永久閉館ではない。日単位の開館日・改修後仕様・再開日は保留。"
       }
     },
     {
@@ -44557,16 +44642,50 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1970年11月2日開館。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒640-8269 和歌山県和歌山市小松原通一丁目1番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.wakayama.lg.jp/prefg/010100/reiki/reiki_honbun/k501RG00000176.html",
+            "https://wave.pref.wakayama.lg.jp/news/file/44540_0.pdf"
+          ],
+          "note": "施設全体の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1970年11月2日：条例施行日および公文協登録日に基づく施設全体の開館日。監査報告書にある1970年10月30日の「設置時期」とは意味の違いが未解決。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.wakayama.lg.jp/prefg/010100/reiki/reiki_honbun/k501RG00000176.html",
+              "https://www.zenkoubun.jp/search/hall_0301040.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "施設全体レコード。大ホール2,000席・小ホール328席は各ホール別の定員であり、施設全体capacityとして合算登録しない。ID jp-kinki-107の大ホール単独レコードとは統合しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0301040.html",
+              "https://wave.pref.wakayama.lg.jp/news/file/44540_0.pdf"
+            ],
+            "note": "監査報告書の1970年10月30日という設置時期の意味、および駐車台数475台／476台の差は未解決。2026年資料で供用継続を確認。"
+          }
+        ],
+        "sourceNote": "Stage 3確定内容を反映。施設全体としてactive。施設全体capacityは設定せず、ホール別定員をotherFactsに記録。設置時期・駐車台数の資料差が残るためpartial。"
       }
     },
     {
@@ -44583,16 +44702,63 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1970年11月2日開館。大ホールは小ホールと別区分。対象記録は開催予定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒640-8269 和歌山県和歌山市小松原通一丁目1番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://wave.pref.wakayama.lg.jp/news/file/44540_0.pdf",
+            "https://www.zenkoubun.jp/search/hall_0301040.html"
+          ],
+          "note": "和歌山県民文化会館 大ホールの所在地。施設全体のID jp-kinki-106とは別レコードとして維持。"
+        },
+        "timeline": [
+          {
+            "text": "【施設全体開館】1970年11月2日。施設全体の開館日であり、大ホール単独の初使用日・供用開始日ではない。大ホール単独の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.wakayama.lg.jp/prefg/010100/reiki/reiki_honbun/k501RG00000176.html",
+              "https://www.zenkoubun.jp/search/hall_0301040.html"
+            ],
+            "eventCode": "facility_opening_reference",
+            "date": "1970-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：2,000席。施設全体資料および公文協情報に基づく。公式座席表原本による固定席・可動席・車いす席等の内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://wave.pref.wakayama.lg.jp/news/file/44540_0.pdf",
+              "https://www.zenkoubun.jp/search/hall_0301040.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2000,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "同一施設内の小ホールは328席。これは大ホール単独レコードのcapacityには含めない。2026年5・6・7月催物案内で施設の供用継続を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://wave.pref.wakayama.lg.jp/news/file/44540_0.pdf",
+              "https://www.zenkoubun.jp/search/hall_0301040.html"
+            ],
+            "note": "大ホール単独の初使用日・供用開始日、および座席内訳は未確認。ID jp-kinki-106は施設全体の別レコード。"
+          }
+        ],
+        "sourceNote": "Stage 3確定内容を反映。大ホール単位のhallレコードとしてactive。施設全体の開館日を大ホール単独の供用開始日と同一視しない。"
       }
     },
     {
@@ -44610,16 +44776,88 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1979年開館、2021年閉館。和歌山市公式の旧施設活用資料で確認。後継の和歌山城ホールとは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒640-8204 和歌山県和歌山市伝法橋南ノ丁7番地",
+          "label": "所在地（登録候補）",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.city.wakayama.wakayama.jp/kurashi/douro_kouen_machi/1007741/1060541.html",
+            "https://www.wakayama-aba.jp/public/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8"
+          ],
+          "note": "DAASは伝法橋南ノ丁1と記載。住所の資料相違は解消していないため、7番地は登録候補として扱う。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1979年：和歌山市公式の旧施設活用事業資料に基づく。月日不明。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.wakayama.wakayama.jp/kurashi/douro_kouen_machi/1007741/1060541.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館】2021年：和歌山市公式の旧施設活用事業資料に基づく。WBS報道の2021年9月30日は閉館式の日であり、最終利用日とは確認できない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.wakayama.wakayama.jp/kurashi/douro_kouen_machi/1007741/1060541.html",
+              "https://news.wbs.co.jp/164379"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2021",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：1,406席。2016年市基本計画等の残存調査記録に基づく候補値。原本URL・該当ページを再取得できていないため、原本照合済みとは扱わない。",
+            "verification": "provisional",
+            "sources": [
+              "https://eplus.jp/sf/venue/6400040",
+              "https://culture-nippon.kokosil.net/ja/spots/00001c00000000000002000008001552"
+            ],
+            "spaceName": "大ホール",
+            "value": 1406,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "小ホール：656席。2016年市基本計画等の残存調査記録に基づく候補値。原本URL・該当ページを再取得できていないため、原本照合済みとは扱わない。",
+            "verification": "provisional",
+            "sources": [
+              "https://culture-nippon.kokosil.net/ja/spots/00001c00000000000002000008001552"
+            ],
+            "spaceName": "小ホール",
+            "value": 656,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "市民ホール500人との記載は平土間利用構成に関する人数であり、固定客席数とはみなさない。DAASの竣工情報は1979年3月で、開館年とは別項目。旧施設跡地の活用計画・新施設計画は計画情報であり、実施済みと扱わない。後継の和歌山城ホールは別施設。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.daas.jp/architectural/aid-24413",
+              "https://news.wbs.co.jp/195126",
+              "https://www.city.wakayama.wakayama.jp/kurashi/douro_kouen_machi/1007741/1060541.html"
+            ],
+            "note": "閉館式日と最終利用日の関係、旧建物の現況、跡地事業の契約・工事実績、2016年市基本計画の原本URL・該当ページを保留。"
+          }
+        ],
+        "sourceNote": "Stage 3確定内容を反映。閉館施設としてclosed。住所表記差、閉館式と最終利用日の関係、席数原本未再取得、旧建物現況等が未解決のためpartial。ID jp-kinki-108は和歌山城ホールと別施設。"
       }
     },
     {
