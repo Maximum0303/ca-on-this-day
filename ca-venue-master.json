@@ -45961,16 +45961,45 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者公式スケジュールを確認。2007年4月開業との二次資料はあるが運営者の開業資料は未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：正規販売元資料に2023年4月14日・2024年11月15日の会場名を確認。開業時期の運営者原典は未取得。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：運営者施設案内・正規販売元の2023年4月14日および2024年11月15日同名会場を照合。開業原典は未確定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県岡山市北区中央町6-22 中央町ヒルズ4F",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://banquetunion.com/kingdom/",
+            "https://banquetunion.com/kingdom/schedule",
+            "https://banquetunion.com/kingdom/access"
+          ],
+          "note": "運営者公式アクセス案内による現店舗所在地。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "運営者公式トップ・公演スケジュールに継続的な公演情報が掲載されており、現役営業を確認。開業年月日・開業年・改装履歴は公式一次資料で未確認。既存注記の「2007年4月開業」は二次資料由来のため確定値として採用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://banquetunion.com/kingdom/",
+              "https://banquetunion.com/kingdom/schedule",
+              "https://banquetunion.com/kingdom/access"
+            ]
+          },
+          {
+            "text": "収容人数は運営者公式一次資料で確認できず、未登録。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://banquetunion.com/kingdom/",
+              "https://banquetunion.com/kingdom/schedule",
+              "https://banquetunion.com/kingdom/access"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。現役営業と現所在地を運営者公式資料で確認。開業年月日・定員・改装履歴は未確認。"
       }
     },
     {
@@ -45988,16 +46017,112 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1982年11月21日開館。浦安総合公園内の施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県岡山市南区浦安南町493-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0331091.html",
+            "https://www.okayama-park.or.jp/sougoubunka/",
+            "https://www.city.okayama.jp/life/0000040909.html",
+            "https://www.okayama-kanko.jp/spot/detail_10205.html"
+          ],
+          "note": "岡山市総合文化体育館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "岡山市総合文化体育館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインアリーナ：固定観客席2,834席（車椅子席を含む）。現行管理者の詳細案内による。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ],
+            "spaceName": "メインアリーナ",
+            "value": 2834,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "メインアリーナ：岡山市施設案内に固定席3,000席と記載。2,834席との定義・算定差は未解明のため別資料値として保持。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ],
+            "spaceName": "メインアリーナ（岡山市案内表記）",
+            "value": 3000,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "メインアリーナ：固定席3,000席に可動椅子5,000脚を加えた最大8,000人収容。固定席数とは異なる最大収容規模。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ],
+            "spaceName": "メインアリーナ（可動椅子設置時）",
+            "value": 8000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "サブアリーナ：固定観客席100席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ],
+            "spaceName": "サブアリーナ",
+            "value": 100,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公演時に使用されたエリア・舞台構成は本点検の対象外であり未確定。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331091.html",
+              "https://www.okayama-park.or.jp/sougoubunka/",
+              "https://www.city.okayama.jp/life/0000040909.html",
+              "https://www.okayama-kanko.jp/spot/detail_10205.html"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。1982-11-21開館。現行管理者案内のメインアリーナ固定席2,834席（車椅子席含む）を第一値とし、市案内の3,000席・最大8,000人は定義を付して併記。"
       }
     },
     {
@@ -46015,23 +46140,93 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1963年開館、2024年3月31日閉館。岡山芸術創造劇場ハレノワとは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県岡山市北区丸の内二丁目1-1",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.okayama.jp/shisei/0000002571.html",
+            "https://www.city.okayama.jp/shisei/0000059439.html",
+            "https://www.city.okayama.jp/shisei/0000063552.html",
+            "https://news.ksb.co.jp/article/16518195",
+            "https://www.ohk.co.jp/data/26-20261015-00000007/pages/"
+          ],
+          "note": "閉館した岡山市民会館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "岡山市民会館が開館。岡山市公式資料で1963年開館を確認。月日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/0000002571.html",
+              "https://www.city.okayama.jp/shisei/0000059439.html",
+              "https://www.city.okayama.jp/shisei/0000063552.html",
+              "https://news.ksb.co.jp/article/16518195",
+              "https://www.ohk.co.jp/data/26-20261015-00000007/pages/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1963",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "岡山市民会館が閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/0000002571.html",
+              "https://www.city.okayama.jp/shisei/0000059439.html",
+              "https://www.city.okayama.jp/shisei/0000063552.html",
+              "https://news.ksb.co.jp/article/16518195",
+              "https://www.ohk.co.jp/data/26-20261015-00000007/pages/"
+            ],
+            "eventCode": "closed",
+            "date": "2024-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "鉄筋コンクリート造・地下2階地上4階・延べ面積7,027.78㎡。解体工事契約資料に基づく。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/0000002571.html",
+              "https://www.city.okayama.jp/shisei/0000059439.html",
+              "https://www.city.okayama.jp/shisei/0000063552.html",
+              "https://news.ksb.co.jp/article/16518195",
+              "https://www.ohk.co.jp/data/26-20261015-00000007/pages/"
+            ]
+          },
+          {
+            "text": "2026年中に建物本体の解体が完了した可能性を示す報道がある一方、市の予算資料に解体関連経費が残る。建物本体と付帯工事・事業精算を区別し、解体完了日を確定しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/0000002571.html",
+              "https://www.city.okayama.jp/shisei/0000059439.html",
+              "https://www.city.okayama.jp/shisei/0000063552.html",
+              "https://news.ksb.co.jp/article/16518195",
+              "https://www.ohk.co.jp/data/26-20261015-00000007/pages/"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。1963年開館、2024-03-31閉館。建物構造・規模は契約資料で確認。解体完了日は確定せず。客席数・ホール構成は未確認。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-016",
       "prefecture": "岡山県",
       "municipality": "岡山市",
-      "name": "岡山市民文化ホール",
+      "name": "岡山市立市民文化ホール",
       "aliases": [
         "岡山市民文化ホール"
       ],
@@ -46041,16 +46236,90 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：正式名称は岡山市立市民文化ホール。県観光公式サイトの記事によると1976年開館、2024年3月31日閉館予定と当時告知。実際の閉館日について事後資料は未照合。岡山市民会館とは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県岡山市中区小橋町一丁目1-30",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+            "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+            "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+          ],
+          "note": "岡山市立市民文化ホールの所在地。"
+        },
+        "timeline": [
+          {
+            "text": "岡山市立市民文化ホールが開館。竣工日は1976-05-31。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+              "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1976-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "岡山市立市民文化ホールが閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+              "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+            ],
+            "eventCode": "closed",
+            "date": "2024-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席802席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+              "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 802,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "竣工日1976-05-31。鉄筋コンクリート造・地上5階地下1階、延床面積3,967㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+              "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+            ]
+          },
+          {
+            "text": "市の計画では解体完了を令和9年度中と予定。これは計画上の予定であり、完了実績ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000002/2706/000257130.pdf",
+              "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000080/80290/keikaku_bunka_shisetsu.pdf",
+              "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000076/76966/20251125hosei.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。正式名称は「岡山市立市民文化ホール」。1976-07-01開館、2024-03-31閉館。大ホール802席。解体完了は令和9年度中の予定で実績未確認。"
       }
     },
     {
@@ -46068,16 +46337,93 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1993年10月1日開館。大小ホールあり、使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県倉敷市中央一丁目18-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0331096.html",
+            "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf",
+            "https://arsk.jp/geibun/",
+            "https://www.urabesekkei.jp/projects/265/",
+            "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013024/1013847.html"
+          ],
+          "note": "倉敷市芸文館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "倉敷市芸文館が開館。倉敷市資料・全国公立文化施設協会の施設情報で確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331096.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "主ホール：885席（固定席879席＋車椅子席6席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331096.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf"
+            ],
+            "spaceName": "主ホール",
+            "value": 885,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "別館アイシアター：定員200人。主ホールとは別空間のため合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331096.html",
+              "https://www.urabesekkei.jp/projects/265/"
+            ],
+            "spaceName": "別館アイシアター",
+            "value": 200,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建築面積5,251.53㎡・延床面積11,275.49㎡は大山名人記念館を含む市資料の数値であり、芸文館単独の面積として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf"
+            ]
+          },
+          {
+            "text": "階数表記は市資料の「RC造・地上5階」と設計者資料の「RC造・地上4階地下1階」で差がある。定義差が未解明のため統合しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf",
+              "https://www.urabesekkei.jp/projects/265/"
+            ]
+          },
+          {
+            "text": "確認した市・施設・公文協資料では日付を特定できる大規模改修履歴を確認できなかった。改修未実施を意味しない。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331096.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/289/r5_08_bunsan.pdf",
+              "https://arsk.jp/geibun/"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。1993-10-01開館。主ホール885席（固定879＋車椅子6）、別館アイシアター200人は別空間。延床面積の範囲・階数表記差と改修履歴は未解決。"
       }
     },
     {
@@ -46094,16 +46440,88 @@
       "verification": "confirmed",
       "note": "1973年倉敷市で開学。2022年岡山市へ移転。1981年の学内会場詳細は未確認。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
         "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "address": {
+          "value": "岡山県倉敷市松島316",
+          "label": "旧校地所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index12.html",
+            "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index13.html",
+            "https://j.kawasaki-m.ac.jp/info/document/kawasakiiryotankidaigaku.pdf",
+            "https://j.kawasaki-m.ac.jp/"
+          ],
+          "note": "川崎医療短期大学が1973年に開学し、2022年春に岡山市へ移転した旧校地。敷地全体の現況・現在の利用は未確認。"
+        },
+        "timeline": [
+          {
+            "text": "川崎医療短期大学が倉敷市松島で開学。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index12.html",
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index13.html"
+            ],
+            "eventCode": "establishment",
+            "date": "1973-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "岡山市北区中山下に新校舎棟を開設し、大学の教育拠点を移転。旧松島校地での最後の卒業式は2022年3月。旧校地全体の閉鎖・解体を示すものではない。",
+            "type": "history",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index12.html",
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index13.html",
+              "https://j.kawasaki-m.ac.jp/info/document/kawasakiiryotankidaigaku.pdf",
+              "https://j.kawasaki-m.ac.jp/"
+            ],
+            "eventCode": "relocated",
+            "date": "2022-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧校舎棟は1970年3月に川崎医科大学進学課程校舎として竣工。校舎棟増築（1982年）、医用デザイン科棟（1993年）、体育館（1999年）の記録がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index12.html",
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index13.html",
+              "https://j.kawasaki-m.ac.jp/info/document/kawasakiiryotankidaigaku.pdf"
+            ]
+          },
+          {
+            "text": "学校法人関係の広報記事は移転時に倉敷市内へ一部講義室・体育施設を残したと説明。2022-10-25付大学関係学科記事には旧学舎の取り壊しに言及があるが、敷地内全建物・運動場等の解体を証明しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://w.kawasaki-m.ac.jp/ds/PDFkaihou/kaihou_vol25.pdf",
+              "https://kwrt-h.liblo.jp/archives/30622009.html"
+            ]
+          },
+          {
+            "text": "会場IDが指す具体的な建物・講堂、旧校地全体の現在の所有・管理・使用状況、CHAGE and ASKA公演で使用された場所・客席は未確認。大学キャンパス全体を単一の公演ホールとは扱わない。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index12.html",
+              "https://j.kawasaki-m.ac.jp/50th/book/kinenshi/pageindices/index13.html",
+              "https://j.kawasaki-m.ac.jp/info/document/kawasakiiryotankidaigaku.pdf",
+              "https://j.kawasaki-m.ac.jp/",
+              "https://w.kawasaki-m.ac.jp/ds/PDFkaihou/kaihou_vol25.pdf",
+              "https://kwrt-h.liblo.jp/archives/30622009.html"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。1973年4月倉敷市松島で開学、2022年4月に岡山市へ教育拠点を移転。旧校地の一部解体情報はあるが敷地全体の現況不明。施設範囲・会場となった建物が特定できないためcategory／operatingStatusはunknownを維持。"
       }
     },
     {
@@ -46121,16 +46539,112 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1972年開館。倉敷市。改修歴あり。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県倉敷市本町17-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0331082.html",
+            "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/292/08_bunkasangyou_r2gaiyou.pdf",
+            "https://www.urabesekkei.jp/projects/116/",
+            "https://www.city.kurashiki.okayama.jp/culture/art/1005040/1021965/1025567.html",
+            "https://www.city.kurashiki.okayama.jp/business/contract/1013011/1014604/index.html"
+          ],
+          "note": "倉敷市民会館の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "倉敷市民会館が開館。竣工日は1972-05-01。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331082.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/292/08_bunkasangyou_r2gaiyou.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1972-05-04",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "耐震改修・ホール内装全面改修・外構再整備を実施。設計者資料で2009年9月完成を確認。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.urabesekkei.jp/projects/116/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2009-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "長寿命化改修工事に伴い2027-06-01から2029年5月末まで休館予定。2026-12-07時点では予定であり、休館開始・工事完了・再開実績ではない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kurashiki.okayama.jp/culture/art/1005040/1021965/1025567.html",
+              "https://www.city.kurashiki.okayama.jp/business/contract/1013011/1014604/index.html"
+            ],
+            "eventCode": "temporary_closure_scheduled",
+            "date": "2027-06-01",
+            "datePrecision": "day",
+            "endDate": "2029-05",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール：現行案内1,979人（固定席1,974席＋車椅子スペース5席）。固定席数と車椅子スペースを区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331082.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/292/08_bunkasangyou_r2gaiyou.pdf"
+            ],
+            "spaceName": "ホール",
+            "value": 1979,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "ホール固定席1,974席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/292/08_bunkasangyou_r2gaiyou.pdf",
+              "https://www.urabesekkei.jp/projects/116/"
+            ],
+            "spaceName": "ホール（固定席）",
+            "value": 1974,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "鉄骨鉄筋コンクリート造・地上4階地下1階。延床面積は資料に10,410㎡、10,548.39㎡、10,662.57㎡等の差があり、理由未特定のため統合しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0331082.html",
+              "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/015/292/08_bunkasangyou_r2gaiyou.pdf",
+              "https://www.urabesekkei.jp/projects/116/"
+            ]
+          },
+          {
+            "text": "2009年9月の大規模改修前は1,996席。改修後の固定席数は1,974席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.urabesekkei.jp/projects/116/"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。1972-05-04開館。2009年9月大規模改修完成。現行1,979人（固定席1,974＋車椅子スペース5）。2027-06-01〜2029-05末の長期休館は予定として記録し、現時点のoperatingStatusはopen。"
       }
     },
     {
@@ -46148,16 +46662,92 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2020年10月開業（運営者公式）。放送事業開始の2021年6月6日とは区別。開業日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "岡山県岡山市北区天神町9-24 RSKイノベイティブ・メディアセンター1階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://tenjin9rsk.jp/archives/52",
+            "https://tenjin9rsk.jp/archives/46",
+            "https://tenjin9rsk.jp/about_use",
+            "https://tenjin9rsk.jp/wp/wp-content/uploads/2024/09/tenjin9_guide_20240910.pdf"
+          ],
+          "note": "能楽堂ホールtenjin9の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "能楽堂ホールtenjin9が開業。運営者公式告知で2020年10月14日の開業を確認。RSK放送事業開始日（2021-06-06）とは別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/archives/52",
+              "https://tenjin9rsk.jp/archives/46"
+            ],
+            "eventCode": "public_opening",
+            "date": "2020-10-14",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "シアター形式：定員250名。フラット客席に用途に応じて配席する形式で、固定席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/about_use",
+              "https://tenjin9rsk.jp/wp/wp-content/uploads/2024/09/tenjin9_guide_20240910.pdf"
+            ],
+            "spaceName": "シアター形式",
+            "value": 250,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "スクール形式：定員80名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/wp/wp-content/uploads/2024/09/tenjin9_guide_20240910.pdf"
+            ],
+            "spaceName": "スクール形式",
+            "value": 80,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "三間四方の本舞台と橋掛りを備えた総桧造りの能舞台。目付柱を取り外し仮設舞台を追加した場合、幅13.4m×奥行5.9mに拡張可能。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/about_use"
+            ]
+          },
+          {
+            "text": "定員250名・80名は利用形式別の定員であり、固定席数として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/about_use",
+              "https://tenjin9rsk.jp/wp/wp-content/uploads/2024/09/tenjin9_guide_20240910.pdf"
+            ]
+          },
+          {
+            "text": "確認した公式資料では大規模改修・長期休館履歴を確認できなかった。改修未実施を意味しない。",
+            "verification": "unconfirmed",
+            "sources": [
+              "https://tenjin9rsk.jp/archives/52",
+              "https://tenjin9rsk.jp/archives/46",
+              "https://tenjin9rsk.jp/about_use",
+              "https://tenjin9rsk.jp/wp/wp-content/uploads/2024/09/tenjin9_guide_20240910.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "岡山県施設情報沿革 Stage 1〜3（2026-12-07）。2020-10-14開業。能楽堂・多目的ホールとしてcategory hall。シアター形式250名、スクール形式80名はいずれも利用形式別定員で固定席数ではない。"
       }
     },
     {
