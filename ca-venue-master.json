@@ -49018,27 +49018,80 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2022年3月26日移転（運営者公式）、旧店舗は同年3月21日までとの当時報道。公演時点の新旧店舗を区別する必要があるため保留。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：店主取材の2024年20周年記事を取得。既存資料の2022年移転と、登録公演2014年の旧店舗の区別を維持。旧店開業月日・当時の会場原典未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式2014年年譜に香川DIME（高松）表記。2022年移転前の店舗であることを既存資料と照合。旧店舗の当時の所在地・開業原典を引き続き調査。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：Chage公式2014年6月7日高松DIMEと店主取材の2004年頃開業・2022年春移転を照合。2014年の旧店舗に限定し現店舗住所を転用しない。旧店舗の詳細住所は別課題。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "livehouse",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "香川県高松市常磐町1丁目8-1",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://takamatsu.keizai.biz/headline/456/"
+          ],
+          "note": "2022年移転前の旧店舗所在地。移転後の現店舗住所をこの旧店舗レコードへ転用しない。"
+        },
+        "timeline": [
+          {
+            "text": "【開業】2004年8月：旧店舗の開業時期。店主取材記事等の二次資料による。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://takamatsu.keizai.biz/headline/456/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2004-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【営業終了】2022年3月21日：旧店舗の最終営業日として報道。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://takamatsu.keizai.biz/headline/456/"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2022-03-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "2022年3月26日、別所在地（高松市南新町1-4 富田ビル5F）へ移転して営業再開。移転後の店舗は別建物であり、本レコードの旧店舗とは物理的に別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.dime-dime.com/index-pc.html",
+              "https://takamatsu.keizai.biz/headline/456/"
+            ]
+          },
+          {
+            "text": "旧店舗の最大収容人数は資料間に300人・350人等の差があるため未登録。",
+            "verification": "unverified",
+            "sources": [
+              "https://takamatsu.keizai.biz/headline/456/"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。旧店舗の公演記録を保持する。移転後店舗の住所・定員を旧店舗へ混在させない。旧店舗所在地・開業時期は二次資料確認。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-061",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "香川県県民ホール（レクザムホール・ホール指定なし）",
+      "name": "レクザムホール（香川県県民ホール）",
       "aliases": [
         "アルファあなぶきホール",
         "香川県県民ホール",
-        "香川県民ホール"
+        "香川県民ホール",
+        "レクザムホール",
+        "香川県県民ホール（レクザムホール）"
       ],
       "sources": [
         "https://www.pref.kagawa.lg.jp/yosan/koukoku/nr_hall2.html",
@@ -49047,27 +49100,71 @@
       "verification": "confirmed",
       "note": "旧愛称アルファあなぶきホールを含む。大・小ホール明記とは区別。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall_complex",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市玉藻町9番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kenminhall.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【大ホール棟供用開始】1988年9月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1988-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【小ホール棟供用開始】1997年10月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "施設全体の現愛称はレクザムホール。条例上・施設上の名称は香川県県民ホール。大ホール・小ホールを含む複合施設で、各ホールの定員を施設全体の定員として合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/",
+              "https://www.pref.kagawa.lg.jp/yosan/koukoku/nr_hall2.html"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。施設全体レコード。大・小ホールの棟別供用開始年月を分けて記録。命名権の契約期間と愛称実使用開始日は混同しない。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-062",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "レクザムホール 大ホール（旧 グランドホール）",
+      "name": "レクザムホール 大ホール（香川県県民ホール）",
       "aliases": [
         "アルファあなぶきホール・大ホール",
         "レクザムホール 大ホール",
-        "香川県県民ホールグランドホール"
+        "香川県県民ホールグランドホール",
+        "グランドホール"
       ],
       "sources": [
         "https://www.pref.kagawa.lg.jp/yosan/koukoku/nr_hall2.html",
@@ -49080,25 +49177,69 @@
       "verification": "confirmed",
       "note": "旧グランドホール表記は大ホールと暫定統合。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：県のMICE公式施設案内がグランドホールと大ホールを同じ2001席で記載。高松市役所吹奏楽団の記録にも旧名があり、現運営者は大ホール棟1988年9月開館と明記。改称の正確な日付は別途確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市玉藻町9番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kenminhall.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【大ホール棟供用開始】1988年9月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1988-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール標準客席：2,001席。オーケストラピット使用時は1,825席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "spaceName": "大ホール",
+            "value": 2001,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧称「グランドホール」は同一の大ホールを指す旧表記。小ホールとは別施設区分。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagawa-mice.jp/facility.html",
+              "https://www.kenminhall.com/"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。大ホール単独のレコード。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-063",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "香川県県民ホール 小ホール（旧 アルファあなぶきホール）",
+      "name": "レクザムホール 小ホール（香川県県民ホール）",
       "aliases": [
-        "アルファあなぶきホール小ホール"
+        "アルファあなぶきホール小ホール",
+        "レクザムホール 小ホール",
+        "香川県県民ホール 小ホール"
       ],
       "sources": [
         "https://www.pref.kagawa.lg.jp/yosan/koukoku/nr_hall2.html"
@@ -49106,16 +49247,58 @@
       "verification": "confirmed",
       "note": "小ホール指定を維持。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市玉藻町9番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kenminhall.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【小ホール棟供用開始】1997年10月。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "小ホール標準客席：807席。オーケストラピット使用時は711席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/"
+            ],
+            "spaceName": "小ホール",
+            "value": 807,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホールとは棟・供用開始時期・客席数を区別する。旧愛称・旧表記はaliasesに保持。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kenminhall.com/",
+              "https://www.pref.kagawa.lg.jp/yosan/koukoku/nr_hall2.html"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。小ホール単独のレコード。"
       }
     },
     {
@@ -49136,25 +49319,86 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市公式で多目的野外劇場と施設名を確認。開場年月日の資料は未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：自治体情報を扱うラジオ番組記事に1991年の設計と会場案内。供用開始日を明記した管理者原典は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：2016年7月30日公演はChage公式および共演者公式映像作品案内にさぬき市野外音楽広場テアトロンと記載。2003年7月26日登録分および供用開始時期は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "outdoor_theatre",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県さぬき市鴨庄1番地20",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.sanuki.lg.jp/soshiki/shokokanko/gyomu/3/6/2175.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【建設工事期間】1989年8月17日～1991年7月31日。供用開始日・一般開場日を示すものではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sanuki.lg.jp/soshiki/hishokoho/gyomu/2/6/2287.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1989-08-17",
+            "datePrecision": "day",
+            "endDate": "1991-07-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンド席：約5,000人（市公式案内では28列）。列数は別資料で27列とする記載があり、差異に留意。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sanuki.lg.jp/soshiki/shokokanko/gyomu/3/6/2175.html"
+            ],
+            "spaceName": "スタンド席",
+            "value": 5000,
+            "unit": "people",
+            "capacityType": "standing"
+          },
+          {
+            "text": "芝生エリア：約5,000人。固定席数ではなく、イベント時の収容目安。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sanuki.lg.jp/soshiki/shokokanko/gyomu/3/6/2175.html"
+            ],
+            "spaceName": "芝生エリア",
+            "value": 5000,
+            "unit": "people",
+            "capacityType": "standing"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "市公式案内はスタンド席約5,000人と芝生約5,000人を案内。合計約10,000人は概数であり固定席数ではない。MICE資料の石段席27列・5,000人、旧資料の1,000人表記との対象範囲差は未解決。",
+            "verification": "conflicting",
+            "sources": [
+              "https://www.city.sanuki.lg.jp/soshiki/shokokanko/gyomu/3/6/2175.html",
+              "https://www.kagawa-mice.jp/facility.html"
+            ]
+          },
+          {
+            "text": "行政資料に床面積4,452㎡の記載があるが、対象範囲の定義は追加確認が必要。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.sanuki.lg.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。供用開始日未確認。列数・旧収容人数・床面積の対象範囲は保留。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-065",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "サンポートホール高松",
+      "name": "サンポートホール高松（高松市文化芸術ホール）",
       "aliases": [
-        "サンポートホール高松"
+        "サンポートホール高松",
+        "高松市文化芸術ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0371175.html",
@@ -49163,25 +49407,58 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2004年5月20日開館（公文協、市は2004年5月と記載）。正式名称は高松市文化芸術ホール。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall_complex",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市サンポート2番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html",
+            "https://www.zenkoubun.jp/search/hall_0371175.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】2004年5月20日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0371175.html",
+              "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2004-05-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "正式名称は高松市文化芸術ホール、愛称はサンポートホール高松。大ホール、第1小ホール、第2小ホール、会議・練習等の諸室を含む施設全体レコード。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0371175.html",
+              "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。施設全体レコード。各ホールの定員は施設全体の定員として転記しない。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-066",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "サンポートホール高松 大ホール",
+      "name": "サンポートホール高松 大ホール（高松市文化芸術ホール）",
       "aliases": [
-        "サンポートホール高松 大ホール"
+        "サンポートホール高松 大ホール",
+        "高松市文化芸術ホール 大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0371175.html",
@@ -49190,16 +49467,78 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2004年5月20日開館（公文協、市は2004年5月と記載）。正式名称は高松市文化芸術ホール。大ホールは第1・第2小ホールと区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市サンポート2番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html",
+            "https://www.sunport-hall.jp/facilities/main.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開館】2004年5月20日。施設全体の開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0371175.html",
+              "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2004-05-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール標準客席：1,500席。舞台・客席構成により1,312席、1,222席、1,034席の構成がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sunport-hall.jp/facilities/main.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          },
+          {
+            "text": "オーケストラピット使用時：908席。ピット席126席等の内訳は通常客席と二重加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sunport-hall.jp/facilities/main.html"
+            ],
+            "spaceName": "大ホール（オーケストラピット使用）",
+            "value": 908,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "車椅子席18席・親子席16席は座席構成上の内訳として扱い、標準客席数に重ねて加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sunport-hall.jp/facilities/main.html"
+            ]
+          },
+          {
+            "text": "正式名称は高松市文化芸術ホール、愛称はサンポートホール高松。小ホールとは別レコード。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0371175.html",
+              "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/art/sunport.html"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。大ホール単独レコード。"
       }
     },
     {
@@ -49222,23 +49561,75 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2011年開業とする店長取材記事、2011年8月とする施設紹介を確認。運営者の開業原典未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：2020年の存続支援企画に2011年開業と記載。企画主体の詳細は本文の再取得ができず独立確認未了。運営者原典として確定せず暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式年譜に2025年9月15日高松MONSTER。既存の開業年資料と矛盾しないが運営者による開業・移転資料は未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：正規販売元の2025年9月公演案内に高松MONSTER、販売元会場情報も同施設を掲載。運営者スケジュール詳細の再取得に失敗、開業原典未確認。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2025年9月15日Chage公式年譜、正規販売元の公演・会場案内、店長取材記事を照合。開業日未確定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "livehouse",
+        "operatingStatus": "active",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "香川県高松市瓦町2丁目6-14 瓦町スクエアビルドB1F",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://setouchipress.com/monster/",
+            "https://t.pia.jp/pia/venue/venue.do?afid=681&venueCd=MOTE"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "【開業】2011年8月。複数の二次資料で確認。2011年8月6日との具体日は二次資料のため確定日として採用しない。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.walkerplus.com/spot/ar0937s79606/",
+              "https://setouchipress.com/monster/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2011-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "スタンディング最大：約500人。着席時定員は資料差があるため未登録。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.walkerplus.com/spot/ar0937s79606/",
+              "https://setouchipress.com/monster/"
+            ],
+            "spaceName": "ライブフロア",
+            "value": 500,
+            "unit": "people",
+            "capacityType": "standing"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ステージ寸法：約7.5m×4.5m。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.walkerplus.com/spot/ar0937s79606/",
+              "https://setouchipress.com/monster/"
+            ]
+          },
+          {
+            "text": "2025年の公演案内・会場掲載がある。現営業状況は運営者の継続営業告知による確認ではないため、定期的な再確認対象。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://t.pia.jp/pia/venue/venue.do?afid=681&venueCd=MOTE"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。開業年月・定員は二次資料確認。運営者一次資料による開業日未取得。"
       }
     },
     {
       "id": "jp-chugoku-shikoku-072",
       "prefecture": "香川県",
       "municipality": "高松市",
-      "name": "高松市民会館（旧施設）",
+      "name": "高松市市民会館（旧施設）",
       "aliases": [
         "高松市民会館"
       ],
@@ -49249,16 +49640,100 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：高松市役所吹奏楽団の公式演奏記録に1982・1983年の会場名を確認。高松高校吹奏楽部の資料では1961年建設、2004年3月閉館。香川県県民ホール・サンポートホールとは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "香川県高松市番町一丁目8番22号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+          ],
+          "note": "旧高松市市民会館の所在地。サンポートホール高松とは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "【開館】1961年5月11日。市公式監査資料の施設表による。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+            ],
+            "eventCode": "public_opening",
+            "date": "1961-05-11",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "【閉館】2004年3月。最終催事は2004年3月30日だが、催事日と閉館日を同一視しない。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2004-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧市民会館の固定席1,563席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+            ],
+            "spaceName": "市民会館",
+            "value": 1563,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "特別席8席。固定席1,563席とは別区分。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+            ],
+            "spaceName": "市民会館（特別席）",
+            "value": 8,
+            "unit": "seats",
+            "capacityType": "special_seats"
+          },
+          {
+            "text": "車椅子席3席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+            ],
+            "spaceName": "市民会館（車椅子席）",
+            "value": 3,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "敷地面積3,622.30㎡、延床面積5,194㎡、鉄骨鉄筋コンクリート造・地上3階地下1階。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/johokokai/kansa/kekka/hokatsu.files/ho2010218-1.pdf#page=10"
+            ]
+          },
+          {
+            "text": "2004年3月30日に最終催事の記録がある。閉館は2004年3月として扱い、最終催事日を閉館日と断定しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.takamatsu.kagawa.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "香川県第2段階変更提案に基づく施設情報更新（2026-12-08）。高松市市民会館の旧施設。サンポートホール高松とは別建物・別施設。開館日は市公式監査資料を採用。 旧施設の所在地・建物概要・客席数・開館日は高松市包括外部監査報告書（平成22年度、第1部、6頁）で照合。"
       }
     },
     {
