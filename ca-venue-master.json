@@ -52804,16 +52804,106 @@
       "verification": "confirmed",
       "note": "1986年の旧登録名と同一施設とは断定しない。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "佐賀県佐賀市日の出1丁目21-10",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0411254.html",
+            "https://www.city.saga.lg.jp/shisei/shichonoheya/3/3/5779.html"
+          ],
+          "note": "公文協・佐賀市資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "佐賀市文化会館が開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0411254.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1989-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "命名権により愛称「ミズ ウェルビー ホール」（MIZ WELL-BE HALL）の使用開始。契約期間は2年間。開始日は資料の月単位表記に合わせる。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miz-pharmacy.co.jp/information/10386.html",
+              "https://www.miz-pharmacy.co.jp/information/10617.html",
+              "https://www.city.saga.lg.jp/shisei/shichonoheya/3/3/5779.html"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2026-02",
+            "datePrecision": "month",
+            "endDate": "2028-01",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：客席数1,811席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0411254.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1811,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：客席数814席。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0411254.html"
+            ],
+            "spaceName": "中ホール",
+            "value": 814,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "イベントホール：定員400人。公演時の座席配置を示すものではない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0411254.html"
+            ],
+            "spaceName": "イベントホール",
+            "value": 400,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行愛称の公式表記は「ミズ ウェルビー ホール」（MIZ WELL-BE HALL）。既存登録名・別名の表記は変更しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miz-pharmacy.co.jp/information/10386.html",
+              "https://www.miz-pharmacy.co.jp/information/10617.html",
+              "https://www.city.saga.lg.jp/shisei/shichonoheya/3/3/5779.html"
+            ]
+          },
+          {
+            "text": "1986年公演登録の「佐賀市文化会館」と本施設との同一性は確認できていない。1989年開館の現施設へ公演記録を結び付けない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0411254.html",
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）に基づく。公文協掲載値で1989-10-01開館、所在地、大ホール1,811席・中ホール814席・イベントホール400人を整理。2026年2月からの命名権愛称を沿革に記録。1986年公演記録との同一性は未解決。"
       }
     },
     {
@@ -52832,16 +52922,81 @@
       "verification": "confirmed",
       "note": "【従前の備考】旧施設の正式名称・同一性未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1963年竣工・寄贈の佐賀県体育館は市村記念体育館と同一建物（寄贈者関連団体・設計者・県資料）。改称の正確な日付と供用終了日は別途確認。佐賀県総合体育館と区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "sports_venue",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unverified",
+        "address": {
+          "value": "佐賀県佐賀市城内2丁目1-35",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.pref.saga.lg.jp/kiji00364759/index.html",
+            "https://www.sakakura.co.jp/works/1961-1970/132/"
+          ],
+          "note": "施設所在地候補。建物の現況・管理主体による現行住所表記は未再照合。"
+        },
+        "timeline": [
+          {
+            "text": "市村記念体育館（建設時名称：佐賀県体育館）が竣工。設計者は坂倉準三。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.saga.lg.jp/kiji00364759/index.html",
+              "https://www.pref.saga.lg.jp/kiji00382828/3_82828_219190_up_0ipngnuh.pdf",
+              "https://www.sakakura.co.jp/works/1961-1970/132/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1963",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定席820席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.saga.lg.jp/kiji00382828/3_82828_219190_up_0ipngnuh.pdf"
+            ],
+            "spaceName": "体育館固定席",
+            "value": 820,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "移動席1,200席。固定席とは別の移動席数であり、通常の固定客席数に合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.saga.lg.jp/kiji00382828/3_82828_219190_up_0ipngnuh.pdf"
+            ],
+            "spaceName": "体育館移動席",
+            "value": 1200,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "「佐賀県体育館」と「市村記念体育館」は同一建物。佐賀県総合体育館とは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.saga.lg.jp/kiji00364759/index.html",
+              "https://www.pref.saga.lg.jp/kiji00382828/3_82828_219190_up_0ipngnuh.pdf",
+              "https://www.sakakura.co.jp/works/1961-1970/132/"
+            ]
+          },
+          {
+            "text": "県の体育施設としての用途廃止方針・決定と、建物自体の閉館・解体・別用途での利用終了は別の事実。2026年12月時点の建物の利用・管理状態は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.saga.lg.jp/kiji00364759/index.html"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）に基づく。1963年竣工の佐賀県体育館は市村記念体育館と同一建物。固定席820席・移動席1,200席を区別して記録。県体育施設としての用途廃止と建物の現況を分け、運営状態はunknownを維持。"
       }
     },
     {
@@ -52861,16 +53016,35 @@
       "verification": "provisional-location",
       "note": "1986年6月20日が開館年（1988〜1989年と資料に差がある）以前。市町村のみ暫定、現施設との統合保留。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：全国公立文化施設協会・市公式の開館日は1989年10月1日。登録済み1986年6月20日公演より後であるため同一性を認定しない。市の建設年表PDFは原ページ画像を取得できなかったためその詳細は確定根拠に使用しない。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：C&A公式HISTORYは1986年6月20日佐賀市文化会館。参考公演一覧では同日佐賀市民会館という別表記もある。現施設の開館前にあたるため、元記録の修正・統合を行わない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "conflict",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "C&A公式HISTORYは1986年6月20日の会場を「佐賀市文化会館」と表記する一方、参考公演一覧には同日の「佐賀市民会館」表記がある。現在の佐賀市文化会館は1989年10月1日開館のため、1986年公演との同一性は未解決。現施設の住所・沿革・客席数を本レコードへ転記しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.chage-aska.net/history/",
+              "https://ca.ladomi.net/live_ca",
+              "https://www.zenkoubun.jp/search/hall_0411254.html",
+              "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+            ]
+          },
+          {
+            "text": "旧佐賀市民会館（ID jp-kyushu-okinawa-041）と現佐賀市文化会館（ID jp-kyushu-okinawa-038）は別施設。1986年公演がどちらを指すかは未同定。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.chage-aska.net/history/",
+              "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）。1986-06-20の会場表記と1989-10-01開館の現施設との年代不一致を保持。会場同一性が未解決のためcategory・operatingStatus・住所・沿革・定員を確定せず、reviewStatus=conflictとする。"
       }
     },
     {
@@ -52889,16 +53063,96 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：佐賀市公式資料で旧佐賀市民会館と1989年開館の佐賀市文化会館が別施設であることを確認。開館1966年4月・閉館2016年3月は二次資料による。佐賀市文化会館の開館前記録は別途保留。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "佐賀県佐賀市水ヶ江1丁目2番20号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://sagashi-gikai.gijiroku.com/voices/GikaiDoc/attach/shiryo3/Sr3B72_gaiyo23_253-277.pdf#page=23",
+            "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+          ],
+          "note": "旧佐賀市民会館の所在地。現佐賀市文化会館とは別施設。"
+        },
+        "timeline": [
+          {
+            "text": "旧佐賀市民会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sagashi-gikai.gijiroku.com/voices/GikaiDoc/attach/shiryo3/Sr3B72_gaiyo23_253-277.pdf#page=23"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設を休館。市資料の粒度に合わせ2016年4月と記録し、3月末の最終利用日とは断定しない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2016-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "佐賀市文化施設条例の改正により施設を廃止。休館開始日・最終利用日とは区別する。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2016-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール固定席1,031席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sagashi-gikai.gijiroku.com/voices/GikaiDoc/attach/shiryo3/Sr3B72_gaiyo23_253-277.pdf#page=23"
+            ],
+            "spaceName": "ホール固定席",
+            "value": 1031,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "立見スペース2列。人数は資料から確定できないため定員数には換算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://sagashi-gikai.gijiroku.com/voices/GikaiDoc/attach/shiryo3/Sr3B72_gaiyo23_253-277.pdf#page=23"
+            ],
+            "spaceName": "ホール立見スペース",
+            "value": 2,
+            "unit": "rows",
+            "capacityType": "other"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1989年開館の佐賀市文化会館（ID jp-kyushu-okinawa-038）とは別施設。1986年公演の会場同定を本施設へ自動転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.saga.lg.jp/bunka-sports/bunka-geijutsu/3/3171.html"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）に基づく。市議会資料で1966-04-01開館、所在地、固定席1,031席を確認。2016年4月休館と同年12月の条例改正による廃止を区別して記録。立見2列は人数に換算しない。"
       }
     },
     {
@@ -52916,16 +53170,55 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2004年開館（館公式年表）。正式名称は佐賀県立佐賀城本丸歴史館。開館月日、具体的な公演場所は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "佐賀県佐賀市城内2丁目18-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://saga-museum.jp/sagajou/access/"
+          ],
+          "note": "館公式アクセス案内の所在地。"
+        },
+        "timeline": [
+          {
+            "text": "佐賀県立佐賀城本丸歴史館が開館。公式沿革の年表記に合わせ年単位で記録。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saga-museum.jp/sagajou/about/history.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2004",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "正式名称は「佐賀県立佐賀城本丸歴史館」。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saga-museum.jp/sagajou/about/history.html",
+              "https://saga-museum.jp/sagajou/information/"
+            ]
+          },
+          {
+            "text": "外御書院は一之間～四之間と廊下を合わせ320畳の大広間で、イベント等に利用される。320畳は広さの表記であり、収容人数・客席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://saga-museum.jp/sagajou/facility/floor.html",
+              "https://saga-museum.jp/sagajou/information/"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）。館公式資料で2004年開館、正式名称、所在地、外御書院のイベント利用を確認。320畳を定員へ換算せず、客席数は未登録。"
       }
     },
     {
@@ -52947,16 +53240,136 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市の管理運営計画本文に1970年開館、1988年唐津市民会館へ改称と記載。原ページ画像は取得失敗。新会館と区別し暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：国立国会図書館に1971年3月刊行の建築文化「唐津市文化会館」の記事書誌があり旧施設の実在を裏付ける。開館・改称年の前回市資料は画像未取得のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：市の基本設計資料本文に1970年唐津市文化会館開館・1988年唐津市民会館改称と記載。サガテレビの2021年3月30日報道に翌31日閉館と1970年建設の記述。市資料の原ページ画像取得失敗のため暫定維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：唐津神社2020年社報は旧市民会館の1970年竣工時名称を唐津市文化会館と記載。国会図書館1971年建築記事書誌、既存報道および市計画本文（1970年開館、1988年改称、2021年3月閉館）と整合。1981年4月18日登録公演は旧名称期間内。市PDF原ページ画像は未取得、新施設と区別。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "佐賀県唐津市西城内6-33",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+            "https://www.city.karatsu.lg.jp/site/shiminkaikan/"
+          ],
+          "note": "旧唐津市文化会館・唐津市民会館の所在地。新施設とは区別する。"
+        },
+        "timeline": [
+          {
+            "text": "唐津市文化会館・曳山展示場が竣工・開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/3577.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1970",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設を増改築。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf"
+            ],
+            "eventCode": "renovation_completed",
+            "date": "1980",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設名称を唐津市民会館に改称。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/3577.pdf"
+            ],
+            "eventCode": "renamed",
+            "date": "1988",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "楽屋を改修。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf"
+            ],
+            "eventCode": "renovation_completed",
+            "date": "1992",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "エレベーターを設置。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf"
+            ],
+            "eventCode": "equipment_renovation",
+            "date": "1993",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧唐津市民会館が閉館。市資料は2021年3月、報道は3月31日と記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+              "https://www.sagatv.co.jp/news/archives/2021033005483"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2021-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "旧大ホール最大1,202席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5731.pdf"
+            ],
+            "spaceName": "旧大ホール",
+            "value": 1202,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "既存登録名「唐津市文化会館」は1988年の改称前の名称。旧施設と同じ敷地の建て替え後施設は別施設として扱い、新施設の席数829席を本施設へ転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/uploaded/attachment/5191.pdf",
+              "https://www.city.karatsu.lg.jp/site/shiminkaikan/"
+            ]
+          },
+          {
+            "text": "新唐津市民会館は2027年9月25日開館予定（2026年12月8日時点の予定情報）。旧施設の閉館・沿革・定員に混在させない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.karatsu.lg.jp/site/shiminkaikan/"
+            ]
+          }
+        ],
+        "sourceNote": "佐賀県 Stage 1・2（2026-12-08）。唐津市資料に基づき旧施設の1970年開館、1980年増改築、1988年改称、1992年楽屋改修、1993年エレベーター設置を記録。2021年3月閉館。旧大ホール1,202席。2027年開館予定の新施設は別施設として分離。"
       }
     },
     {
