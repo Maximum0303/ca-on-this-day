@@ -48875,16 +48875,130 @@
       "verification": "confirmed",
       "note": "【従前の備考】1963年開館の旧施設。登録表記3種を暫定統合。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市年表で1963年4月開館。地元報道に2015年3月末閉館と2017年3月閉館の相違があるため、利用終了と正式廃止の区別を確認するまで保留。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：徳島市監査資料（本文9頁、原ページ画像照合済み）で1963年4月14日開館、2015年4月1日利用休止、2017年3月31日条例廃止による正式閉館、2019年3月解体完了と確認。従前の2015年・2017年の閉館表記差は利用休止と正式閉館の差。公演可能期間上限は2015年3月31日。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "徳島県徳島市徳島町城内1番地",
+          "label": "旧施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf",
+            "https://www.pref.tokushima.lg.jp/file/attachment/585492.pdf"
+          ],
+          "note": "旧徳島市立文化センターの所在地。解体後の跡地であり、現存施設の住所ではない。"
+        },
+        "timeline": [
+          {
+            "text": "1963年4月に開館。開館日の資料に4月13日と4月14日の相違があるため、月精度で記録。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tokushima.tokushima.jp/shisei/tokushima_shi/ayumi.html",
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf",
+              "https://www.pref.tokushima.lg.jp/file/attachment/585492.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1963-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "耐震性不足により施設の利用を休止。",
+            "type": "suspension",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf",
+              "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/koho_backnumber/backnumber-2019/2015.files/koho20150401.pdf"
+            ],
+            "eventCode": "temporary_suspension",
+            "date": "2015-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "徳島市立文化センター条例の廃止により正式閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2017-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設の解体工事を実施し、2019年3月に完了。跡地は更地となった。",
+            "type": "demolition",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf"
+            ],
+            "eventCode": "demolished",
+            "date": "2018-09",
+            "datePrecision": "month",
+            "endDate": "2019-03",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定客席1,151席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kyoubun.or.jp/bunka/pdf/10.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1151,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "固定席1,151席に補助席129席（パイプ椅子）を加えた通常配置の客席数。オーケストラピット席は含まない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kyoubun.or.jp/bunka/pdf/10.pdf",
+              "https://www.pref.tokushima.lg.jp/file/attachment/585492.pdf"
+            ],
+            "spaceName": "大ホール（補助席を含む通常配置）",
+            "value": 1280,
+            "unit": "seats",
+            "capacityType": "total_seats_including_auxiliary"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "客席表には補助席129席（パイプ椅子）、オーケストラピット87席の記載がある。オーケストラピット席は通常配置の1,280席に加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kyoubun.or.jp/bunka/pdf/10.pdf"
+            ]
+          },
+          {
+            "text": "開館日は市監査資料で1963年4月14日、県の新ホール整備基本計画で同年4月13日と記載が異なる。市公式年表は1963年4月までの記載のため、沿革では月精度を採用。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.tokushima.tokushima.jp/shisei/tokushima_shi/ayumi.html",
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf",
+              "https://www.pref.tokushima.lg.jp/file/attachment/585492.pdf"
+            ]
+          },
+          {
+            "text": "延床面積は県の新ホール整備基本計画に4,901㎡、市監査資料に収録された建設計画概要には4,214㎡の値が見られる。計画値と竣工後の実面積の関係を整理できていないため、確定値として採用しない。",
+            "verification": "unresolved",
+            "sources": [
+              "https://www.pref.tokushima.lg.jp/file/attachment/585492.pdf",
+              "https://www.city.tokushima.tokushima.jp/shisei/kansa_koukai/kansa/kekka/751000a20220523093.files/R2.8zyuuminkansa.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "徳島県施設情報調査（2026-12-08）。徳島市監査資料および県の新ホール整備基本計画、旧施設客席表を照合。1963年4月開館、2015-04-01利用休止、2017-03-31条例廃止による正式閉館、2018-09～2019-03解体を確認。固定席1,151席、補助席129席を含む通常配置1,280席。開館日の4月13日／14日の資料差、延床面積の資料差は保留。公演記録の個別原典確認は別工程。"
       }
     },
     {
