@@ -53388,16 +53388,72 @@
       "verification": "confirmed",
       "note": "命名権による改称。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県長崎市茂里町2-38",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.brickhall.jp/about_us/"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "ベネックス長崎ブリックホールが開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.brickhall.jp/about_us/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：客席数2,002席（車椅子席8席を含む）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421284.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2002,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "国際会議場：通常426席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421284.html"
+            ],
+            "spaceName": "国際会議場（通常配置）",
+            "value": 426,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "国際会議場：最大配置542席。通常配置とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421284.html"
+            ],
+            "spaceName": "国際会議場（最大配置）",
+            "value": 542,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。施設公式・公文協資料で所在地、1998-10-01開館、大ホール2,002席（車椅子席8席を含む）、国際会議場通常426席・最大542席を整理。会場別の定員を合算しない。"
       }
     },
     {
@@ -53416,16 +53472,76 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1962年開館、2017年3月31日閉館。佐世保市花園町。市民文化ホール・アルカスSASEBOとは別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県佐世保市花園町10-19",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.city.sasebo.lg.jp/bunspo/bunkak/documents/0zentaiban.pdf"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "佐世保市民会館が開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://culture-nippon.kokosil.net/ja/spots/00001c00000000000002000008001886",
+              "https://www.livewalker.com/web/detail/20102"
+            ],
+            "eventCode": "public_opening",
+            "date": "1962",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "佐世保市民会館が閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://culture-nippon.kokosil.net/ja/spots/00001c00000000000002000008001886",
+              "https://www.livewalker.com/web/detail/20102"
+            ],
+            "eventCode": "public_closure",
+            "date": "2017-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "市の公共施設計画上、2016年度に施設機能を廃止。閉館日とは別の行政上の整理。",
+            "type": "abolition",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sasebo.lg.jp/bunspo/bunkak/documents/0zentaiban.pdf",
+              "https://www.city.sasebo.lg.jp/zaimu/shikei/documents/jissikeikaku1.pdf"
+            ],
+            "eventCode": "function_abolition",
+            "date": "2016",
+            "datePrecision": "fiscal_year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "客席数はCulture NIPPONが1,568席、LiveWalkerが1,408席とし資料間で相違。一次資料による確定値を確認できていないため登録しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://culture-nippon.kokosil.net/ja/spots/00001c00000000000002000008001886",
+              "https://www.livewalker.com/web/detail/20102"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。佐世保市資料等から旧施設のカテゴリ、閉館状態、所在地候補、1962年開館、2017-03-31閉館、2016年度機能廃止を整理。客席数は資料相違のため未登録。"
       }
     },
     {
@@ -53445,16 +53561,124 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1923年凱旋記念館開館、1977年返還、1982年市に譲渡され文化施設として整備。市民文化ホールとしての供用開始日は未確認。1923年を現用途の開館日とはしない。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：佐世保市景観資産案内で1982年から佐世保市民文化ホールとして市民利用再開と明記。1923年建物完成・1977年返還とは区別。国の登録文化財資料で同一建物を確認。利用再開月日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県佐世保市平瀬町2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://gaisenkinenhall.com/outline/"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "旧海軍佐世保鎮守府凱旋記念館として建築・開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/"
+            ],
+            "eventCode": "building_opening",
+            "date": "1923-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "建物が米軍から日本へ返還。",
+            "type": "transfer",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/"
+            ],
+            "eventCode": "return_to_japan",
+            "date": "1977",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "建物が国から佐世保市へ譲渡。",
+            "type": "transfer",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/"
+            ],
+            "eventCode": "transfer_to_city",
+            "date": "1982",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "佐世保市の文化施設として設置。",
+            "type": "establishment",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sasebo.lg.jp/gikai/gikai/oshirase/documents/8_bunnkyoukousei.pdf"
+            ],
+            "eventCode": "facility_established",
+            "date": "1982-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "国登録有形文化財に登録。",
+            "type": "designation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/"
+            ],
+            "eventCode": "cultural_property_registration",
+            "date": "1997-12-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "耐震化を中心とする改修を実施。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.sasebo.lg.jp/gikai/gikai/oshirase/documents/8_bunnkyoukousei.pdf"
+            ],
+            "eventCode": "renovation",
+            "date": "2013",
+            "datePrecision": "fiscal_year",
+            "endDate": "2015",
+            "endDatePrecision": "fiscal_year"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール移動席300席。固定席ではなく移動席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/"
+            ],
+            "spaceName": "ホール",
+            "value": 300,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1923年の凱旋記念館開館と1982年の市文化施設設置は別の沿革事項。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://gaisenkinenhall.com/outline/",
+              "https://www.city.sasebo.lg.jp/gikai/gikai/oshirase/documents/8_bunnkyoukousei.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。施設公式・市資料で所在地、1923年5月開館、1977年返還、1982年市への譲渡・文化施設設置、1997-12-12文化財登録、2013～2015年度改修を整理。ホール300席は移動席。"
       }
     },
     {
@@ -53475,16 +53699,60 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市議会資料では2016年3月末閉館予定、二次資料では3月31日閉館。開館年月日と当時の施設同一性の追加確認待ち。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：市広報2016年3月号本文に1967年建設、2016年3月31日閉館予定・最終イベントと記載。原ページ画像は取得失敗のため暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：大村市公式の1967年5月下旬号広報索引に市民会館完成の記事見出し。長崎OMURA室内合奏団公式の2016年3月30日閉館記念公演案内は3月31日閉館と記載。従前の市広報・議会資料と整合。建物完成と正確な供用開始日は区別し、登録公演期間の施設同一性を確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県大村市東本町574",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.city.omura.nagasaki.jp/kouhou/shise/koho/koho/kohoomura/backnumber/documents/201603.pdf"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "市制施行25周年記念事業として大村市民会館を建設・完成。",
+            "type": "construction",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.omura.nagasaki.jp/kouhou/shise/koho/koho/kohoomura/backnumber/documents/201603.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1967",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大村市民会館が閉館。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.omura.nagasaki.jp/gikaichousa/shise/shigikai/koho/myu-ka/hokokusho/15-28-02.html",
+              "https://www.city.omura.nagasaki.jp/gikaichousa/shise/shigikai/shingikekka/giinteisyutu/documents/h3103koukyou.pdf"
+            ],
+            "eventCode": "public_closure",
+            "date": "2016-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "市広報は当時の収容規模を約1,000人と説明。固定席数ではないため座席数として登録しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.omura.nagasaki.jp/kouhou/shise/koho/koho/kohoomura/backnumber/documents/201603.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。大村市広報・市議会資料で1967年建設、2016年3月閉館を整理。約1,000人は収容規模の概数であり固定席数として登録しない。"
       }
     },
     {
@@ -53503,16 +53771,97 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1962年完成、2015年3月末閉館。長崎市公会堂と長崎市民会館・長崎ブリックホールは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県長崎市魚の町4-30",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "長崎市公会堂の落成式・開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1962-06-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "長崎市公会堂が閉館。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ],
+            "eventCode": "public_closure",
+            "date": "2015-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "解体工事が開始。閉館とは別の出来事。",
+            "type": "demolition",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/nagazine/smart/t201402.html"
+            ],
+            "eventCode": "demolition_started",
+            "date": "2016-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "建物本体を解体。",
+            "type": "demolition",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://yugaku-tv.jp/nbc/videos/2474/"
+            ],
+            "eventCode": "building_demolition",
+            "date": "2017",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "客席数1,751席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ],
+            "spaceName": "公会堂",
+            "value": 1751,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧点検メモの1,747席は今回確認した長崎市資料と一致しないため採用せず、市資料の1,751席を採用。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。長崎市資料で所在地、1962-06-02開館、2015年3月末閉館、客席1,751席を整理。解体工事開始・建物本体解体は閉館と分けて記録。"
       }
     },
     {
@@ -53529,16 +53878,78 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1974年3月7日開館。文化ホールの存在を確認、原記録の使用区分は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県長崎市魚の町5-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://ngs-shiminkaikan.jp/guide/cultural_hall/",
+            "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "長崎市民会館が開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://ngs-shiminkaikan.jp/guide/cultural_hall/",
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1974-03-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "文化ホール：固定席974席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ngs-shiminkaikan.jp/guide/cultural_hall/"
+            ],
+            "spaceName": "文化ホール",
+            "value": 974,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "文化ホール：車椅子席3席。固定席974席とは別枠。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ngs-shiminkaikan.jp/guide/cultural_hall/"
+            ],
+            "spaceName": "文化ホール車椅子席",
+            "value": 3,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "固定席974席と車椅子席3席を区別する。合計収容人員977人という表現があっても固定席数は974席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://ngs-shiminkaikan.jp/guide/cultural_hall/"
+            ]
+          },
+          {
+            "text": "将来の施設再編・廃止方針と実際の閉館日は別。具体的な閉館日が確認されていないため運営状態はopen。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.nagasaki.lg.jp/uploaded/attachment/14838.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。公文協・施設公式案内・長崎市資料で所在地、1974-03-07開館、文化ホール固定席974席・車椅子席3席を整理。将来方針を実際の閉館として扱わず運営状態はopen。"
       }
     },
     {
@@ -53556,16 +53967,60 @@
       "verification": "confirmed",
       "note": "登録名はそのまま維持。1962年長崎市網場町に移転。具体会場未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式法人沿革で1962年3月網場町へ移転、1978年7月5日長崎総合科学大学へ改称。高等教育資格承認情報センターにも同改称日。公演会場未特定のため登録名は維持。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：大学公式法人沿革の1962年網場町移転と1978年改称を1980年登録公演と照合。登録名はそのまま、校地単位で確認、建物未特定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "educational_institution",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県長崎市網場町536",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.nias.ac.jp/administration/history"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "大学が現在の網場町キャンパスへ移転。",
+            "type": "relocation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nias.ac.jp/administration/history"
+            ],
+            "eventCode": "campus_relocation",
+            "date": "1961",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "大学名を長崎総合科学大学へ変更。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nias.ac.jp/administration/history"
+            ],
+            "eventCode": "institution_renamed",
+            "date": "1978-07-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "公演使用の具体的な建物・講堂・ホールは未特定。大学キャンパス全体の情報に限定し、建物固有の客席数・定員は登録しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.nias.ac.jp/administration/history",
+              "https://www.nias.ac.jp/administration/publicinfo/outline"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。大学公式沿革・概要で網場町キャンパス所在地、1961年移転、1978-07-05大学名変更を整理。公演使用建物は未特定のため大学全体の情報に限定し定員は登録しない。"
       }
     },
     {
@@ -53582,16 +54037,70 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1974年9月15日開館。大・中ホールあり、使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県島原市城内1丁目1177-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.shimabara-hall.jp/about/"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "島原文化会館が開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.shimabara-hall.jp/about/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1974-09-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,202席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421270.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1202,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "中ホール：椅子のみの配置で400席。移動席であり机・椅子併用時は別配置。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimabara-hall.jp/about/"
+            ],
+            "spaceName": "中ホール（椅子のみ）",
+            "value": 400,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホール固定席と中ホール移動席は別会場として記録し、定員を合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimabara-hall.jp/about/",
+              "https://www.zenkoubun.jp/search/hall_0421270.html"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。施設公式・公文協資料で所在地、1974-09-15開館、大ホール固定席1,202席、中ホールは椅子のみの配置で400席（移動席）を整理。"
       }
     },
     {
@@ -53608,16 +54117,58 @@
       "verification": "confirmed",
       "note": "【従前の備考】2009年当時の自治体は五島市。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1985年6月1日開館。現名称は五島市福江文化会館。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "長崎県五島市池田町1-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0421273.html"
+          ],
+          "note": "公開資料に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "福江文化会館が開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421273.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-06-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール客席数1,124席。固定席内訳は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421273.html"
+            ],
+            "spaceName": "ホール",
+            "value": 1124,
+            "unit": "seats",
+            "capacityType": "seating_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2023年度にオーケストラピットを廃止。設備変更であり施設の閉館・廃止を意味しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0421273.html"
+            ]
+          }
+        ],
+        "sourceNote": "長崎県 Stage 1・2（2026-12-08）に基づく。公文協資料で所在地、1985-06-01開館、ホール1,124席を整理。2023年度のオーケストラピット廃止は設備変更として記録し施設閉館と混同しない。"
       }
     },
     {
