@@ -47096,9 +47096,11 @@
       "id": "jp-chugoku-shikoku-025",
       "prefecture": "広島県",
       "municipality": "福山市",
-      "name": "ふくやまリーデンローズ（ホール指定なし）",
+      "name": "ふくやま芸術文化ホール（リーデンローズ）",
       "aliases": [
-        "ふくやまリーデンローズ"
+        "ふくやまリーデンローズ",
+        "ふくやま芸術文化ホール",
+        "リーデンローズ"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0341128.html",
@@ -47155,9 +47157,11 @@
       "id": "jp-chugoku-shikoku-026",
       "prefecture": "広島県",
       "municipality": "福山市",
-      "name": "ふくやま芸術文化ホール リーデンローズ 大ホール",
+      "name": "ふくやま芸術文化ホール（リーデンローズ） 大ホール",
       "aliases": [
-        "ふくやま芸術文化ホール リーデンローズ 大ホール"
+        "ふくやま芸術文化ホール リーデンローズ 大ホール",
+        "ふくやまリーデンローズ 大ホール",
+        "リーデンローズ 大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0341128.html",
