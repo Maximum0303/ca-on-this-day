@@ -50509,16 +50509,31 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：運営者公式の施設案内で福岡市中央区舞鶴1-8-25のDRUM LOGOSを確認。開業年・開催当時の個別資料は未確認。系列のDRUM Be-1等とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区舞鶴1-8-25",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.live-drum.com/sp/list.php?detail=logos"
+          ]
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "DRUM Be-1、DRUM SON等の系列会場とは別施設。開業年・開業日および定員は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.live-drum.com/sp/list.php?detail=logos"
+            ]
+          }
+        ],
+        "sourceNote": "運営者公式案内で現行施設・所在地を確認。開業時期と定員は未確認。"
       }
     },
     {
@@ -50536,16 +50551,45 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：複合施設公式で2007年3月開業、福岡市中洲の7階と確認。開業日未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区中洲3-7-24 gate’sビル7階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.gates-fukuoka.com/gates7/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2007年3月開業。月単位の記録であり正確な開業日は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.gates-fukuoka.com/gates7/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2007-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "収容人数は確認できる根拠が不足しているため記載しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://eplus.jp/sf/venue/8100420"
+            ]
+          }
+        ],
+        "sourceNote": "所在地は施設公式案内で確認。2007年3月開業は掲載情報に基づく年月粒度。"
       }
     },
     {
@@ -50563,16 +50607,95 @@
       "verification": "provisional-location",
       "note": "【従前の備考】2016年5月閉館、2018年12月再出店。登録名が新旧にまたがるため同一建物として扱わない。現行仕様では日付別分割不可。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者公式で新施設2018年12月7日開業を確認。旧施設と新施設は別。既存集計維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区地行浜2-2-1",
+          "label": "新施設所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zepp.co.jp/news/2079/"
+          ],
+          "note": "旧施設とは別建物。単一IDで新旧施設を扱うため、この住所を旧施設の所在地として流用しない。"
+        },
+        "timeline": [
+          {
+            "text": "旧Zepp Fukuoka：1999年6月開業。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2696/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧Zepp Fukuoka：2016年5月閉館。正確な閉館日は未確認。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2696/"
+            ],
+            "eventCode": "closure",
+            "date": "2016-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "新Zepp Fukuoka：2018年12月7日開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2079/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2018-12-07",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "新施設スタンディング1,526人。旧施設の定員ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2079/"
+            ],
+            "spaceName": "新Zepp Fukuoka・スタンディング",
+            "value": 1526,
+            "unit": "people",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "新施設椅子使用時669人。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zepp.co.jp/news/2079/"
+            ],
+            "spaceName": "新Zepp Fukuoka・椅子使用",
+            "value": 669,
+            "unit": "seats",
+            "capacityType": "seated_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧施設と新施設は別建物。旧施設の着席定員には資料相違があるため確定値を登録しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zepp.co.jp/news/2696/"
+            ]
+          }
+        ],
+        "sourceNote": "新旧Zepp Fukuokaを単一IDで扱う既存構造を維持。新施設定員のみを記録し、旧施設の正確な閉館日・着席定員は保留。"
       }
     },
     {
@@ -50591,16 +50714,81 @@
       "verification": "confirmed",
       "note": "旧名称・地名付き表記を統合。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県北九州市小倉北区大手町12-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kitakyushu.lg.jp/contents/02100115.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1984年4月開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.kitakyushu.lg.jp/contents/02100115.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2010年10月1日、改修後再開。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kitakyushu.lg.jp/contents/02100115.html"
+            ],
+            "eventCode": "reopening",
+            "date": "2010-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月1日から改修工事に伴い休館。休館終了・再開日は未確認。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kitakyushu.lg.jp/contents/02100115.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール2,008席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kitakyushu.lg.jp/contents/02100115.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2008,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホテル棟とホール棟を区別。2026年12月8日時点で改修休館中。恒久閉館ではない。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "北九州市資料に基づく。改修休館中であり、休館終了日・再開日は未確認。"
       }
     },
     {
@@ -50621,16 +50809,71 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：福岡市中央区天神のイムズは1989年開業、2021年8月31日閉館。9階のイムズホール。Chage公式記録の福岡／イムズホール表記を確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区天神1-7-11 イムズ9階",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.mec.co.jp/company/history/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "イムズ建物：1989年開業。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.mec.co.jp/company/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1989",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "イムズ建物：2021年8月31日閉館。ホール単独の最終営業日とは区別する。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.mec.co.jp/company/history/",
+              "https://career.mec.co.jp/project/02/"
+            ],
+            "eventCode": "closure",
+            "date": "2021-08-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "461席。二次資料値であり、ホール公式の原仕様は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://career.mec.co.jp/project/02/"
+            ],
+            "spaceName": "イムズホール",
+            "value": 461,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建物閉館日とホール単独の最終営業日・閉館日を同一視しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.mec.co.jp/company/history/"
+            ]
+          }
+        ],
+        "sourceNote": "イムズ建物の沿革は二次資料確認。ホール単独の開館・閉館日は未確認。座席数461は二次資料値。"
       }
     },
     {
@@ -50649,16 +50892,83 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：福岡市博多区の劇場。1996年に福岡シティ劇場として開館、2010年にキャナルシティ劇場として再開（開発事業者沿革・報道）。2026年10月1日にクラフティア劇場へ名称変更との運営者告知。既存の名称・別名・集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区住吉1-2-1 キャナルシティ博多ノースビル4階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.canalcitygekijo.com/news/キャナルシティ劇場　名称変更のお知らせ"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1996年4月、「福岡シティ劇場」として開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://fukuokajisho.com/company/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2010年11月30日、「キャナルシティ劇場」として再開。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://fukuokajisho.com/company/history/"
+            ],
+            "eventCode": "reopening",
+            "date": "2010-11-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2026年10月1日、「クラフティア劇場」へ名称変更。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.canalcitygekijo.com/news/キャナルシティ劇場　名称変更のお知らせ"
+            ],
+            "eventCode": "renaming",
+            "date": "2026-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "1,132席。運営者規程値。別資料の1,144席との差は未解決。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.canalcitygekijo.com/"
+            ],
+            "spaceName": "劇場",
+            "value": 1132,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "座席数について1,144席とする資料もあり、差の理由は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.canalcitygekijo.com/"
+            ]
+          }
+        ],
+        "sourceNote": "名称変更履歴を記録。既存name・aliasesは維持。1,132席を運営者規程値として記録し、1,144席との差は未解決。"
       }
     },
     {
@@ -50675,16 +50985,55 @@
       "verification": "confirmed",
       "note": "【従前の備考】ボールルーム明記。ホテル名のみの記録とは区別。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：ホテルは1996年4月26日開業。会社概要でザ・グランドボールルームを確認。宴会場単独の開設日は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区住吉1-2-82",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.grandhyattfukuoka.com/company/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "グランド ハイアット 福岡：1996年4月26日開業。宴会場単独の開設日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandhyattfukuoka.com/company/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-04-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ザ・グランド・ボールルーム最大1,040人。面積1,064㎡。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandhyattfukuoka.com/company/index.html"
+            ],
+            "spaceName": "ザ・グランド・ボールルーム",
+            "value": 1040,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホテル全体の定員ではなく、指定宴会場の最大人数。利用形式別定員の詳細は未確認。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "ホテル公式会社情報で所在地・開業日・宴会場概要を確認。会場単独の開設日は未確認。"
       }
     },
     {
@@ -50702,16 +51051,43 @@
       "verification": "confirmed",
       "note": "【従前の備考】宴会場指定なし。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1996年4月26日開業（運営会社公式）。宴会場は原記録から未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区住吉1-2-82",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.grandhyattfukuoka.com/company/index.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "グランド ハイアット 福岡：1996年4月26日開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.grandhyattfukuoka.com/company/index.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-04-26",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "宴会場指定のないホテル全体の登録。ID 008「ザ・グランド・ボールルーム」の定員は転用しない。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "ホテル全体の施設登録。宴会場個別の定員は追加しない。"
       }
     },
     {
@@ -50728,16 +51104,50 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1995年3月1日開館。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県筑後市大字若菜1104",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0401246.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1995年3月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401246.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-03-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大ホール1,311席、小ホール505席、イベントホール等を備える。施設全体の合算定員は設定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401246.html"
+            ]
+          },
+          {
+            "text": "個別公演の使用ホールは公演ごとに未特定。ID 011は大ホール個別登録。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "施設全体登録。個別ホールの定員を施設全体の合算値として扱わない。"
       }
     },
     {
@@ -50754,16 +51164,57 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1995年3月1日開館。大ホールは小ホール・イベントホールと区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県筑後市大字若菜1104",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0401246.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1995年3月1日、サザンクス筑後開館。大ホール単独の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401246.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-03-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,311席（固定564、可動734、車椅子4、親子室9）。区分値を併記。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401246.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1311,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "舞台間口18.0m、奥行16.2m。平土間面積550㎡。可動席エリアは利用形態で変化。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401246.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設公式案内・公文協情報に基づく。大ホール単独の供用開始日は未確認。"
       }
     },
     {
@@ -50780,16 +51231,81 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1996年11月1日開館。大・小ホール別区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "temporary",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県中間市蓮花寺3-7-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0401247.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1996年11月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401247.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "改修に伴う大ホール利用停止：2026年4月1日〜2027年3月31日とする案内。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401247.html"
+            ],
+            "eventCode": "temporary_closure",
+            "date": "2026-04-01",
+            "datePrecision": "day",
+            "endDate": "2027-03-31",
+            "endDatePrecision": "day"
+          },
+          {
+            "text": "大ホール再開予定：2027年3月1日との案内あり。利用停止期間との日付不整合があり、予定として記録。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401247.html"
+            ],
+            "eventCode": "planned_reopening",
+            "date": "2027-03-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール748席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401247.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 748,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホール利用停止期間と再開予定日の前後関係に不整合。2026年12月8日時点の予定情報であり、実績として扱わない。",
+            "verification": "unverified",
+            "sources": []
+          }
+        ],
+        "sourceNote": "改修休館中。再開予定日と利用停止期間に資料上の不整合があるため、確定した再開実績とは扱わない。"
       }
     },
     {
@@ -50807,16 +51323,59 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1978年9月1日開業（公式沿革）。1988年11月に新大宴会場鶴の間完成。公演の宴会場区分は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区渡辺通1-1-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kys-newotani.co.jp/hakata/company/profile/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "ホテルニューオータニ博多：1978年9月1日開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kys-newotani.co.jp/hakata/company/profile/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1978-09-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "宴会場「鶴の間」：1988年11月完成。ホテル開業日とは別のイベント。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kys-newotani.co.jp/hakata/company/outline/"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1988-11",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "客室372室、宴会場13室（ホテル概要掲載値）。宴会場「鶴の間」1,618㎡は個別会場情報であり、ホテル全体の定員として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kys-newotani.co.jp/hakata/company/profile/",
+              "https://www.kys-newotani.co.jp/hakata/company/outline/"
+            ]
+          }
+        ],
+        "sourceNote": "ホテル全体登録。鶴の間等の個別宴会場定員は転記しない。"
       }
     },
     {
@@ -50835,16 +51394,83 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1995年開館。福岡市博多区。従来のマリンメッセ福岡は2019年にA館へ改称、B館は2021年開業。対象22記録は1996～2008年のため旧名称の施設として集計維持。登録名・棟指定は変更しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区沖浜町7-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.crossroadfukuoka.jp/spot/12264"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "マリンメッセ福岡開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.crossroadfukuoka.jp/spot/12264"
+            ],
+            "eventCode": "public_opening",
+            "date": "1995-08-24",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧マリンメッセ福岡をA館へ改称。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.welcome-fukuoka.or.jp/blog/archives/1215"
+            ],
+            "eventCode": "renaming",
+            "date": "2019-10-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "マリンメッセ福岡B館開館。A館とは別棟。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/2542/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2021-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "A館の最大収容人数15,000人。席数ではなく最大収容人数。B館および棟指定なし記録へ転用しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.crossroadfukuoka.jp/spot/12264"
+            ],
+            "spaceName": "A館",
+            "value": 15000,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "既存公演記録は1996〜2008年でB館開館前。過去公演をA館と自動的に再ラベルしない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nihonsekkei.co.jp/projects/2542/"
+            ]
+          }
+        ],
+        "sourceNote": "既存名称・別名を維持。A館・B館の沿革を記録し、過去の棟指定なし公演を再分類しない。"
       }
     },
     {
@@ -50861,16 +51487,75 @@
       "verification": "confirmed",
       "note": "【従前の備考】2009年当時は那珂川町。現在の自治体名で分類。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年4月1日開館。2021年度からの改修計画を公文協資料で確認、完了の実績日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県那珂川市仲2丁目5-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0401248.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1994年4月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401248.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2021年度からリニューアル工事。2025年3月31日完了予定との記載があるが、実際の完了日は未確認。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401248.html"
+            ],
+            "eventCode": "renovation",
+            "date": "2021",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "文化ホール813席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401248.html"
+            ],
+            "spaceName": "文化ホール",
+            "value": 813,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "親子室12席。舞台間口16.5m、奥行13.5m、高さ8.5m。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401248.html"
+            ]
+          },
+          {
+            "text": "リニューアル工事の実際の完了日は未確認。予定日を完了実績として扱わない。",
+            "verification": "unverified",
+            "sources": []
+          }
+        ],
+        "sourceNote": "施設の基本情報・文化ホール席数を確認。リニューアル工事の実完了日は未確認。"
       }
     },
     {
@@ -50888,16 +51573,50 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：国土交通省公式で1981年10月の初期開園範囲に大芝生広場が含まれると確認。別の芝生広場と区別。開園日未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "park",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市東区大字西戸崎18-25",
+          "label": "公園所在地（広場単独住所ではない）",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://uminaka-park.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "海の中道海浜公園の初期開園：1981年10月。大芝生広場単独の供用開始日ではない。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.mlit.go.jp/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-10",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大芝生広場は約24ha。公園全体の開園日と広場単独の供用開始日を区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://uminaka-park.jp/"
+            ]
+          },
+          {
+            "text": "広場の公式一律収容人数は未確認。",
+            "verification": "unverified",
+            "sources": []
+          }
+        ],
+        "sourceNote": "公園所在地と広場規模を記録。公園全体の開園年月を広場単独の開設日として扱わない。"
       }
     },
     {
@@ -50915,16 +51634,45 @@
       "verification": "provisional-location",
       "note": "学内の具体会場は未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式沿革と大学紹介資料を確認。学内の具体的な公演会場に結び付く原典は未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "university",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県北九州市八幡西区自由ケ丘1-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kwuc.ac.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "九州女子大学設立。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kwuc.ac.jp/"
+            ],
+            "eventCode": "establishment",
+            "date": "1962",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "学内施設に錬成館等があるが、既存公演記録の具体的な使用会場は未特定。大学全体の定員は設定しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kwuc.ac.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "大学全体の登録。個別公演会場・施設定員は同定できるまで追加しない。"
       }
     },
     {
@@ -50943,16 +51691,62 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：北九州市の旧小倉市民会館。利用団体の回顧では1959年10月開館、小倉城の歴史資料では2003年閉館。NHK交響楽団の1964年公演資料に開催地・会場名を確認。北九州芸術劇場とは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "北九州市小倉北区城内周辺",
+          "label": "所在地概略・番地未確認",
+          "verification": "unverified",
+          "sources": [
+            "https://www.kokura-castle.jp/"
+          ],
+          "note": "正式住所として確定できないため概略表記。"
+        },
+        "timeline": [
+          {
+            "text": "1959年10月開館とする資料と1960年建設とする資料があり、開館年・日付は確定しない。",
+            "type": "opening",
+            "verification": "unverified",
+            "sources": [
+              "https://www.kokura-castle.jp/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1959",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2003年閉館。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kokura-castle.jp/"
+            ],
+            "eventCode": "closure",
+            "date": "2003",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "1,492席とする二次資料があるが、一次資料による裏付け未確認のため確定定員には登録しない。",
+            "verification": "unverified",
+            "sources": []
+          },
+          {
+            "text": "跡地の整備状況と旧市民会館の施設同一性を区別。",
+            "verification": "secondary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "閉館施設。開館時期・正式番地・席数に未確認事項があり、確定値を置かない。"
       }
     },
     {
@@ -50971,16 +51765,74 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1939年開業、2022年8月の火災で旧館焼失。2023年12月再建・営業再開。再建関係者資料で確認。対象3件は新館。再開日の表記差は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県北九州市小倉北区魚町4丁目2-9",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.ushio.co.jp/jp/news/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1939年開業。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ushio.co.jp/jp/news/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1939",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2022年8月、旧館焼失。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ushio.co.jp/jp/news/"
+            ],
+            "eventCode": "damage",
+            "date": "2022-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2023年12月、再建後の営業再開。12月14日・19日・20日の各日付は事前営業・式典・一般再開等の意味を特定できず、月単位で記録。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.ushio.co.jp/jp/news/"
+            ],
+            "eventCode": "reopening",
+            "date": "2023-12",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "座席数127席と134席の資料相違があり、確定値を選ばない。",
+            "verification": "unverified",
+            "sources": []
+          },
+          {
+            "text": "旧館と再建後建物を沿革で区別。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "現行営業を確認。再開日の細かな意味および現行座席数の資料差は未解決。"
       }
     },
     {
@@ -51000,16 +51852,96 @@
       "verification": "confirmed",
       "note": "市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営会社公式で旧歌劇ザレビューシアターを2024年4月1日譲受・そらとうみ運営開始。Chage公式FC・主催者の2025年公演告知は照葉シアターそらとうみ、施設公式で福岡市東区香椎照葉6-6-6を確認。旧劇場の初開場日は別途確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市東区香椎照葉6-6-6 アイランドアイ内",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.theater-soratoumi.com/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "旧「歌劇ザ・レビューシアター」開設。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.the358.com/recruit/history/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2020",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧「歌劇ザ・レビューシアター」常時公演終了。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.the358.com/recruit/history/"
+            ],
+            "eventCode": "closure",
+            "date": "2024-03-10",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2024年4月1日、運営会社が旧劇場を譲受・運営開始との記録。施設同一性・改修範囲は未確定。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.the358.com/recruit/history/"
+            ],
+            "eventCode": "ownership_change",
+            "date": "2024-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "現「シアターそらとうみ」公演開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.theater-soratoumi.com/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2025-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "現「シアターそらとうみ」最大386席。旧劇場時代へ遡及適用しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.theater-soratoumi.com/"
+            ],
+            "spaceName": "シアターそらとうみ",
+            "value": 386,
+            "unit": "seats",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "旧劇場と現劇場の建物・設備の継承関係、改修範囲、名称移行の同一性は未解決。既存name・aliasesは変更しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.theater-soratoumi.com/"
+            ]
+          }
+        ],
+        "sourceNote": "旧劇場・現劇場の時系列を記録。施設同一性の判断は保留し、現劇場の定員を旧公演へ遡及しない。"
       }
     },
     {
@@ -51028,16 +51960,70 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：学校法人公式年表で2007年3月完成、学外連携施設と確認。供用開始日・使用室は未確認。完成日と供用開始日は区別し暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：大学公式施設案内に2007年4月東キャンパスでオープンと明記。従前の2007年3月完成と区別。登録名の施設単位で確認、使用室は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市早良区西新6丁目2-92 西南学院大学東キャンパス内",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.seinan-gu.ac.jp/introduction/facility/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2007年3月完成。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.seinan-gakuin.jp/aboutus/table.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2007-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2007年4月供用開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.seinan-gakuin.jp/aboutus/history.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2007-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール205席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.seinan-gu.ac.jp/introduction/facility/"
+            ],
+            "spaceName": "ホール",
+            "value": 205,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール面積179.69㎡。会議室等の定員はホール定員と混同しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.seinan-gu.ac.jp/introduction/facility/"
+            ]
+          }
+        ],
+        "sourceNote": "大学公式沿革・施設案内で完成、供用開始、ホール席数を確認。"
       }
     },
     {
@@ -51054,16 +52040,68 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1986年7月1日開館。使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県大牟田市不知火町2丁目10-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0401230.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1986年7月1日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401230.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1986-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,512席。公式現行案内値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401230.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1512,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "小ホール512席。公式現行案内値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401230.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 512,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公文協掲載値は大ホール1,518席、小ホール520席。公式現行案内値との差の理由は未確認。改修前後の差とは断定しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0401230.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設全体登録。運営者現行値を記録し、公文協掲載値との差は理由未確認として明示。"
       }
     },
     {
@@ -51082,16 +52120,81 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市の有無の表記差と暫定分類。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補は田川文化センター・田川青少年文化ホール。公文協は1974年11月30日開館と記載。登録表記と当時のホール区分の確認が未了のため保留。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県田川市平松町3-36",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0402001.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "田川文化センター開館。隣接する田川青少年文化ホールの竣工日とは別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0402001.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1974-11-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "隣接する田川青少年文化ホール竣工。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.joho.tagawa.fukuoka.jp/dynamic/info/pub/detail.aspx?c_id=13&id=53"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1979-03-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "田川文化センター大ホール1,199席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0402001.html"
+            ],
+            "spaceName": "田川文化センター・大ホール",
+            "value": 1199,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          },
+          {
+            "text": "田川青少年文化ホール小ホール354席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0402001.html"
+            ],
+            "spaceName": "田川青少年文化ホール・小ホール",
+            "value": 354,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "田川文化センターと田川青少年文化ホールは隣接する別施設。公演で使われた施設・ホールは個別記録で確認する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.joho.tagawa.fukuoka.jp/dynamic/info/pub/detail.aspx?c_id=13&id=53"
+            ]
+          }
+        ],
+        "sourceNote": "隣接する2施設の沿革・定員を分けて記録。公演会場の特定は未了。"
       }
     },
     {
@@ -51113,16 +52216,57 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営会社の沿革で電気ビル共創館2012年2月竣工、施工会社資料で4階みらいホールを確認。旧電気ホールとは別。ホールの営業開始日は未取得。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式ファンクラブの2018年9月4日告知と2026年10月12日公式告知に同施設。2018年告知の取消線の意味を本更新で判断せず、イベント状態は維持。ホール供用開始日未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2018年9月4日・2026年10月12日Chage公式告知と施工会社のホール資料・運営会社の2012年竣工資料が整合。取消・実施の状態は変更しない。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区渡辺通2-1-82 電気ビル共創館4階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://denki-b.co.jp/company/history.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "電気ビル共創館竣工。みらいホール単独の営業開始日ではない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://denki-b.co.jp/company/history.html"
+            ],
+            "eventCode": "construction_completed",
+            "date": "2012-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "最大504席。配置により464席・484席等の構成がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sanken-eng.co.jp/results/banquet-hall/result_11/"
+            ],
+            "spaceName": "みらいホール",
+            "value": 504,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール面積480㎡、ホワイエ380㎡。旧電気ビル別館の電気ホールとは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sanken-eng.co.jp/results/banquet-hall/result_11/"
+            ]
+          }
+        ],
+        "sourceNote": "建物竣工とホール営業開始を区別。旧電気ホールとは別施設。"
       }
     },
     {
@@ -51141,16 +52285,70 @@
       "verification": "confirmed",
       "note": "命名権による名称変更。同一球場。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "stadium",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区地行浜2丁目2-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.softbankhawks.co.jp/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "福岡ドーム開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.softbankhawks.co.jp/news/detail/9418.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-04-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "施設名称変遷・命名権名称は公式発表に基づき管理。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.softbankhawks.co.jp/news/detail/202400533067.html"
+            ],
+            "eventCode": "renaming",
+            "date": "2024",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "2026年11月1日以降の球場公式掲載収容人数40,029人。コンサート時のステージ構成別収容人数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.softbankhawks.co.jp/news/detail/202400533067.html"
+            ],
+            "spaceName": "球場全体・公式掲載値",
+            "value": 40029,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "球場の公称収容人数とコンサートごとの実収容人数・動員可能数は区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.softbankhawks.co.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "現行球場の公式掲載値を時点付きで記録。過去ライブの定員に遡及適用しない。"
       }
     },
     {
@@ -51169,16 +52367,62 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1981年5月開館。福岡市博多区。施設名の表記差として扱う。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区築港本町2-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.f-sunpalace.com/info/company/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "福岡サンパレス ホテル＆ホール開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.f-sunpalace.com/info/company/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-05",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール2,316席。運営者公式案内値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.f-sunpalace.com/info/company/"
+            ],
+            "spaceName": "ホール",
+            "value": 2316,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "福岡市資料には2,322席の記載があり、6席差の理由は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://gikai.city.fukuoka.lg.jp/wp-content/uploads/2026/01/R07.12.11.htm"
+            ]
+          },
+          {
+            "text": "ホテルとホールの複合施設。ホテル客室数とホール定員を混同しない。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "複合施設として登録。運営者公式の2,316席を記録し、福岡市資料2,322席との差は未解決。"
       }
     },
     {
@@ -51198,16 +52442,46 @@
       "verification": "provisional-location",
       "note": "学内の具体会場は未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式沿革で1966年4月福岡工業大学に改称。現在の所在地は福岡市東区和白東。学園祭当日の使用施設は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "university",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市東区和白東3-30-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://fit.ac.jp/daigaku/syokai/enkaku"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "福岡工業大学へ名称変更。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://fit.ac.jp/daigaku/syokai/enkaku"
+            ],
+            "eventCode": "renaming",
+            "date": "1966-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "学内にC棟地下ホール、α棟多目的ホール、FITアリーナ内シンフォニーホール、FITホール多目的ホール等があるが、既存公演記録の具体的な使用施設は未特定。大学全体の定員は設定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://fit.ac.jp/daigaku/syokai/enkaku",
+              "https://up-j.shigaku.go.jp/school/category08/00000000674001000.html"
+            ]
+          }
+        ],
+        "sourceNote": "大学全体登録。学内個別施設の定員を大学全体の定員として追加しない。"
       }
     },
     {
@@ -51225,16 +52499,68 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1981年開館。福岡市博多区築港本町。福岡国際会議場・福岡サンパレスとは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "convention_hall",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市博多区築港本町2-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kankyou-seibi.co.jp/public/conventioncenter.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "福岡国際センター開館。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://yokanavi.com/spots/71278?q%5Bareas_id_in%5D%5B%5D=3"
+            ],
+            "eventCode": "public_opening",
+            "date": "1981-10-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "最大収容10,000人。展示・イベント利用時の最大値で、固定席数ではない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kankyou-seibi.co.jp/public/conventioncenter.html"
+            ],
+            "spaceName": "施設全体・最大収容",
+            "value": 10000,
+            "unit": "people",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "3階固定席1,538席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kankyou-seibi.co.jp/public/conventioncenter.html"
+            ],
+            "spaceName": "3階固定席",
+            "value": 1538,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "展示面積：1階3,425㎡、2階1,627㎡。福岡国際会議場・福岡サンパレスとは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kankyou-seibi.co.jp/public/conventioncenter.html"
+            ]
+          }
+        ],
+        "sourceNote": "最大収容人数と3階固定席数を別のcapacity項目として記録。"
       }
     },
     {
@@ -51253,16 +52579,53 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：福岡市緑のまちづくり協会の資料で1942年度開園、管理者案内で所在地確認。公演区画は未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：C&A公式HISTORYに1985年7月27日福岡市西区小戸公園のイベントを明記。公園管理者資料と所在地一致。公園単位で確認、使用区画は不明。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "park",
+        "operatingStatus": "open",
+        "categoryVerification": "secondary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市西区小戸2丁目",
+          "label": "公園所在地・詳細番地未確定",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://www.kankyo-k.co.jp/odopark/access.htm"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "小戸公園開園。年度表記。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.midorimachi.jp/park/detail.php?code=702001"
+            ],
+            "eventCode": "public_opening",
+            "date": "1942",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "公園面積は191,363㎡と173,000㎡の資料差がある。算定範囲・時点は未解決。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.midorimachi.jp/park/detail.php?code=702001",
+              "https://www.kankyo-k.co.jp/odopark/access.htm"
+            ]
+          },
+          {
+            "text": "CHAGE and ASKA公式HISTORYで1985年7月27日のイベントを公園単位で確認。園内使用区画は未特定。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.chage-aska.net/history/"
+            ]
+          }
+        ],
+        "sourceNote": "公園単位のイベント記録を確認。園内区画・面積の資料差は未解決。"
       }
     },
     {
@@ -51281,16 +52644,69 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1963年開館、2025年3月23日閉館。福岡市中央区天神。後継の福岡市民ホールとは別。ホール未指定は施設単位。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区天神5丁目1-23",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.fukuoka.lg.jp/shisei/profile/04.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "福岡市民会館開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuoka.lg.jp/shisei/profile/04.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1963-10-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧福岡市民会館閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fhs.co.jp/civichall/"
+            ],
+            "eventCode": "closure",
+            "date": "2025-03-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "条例廃止施行。閉館日とは別イベント。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000148.html?id=j15_k1"
+            ],
+            "eventCode": "ordinance_repeal",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "後継の福岡市民ホールとは別施設。施設全体登録のため大ホール定員は転記しない。",
+            "verification": "primary_confirmed",
+            "sources": []
+          }
+        ],
+        "sourceNote": "旧施設の施設全体登録。2025年3月23日閉館と4月1日条例廃止施行を区別。"
       }
     },
     {
@@ -51308,16 +52724,70 @@
       "verification": "confirmed",
       "note": "【従前の備考】ホール指定なしとは区別。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1963年10月開館（当時報道）。2025年3月23日閉館（運営者告知）。後継の福岡市民ホールとは別施設。開館日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "福岡県福岡市中央区天神5丁目1-23",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.fhs.co.jp/civichall/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "施設開館日（大ホール単独の供用開始日は未確認）。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuoka.lg.jp/shisei/profile/04.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1963-10-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "旧福岡市民会館大ホール閉館。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.fhs.co.jp/civichall/"
+            ],
+            "eventCode": "closure",
+            "date": "2025-03-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "1,770席。市資料の値。1,166席とする別記載との差は未解決。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.fukuoka.lg.jp/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1770,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1,166席とする別資料がある。対象時点・席種・集計区分の違いは未確認。ID 036の施設全体登録および後継の福岡市民ホールとは区別。",
+            "verification": "unverified",
+            "sources": [
+              "https://tenjin.keizai.biz/headline/8002/"
+            ]
+          }
+        ],
+        "sourceNote": "旧施設の大ホール個別登録。1,770席を二次資料確認値として記録し、1,166席との差は保留。"
       }
     },
     {
