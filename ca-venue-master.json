@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "coverage": [
     "北海道",
     "青森県",
@@ -46771,16 +46771,83 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2011年8月29日に開業前の地元放送局取材、2011年9月5日開業との施設資料あり。運営者による正確な開閉業日は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：2015年10月12日Chage公式スタッフの開催後報告、2025年11月9日の会場運営者の公演案内を確認。施設の開業原典および中間の登録公演の直接照合は未了。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：2015年10月12日・2025年11月9日の既存資料に加え、2016年6月14日Chage公式FC告知と全公演終了の公式スタッフ報告で中間公演を照合。開業日の確定は別課題。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市南区宇品海岸3丁目12-69",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://bluelive.jp/rental"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "2011年9月：開業。運営母体の告知として調査報告で確認。日単位は未確定。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://archive.hfm.jp/blog/live_tribe/2011/08/blue_live_2/"
+            ],
+            "eventCode": "public_opening",
+            "date": "2011-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "立見：約1,000人（現行公式レンタル案内）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bluelive.jp/rental"
+            ],
+            "spaceName": "ホール（立見）",
+            "value": 1000,
+            "unit": "persons",
+            "capacityType": "standing_capacity"
+          },
+          {
+            "text": "イス形式：376人（現行公式レンタル案内）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bluelive.jp/rental"
+            ],
+            "spaceName": "ホール（イス形式）",
+            "value": 376,
+            "unit": "persons",
+            "capacityType": "layout_capacity"
+          },
+          {
+            "text": "テーブル形式：100人（現行公式レンタル案内）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://bluelive.jp/rental"
+            ],
+            "spaceName": "ホール（テーブル形式）",
+            "value": 100,
+            "unit": "persons",
+            "capacityType": "layout_capacity"
+          },
+          {
+            "text": "2011年8月の取材記事に立見830人との記載。現行公式の約1,000人とは時点・条件が異なる可能性があり、資料差として保持。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://archive.hfm.jp/blog/live_tribe/2011/08/blue_live_2/"
+            ],
+            "spaceName": "ホール（2011年取材記事記載）",
+            "value": 830,
+            "unit": "persons",
+            "capacityType": "historical_reported_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第1グループ。2011年9月開業は月精度。現行形式別人数と2011年取材記事の830人は条件不明のため統合しない。"
       }
     },
     {
@@ -46800,16 +46867,50 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2001年12月1日開業。広島PARCO本館のライブハウス。日本語・英語・カナ表記を同一施設として維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "live_house",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区本通10-1 広島PARCO本館10階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://hiroshima.parco.jp/shop/detail/?cd=001048"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "2001年12月1日：広島CLUB QUATTRO開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hiroshima.parco.jp/shop/detail/?cd=001048"
+            ],
+            "eventCode": "public_opening",
+            "date": "2001-12-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "最大収容人数800人。固定席数ではなく最大収容人数として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.club-quattro.com/pdf/clubquattro/store/storage/cname_20250821113318.pdf"
+            ],
+            "spaceName": "ライブハウス",
+            "value": 800,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第1グループ。最大800人は固定席数・公演別販売数を意味しない。"
       }
     },
     {
@@ -46830,16 +46931,77 @@
       "verification": "provisional-location",
       "note": "【従前の備考】地名の有無のみ。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：広島観光コンベンションビューローと観光公式で基町クレド・パセーラ11階の施設を確認。ホール開館時期は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：C&A公式HISTORYに2010年12月18日広島NTTクレドホール。4月10日登録分の直接照合・施設開館時期は未確定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区基町6-78 基町クレド・パセーラ11階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hiroshimacvb.jp/venues-accomodation/36.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1994年：観光コンベンション資料に施設の誕生年として記載。ホール自体の開館日とは断定しない。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hiroshimacvb.jp/venues-accomodation/36.html"
+            ],
+            "eventCode": "facility_opening_reference",
+            "date": "1994",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "シアター形式708人（広島観光コンベンションビューロー掲載値）。現行案内の約800人と定義・時点差が未解決。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hiroshimacvb.jp/venues-accomodation/36.html"
+            ],
+            "spaceName": "ホール（シアター形式・掲載値）",
+            "value": 708,
+            "unit": "persons",
+            "capacityType": "theater"
+          },
+          {
+            "text": "スクール形式384人（広島観光コンベンションビューロー掲載値）。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hiroshimacvb.jp/venues-accomodation/36.html"
+            ],
+            "spaceName": "ホール（スクール形式・掲載値）",
+            "value": 384,
+            "unit": "persons",
+            "capacityType": "classroom"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール面積：観光コンベンション資料900㎡、現行案内882㎡。ホワイエ面積：同資料1,000㎡、現行案内1,116㎡。対象時点・測定範囲が未解決。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.hiroshimacvb.jp/venues-accomodation/36.html",
+              "https://www.hiroshimacvb.jp/download/brochures/0a891bbd991858df6f94dea464828c166b752147.pdf"
+            ]
+          },
+          {
+            "text": "現行パセーラ案内では客席形式最大約800人・スタンディング最大約1,000人と調査報告に記録されているが、該当ページの正確なURLが調査書に残されていないため、容量欄への採用は見送る。",
+            "verification": "recorded_pending_recheck",
+            "sources": [
+              "https://www.hiroshimacvb.jp/venues-accomodation/36.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第1グループ。開館日未確認。収容人数・面積の資料差は統合しない。現行案内URLが調査書に未記録の数値は未検証扱い。"
       }
     },
     {
@@ -46857,16 +47019,77 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1997年4月25日開館。2019年4月からウッドワンさくらぴあの愛称（市広報）。大ホール区分。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県廿日市市下平良1丁目11-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0341131.html",
+            "https://www.hatsukaichi-csa.net/sakurapia/facility-introduction/facilities-main/"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1997年4月25日：はつかいち文化ホールさくらぴあ開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0341131.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1997-04-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2019年4月：ネーミングライツ愛称「ウッドワンさくらぴあ」の使用開始。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.hatsukaichi.hiroshima.jp/site/kohohatsukaichi/39286.html"
+            ],
+            "eventCode": "naming_rights_start",
+            "date": "2019-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2024年4月1日～2029年3月31日：ネーミングライツ契約期間（更新）。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.city.hatsukaichi.hiroshima.jp/site/kohohatsukaichi/39286.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2024-04-01",
+            "datePrecision": "day",
+            "endDate": "2029-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール標準客席1,095席（1階747席、2階348席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hatsukaichi-csa.net/sakurapia/facility-introduction/facilities-main/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1095,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第1グループ。竣工日・可変客席数は原典照合不足のため未登録。"
       }
     },
     {
@@ -46884,16 +47107,48 @@
       "verification": "confirmed",
       "note": "【従前の備考】大ホール明記の記録と区別。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年11月2日開館。ふくやま芸術文化ホール（リーデンローズ）。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県福山市松浜町二丁目1番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html",
+            "https://www.zenkoubun.jp/search/hall_0341128.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1994年11月2日：ふくやま芸術文化ホール（愛称：リーデンローズ）開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html",
+              "https://www.zenkoubun.jp/search/hall_0341128.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "施設全体レコード。大ホール・小ホール等を備える。大ホール2,003席・小ホール312席は個別ホールの数値であり、施設全体のcapacityとして合算・転記しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第2グループ。施設全体レコード。個別ホールの定員は本レコードのcapacityに転記しない。"
       }
     },
     {
@@ -46911,16 +47166,61 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年11月2日開館。ふくやま芸術文化ホール（リーデンローズ）。大ホールは小ホールと別。2027年の記録は開催予定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県福山市松浜町二丁目1番10号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html",
+            "https://www.zenkoubun.jp/search/hall_0341128.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1994年11月2日：ふくやま芸術文化ホール（リーデンローズ）開館。大ホールも同日に供用開始したものとして施設資料に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html",
+              "https://www.zenkoubun.jp/search/hall_0341128.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール通常客席2,003席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html",
+              "https://www.zenkoubun.jp/search/hall_0341128.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 2003,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "オーケストラピット使用時は通常客席から172席減少する。通常客席数2,003席とは別条件であり、追加加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/288974.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第2グループ。025の施設全体レコードと分離。オーケストラピット使用時は172席減。"
       }
     },
     {
@@ -46939,7 +47239,7 @@
       "verification": "provisional-location",
       "note": "登録年1990〜1991と施設公式の1993年メルパルク改称が不一致。郵便貯金ホールとの統合を保留。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：現上野学園ホール公式沿革の1993年メルパルクホール新装開業に対し、DREAMS COME TRUE公式年譜には1990年4月7日に同名称が登場。後年の名称による記載の可能性もあるため年代差を維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：南こうせつ公式の過去活動一覧にも1990年代のメルパルクホール広島表記がある。後年の呼称による記述の可能性を排除できず、1993年新装開業と登録公演時の呼称の差は未解決。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -46948,7 +47248,7 @@
         "timeline": [],
         "capacity": [],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第2グループ。登録対象と現・上野学園ホールの同一性、および1990年公演時の名称が未解決。施設沿革・住所・現況は本レコードへ転記せず、既存provisional-locationを維持。"
       }
     },
     {
@@ -46965,16 +47265,46 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1994年4月25日開業（運営者公式）。宴会場は未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "hotel",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区基町6番78号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rihga.co.jp/hiroshima/company"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1994年4月25日：リーガロイヤルホテル広島開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hiroshima/company"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-04-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "前身ホテルの沿革として、新広島ホテル（1955年）、広島グランドホテル（1962年）がある。現ホテル本体の開業日とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hiroshima/company"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第2グループ。ホテル全体レコード。ロイヤルホールの形式別定員は029側に分離。"
       }
     },
     {
@@ -46992,16 +47322,83 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：ホテルは1994年4月25日開業。4階ロイヤルホールを運営者案内で確認。宴会場独自の開設日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区基町6-78",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.rihga.co.jp/hiroshima/company",
+            "https://www.hiroshimacvb.jp/venues-accomodation/40.html"
+          ],
+          "note": ""
+        },
         "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "capacity": [
+          {
+            "text": "ロイヤルホール：ビュッフェ形式2,000名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hubfs/rihga.co.jp-Party/pdf/hiroshima/venue-202209.pdf",
+              "https://www.rihga.co.jp/hiroshima/party/venue/93"
+            ],
+            "spaceName": "ロイヤルホール（ビュッフェ）",
+            "value": 2000,
+            "unit": "persons",
+            "capacityType": "standing_buffet"
+          },
+          {
+            "text": "ロイヤルホール：シアター形式1,800名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hubfs/rihga.co.jp-Party/pdf/hiroshima/venue-202209.pdf",
+              "https://www.rihga.co.jp/hiroshima/party/venue/93"
+            ],
+            "spaceName": "ロイヤルホール（シアター）",
+            "value": 1800,
+            "unit": "persons",
+            "capacityType": "theater"
+          },
+          {
+            "text": "ロイヤルホール：スクール形式1,100名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hubfs/rihga.co.jp-Party/pdf/hiroshima/venue-202209.pdf",
+              "https://www.rihga.co.jp/hiroshima/party/venue/93"
+            ],
+            "spaceName": "ロイヤルホール（スクール）",
+            "value": 1100,
+            "unit": "persons",
+            "capacityType": "classroom"
+          },
+          {
+            "text": "ロイヤルホール：ディナー形式820名。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hubfs/rihga.co.jp-Party/pdf/hiroshima/venue-202209.pdf",
+              "https://www.rihga.co.jp/hiroshima/party/venue/93"
+            ],
+            "spaceName": "ロイヤルホール（ディナー）",
+            "value": 820,
+            "unit": "persons",
+            "capacityType": "seated_banquet"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "4階、面積1,380㎡、3分割可能。ホテル全体の開業日をロイヤルホール独自の開設日として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rihga.co.jp/hiroshima/party/venue/93",
+              "https://www.rihga.co.jp/hubfs/rihga.co.jp-Party/pdf/hiroshima/venue-202209.pdf"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第3グループ。ホテル全体（028）と個別ホールを区別。宴会利用形式別定員であり、コンサート定員・動員数ではない。"
       }
     },
     {
@@ -47019,16 +47416,47 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者公式の施設を確認。公演当時の特設会場と供用開始時期の詳細は未確定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：公演データベースに2001年8月26日広島観音マリーナ特設会場と記載。施設区画と設営期間の主催者資料は未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
-        "operatingStatus": "unknown",
+        "operatingStatus": "active",
         "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市西区観音新町4丁目14番6号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kanon-marina.co.jp/"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "供用開始時期：広島県資料は1996年（平成8年）供用開始、運営者公式紹介は1997年（平成9年）オープンと記載。資料相違のため一方に統合しない。",
+            "type": "opening",
+            "verification": "conflict",
+            "sources": [
+              "https://www.pref.hiroshima.lg.jp/uploaded/life/845009_7993842_misc.pdf",
+              "https://www.kanon-marina.co.jp/facility/"
+            ],
+            "eventCode": "opening_date_discrepancy",
+            "date": "1996",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現行施設はマリーナ・レジャー施設。2001年8月26日の「特設会場」表記については会場内の具体的区画・設営範囲を確認できていない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kanon-marina.co.jp/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第3グループ。1996年供用開始と1997年オープンは資料相違。公演時特設会場の同定未了。既存provisional-location維持。"
       }
     },
     {
@@ -47046,16 +47474,60 @@
       "verification": "confirmed",
       "note": "【従前の備考】大ホール明記と区別。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1991年1月26日開館。現在の呼称はJMSアステールプラザ（市の命名権一覧）。初回愛称開始日は未確認。使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区加古町4番17号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001622/1002461.html",
+            "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1991年1月：アステールプラザ開館。市資料で月精度を確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月～2030年3月：現行愛称「JMSアステールプラザ」のネーミングライツ契約期間。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/shisei/zaisei/1027452/1027454/1019026.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": "2030-03",
+            "endDatePrecision": "month"
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "文化創造センター、中区民文化センター、国際青年会館、中区図書館からなる複合施設。大ホール1,204席・中ホール547席は個別ホールの数値であり施設全体のcapacityではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001622/1002461.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第3グループ。施設全体レコード。既存note記載の1991-01-26は日単位の市公式裏付け未確認のため、月精度に留める。"
       }
     },
     {
@@ -47073,16 +47545,65 @@
       "verification": "confirmed",
       "note": "【従前の備考】（大）は大ホールの略記と推定。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1991年1月26日開館。現在の呼称はJMSアステールプラザ（市の命名権一覧）。初回愛称開始日は未確認。文化創造センターの大ホール。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区加古町4番17号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001622/1002461.html",
+            "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1991年1月：アステールプラザ開館。大ホール個別の開館日ではなく施設開館時期。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1991-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月～2030年3月：現行愛称「JMSアステールプラザ」のネーミングライツ契約期間。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/shisei/zaisei/1027452/1027454/1019026.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2025-04",
+            "datePrecision": "month",
+            "endDate": "2030-03",
+            "endDatePrecision": "month"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール固定客席1,204席。1,200席＋車いす席4席との表記は総数の内訳として扱い、重複加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001622/1002461.html",
+              "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/023/109/227011.pdf"
+            ],
+            "spaceName": "大ホール",
+            "value": 1204,
+            "unit": "seats",
+            "capacityType": "total_seats_including_auxiliary"
+          }
+        ],
         "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第3グループ。施設全体033と区別。1991年1月は施設開館時期であり、個別ホール独自の開館日とは断定しない。"
       }
     },
     {
@@ -47100,16 +47621,70 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1994年開館の広島県立総合体育館の大アリーナ。広島市。旧体育館・小アリーナとは区別。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区基町",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1994年2月：広島県立総合体育館の開館時期。日単位は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+            ],
+            "eventCode": "public_opening",
+            "date": "1994-02",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大アリーナ固定席約4,400席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://h-jigyoudan.or.jp/sports-center/center-facility/"
+            ],
+            "spaceName": "大アリーナ（固定席）",
+            "value": 4400,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大アリーナ最大収容人数約10,000人。固定席数とは別指標。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://h-jigyoudan.or.jp/sports-center/center-facility/",
+              "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/043/623/gg.pdf"
+            ],
+            "spaceName": "大アリーナ（最大収容）",
+            "value": 10000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大アリーナ床面積約3,500㎡（約48m×80m）。広島県立総合体育館全体には小アリーナ・武道場・弓道場・屋内プール等もあり、ID036は大アリーナとして扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://h-jigyoudan.or.jp/sports-center/center-facility/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第4グループ。固定席約4,400と最大約10,000人を区別。住所は市資料で確認できた基町までとし番地は補完しない。"
       }
     },
     {
@@ -47129,16 +47704,94 @@
       "verification": "provisional-location",
       "note": "施設資料照合（2026-11-28）：1985年9月21日開館。広島市西区。広島サンプラザにはホール以外の施設もあるため、登録名「広島サンプラザ」がホールを指すことの個別原典は未確認。既存集計と暫定区分を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市西区商工センター3丁目1-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.hiroshima-sunplaza.or.jp/hall/",
+            "https://www.zenkoubun.jp/search/hall_0342258.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1985年9月21日：広島サンプラザ開館年月日（全国公立文化施設協会掲載）。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0342258.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-09-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "固定席3,040席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hiroshima-sunplaza.or.jp/hall/"
+            ],
+            "spaceName": "ホール（固定席）",
+            "value": 3040,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "可動席3,000席。施設保有席数であり、公演時に全席使用するとは限らない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hiroshima-sunplaza.or.jp/hall/"
+            ],
+            "spaceName": "ホール（可動席）",
+            "value": 3000,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "身障者席12席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hiroshima-sunplaza.or.jp/hall/"
+            ],
+            "spaceName": "ホール（身障者席）",
+            "value": 12,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "固定席・可動席・身障者席の合計6,052席。公文協掲載の座席数と内訳が整合する。市の約10,000人は別の収容人員概数。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0342258.html",
+              "https://www.hiroshima-sunplaza.or.jp/hall/",
+              "https://www.city.hiroshima.lg.jp/facility/kinrou/1031726.html"
+            ],
+            "spaceName": "ホール（座席数合計・内訳合算）",
+            "value": 6052,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "ホール床面積約2,448㎡。市資料の収容人員約10,000人は座席数合計6,052席とは異なる指標。ホール棟・本館棟・サブホールを区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hiroshima.lg.jp/facility/kinrou/1031726.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第4グループ。既存verification provisional-locationを維持。固定席・可動席・身障者席の内訳合計と約10,000人の収容人員を混同しない。"
       }
     },
     {
@@ -47158,16 +47811,60 @@
       "verification": "confirmed",
       "note": "旧広島厚生年金会館、広島市文化交流会館ホール、HBGホールの名称変遷。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島県広島市中区加古町3-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0341925.html",
+            "https://h-bkk.jp/hall/summary/"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1985年10月12日：広島市文化交流会館（現・広島文化学園HBGホール）の開館年月日。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0341925.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-10-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "客席総数2,001席。1階1,144席、2階857席。オーケストラピット内52席は2,001席の内数。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://h-bkk.jp/hall/summary/",
+              "https://www.zenkoubun.jp/search/hall_0341925.html"
+            ],
+            "spaceName": "ホール",
+            "value": 2001,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "建築年は1985年（設計者実績資料）。建築年と開館年月日を別の情報として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.tangeweb.com/works/works_no-74/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第4グループ。名称変遷の各改称日・改修履歴の詳細は未確認。"
       }
     },
     {
@@ -47186,7 +47883,7 @@
       "verification": "provisional-location",
       "note": "【従前の備考】広島市の旧短大校地と暫定分類。公演校地は未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式沿革に設置と1999年の広島文化短期大学への改称を確認。公演当時の校地・会場は未特定。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：国立公文書館所蔵の1977年7月から1980年12月の文部省関係資料の書誌を確認。書誌だけでは学内公演の校地・会場を確認できず暫定維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -47194,8 +47891,16 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "学校公式沿革では1964年1月設置認可、1999年・2009年の名称変更、1976年の音楽学科設置を確認。ただし、C&A関連公演に使用された具体的建物・校地・講堂の同定根拠ではない。施設レコードとしての登録妥当性も再検討対象。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.hbg.ac.jp/info/foundation.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第4グループ。学校沿革の一部確認にとどまる。住所・施設category・operatingStatus・客席情報は未設定。既存provisional-locationを維持。"
       }
     },
     {
@@ -47213,16 +47918,74 @@
       "verification": "confirmed",
       "note": "旧会館のホール機能を存続・改装した施設。メルパルク表記の年代不一致記録とは区別。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "広島市中区白島北町19-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0341926.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1972年10月23日：郵便貯金会館として開館。現・上野学園ホールの前身施設の沿革。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rcchall.jp/hall/facilities/history.html",
+              "https://www.zenkoubun.jp/search/hall_0341926.html"
+            ],
+            "eventCode": "predecessor_opening",
+            "date": "1972-10-23",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1993年：メルパルクホールとして新装オープン。公文協には1993年4月19日改装との別表記があり、同一日付とは断定しない。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rcchall.jp/hall/facilities/history.html",
+              "https://www.zenkoubun.jp/search/hall_0341926.html"
+            ],
+            "eventCode": "rebranded_opening",
+            "date": "1993",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール客席1,861席。施設公式・公文協で一致。1階1,230席、2階500席のほか、車いすを含む立見席127名と案内される。立見人数を通常の固定座席に加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rcchall.jp/hall/facilities/hall.html",
+              "https://www.zenkoubun.jp/search/hall_0341926.html"
+            ],
+            "spaceName": "ホール",
+            "value": 1861,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "2007年3月31日は郵便貯金ホール廃止の方針発表日であり、実際の閉館日ではない。その後、広島県が取得しホール機能を存続させた。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.rcchall.jp/hall/facilities/history.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第5グループ。2007年の廃止方針発表を実際の閉館として記録しない。1993年4月19日改装と1993年新装オープンは表記を分ける。"
       }
     },
     {
@@ -47240,16 +48003,45 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：福山市の市史年表で1966年開館を確認。二次資料では1994年閉館。閉館年の一次資料は未照合。後継施設とは別集計。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "hall",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
         "operatingStatusVerification": "uninspected",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1966年：福山市公式年表に市民会館開館と記載。日単位は不明。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.fukuyama.hiroshima.jp/site/kinenshi/404847.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "約1,500席規模。永田音響設計の1994年11月15日発行資料による規模情報であり、正確な固定席数・可動席数・公演形式別定員ではない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news9411.html"
+            ]
+          },
+          {
+            "text": "1994年11月2日に後継施設リーデンローズが開館。旧市民会館の閉館日・住所・跡地を示す情報ではない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nagata.co.jp/news/news9411.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。 広島県施設情報調査（2026-12-08）第5グループ。閉館日・旧施設住所・詳細仕様は未確認。後継施設の住所や開館日を旧施設に流用しない。"
       }
     },
     {
