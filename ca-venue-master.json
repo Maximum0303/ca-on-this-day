@@ -48063,16 +48063,76 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：山口市産業交流拠点施設。2021年4月供用開始、同年7月1日メインホール一般利用開始と市が発表。対象は開催予定で使用区分は原記録から断定しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県山口市小郡令和一丁目1番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://yamaguchi-city.jp/convention/hall/hall15.html",
+            "https://www.city.yamaguchi.lg.jp/site/kaiken/102547.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "2021年4月：山口市産業交流拠点施設の供用開始。施設全体の厳密な初日は未確定。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamaguchi.lg.jp/site/kaiken/102547.html"
+            ],
+            "eventCode": "facility_service_start",
+            "date": "2021-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2021年7月1日：メインホール一般利用開始。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamaguchi.lg.jp/site/kaiken/102547.html",
+              "https://ishinhall.com/"
+            ],
+            "eventCode": "hall_general_use_start",
+            "date": "2021-07-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホール最大2,000人。可変レイアウトによる最大収容規模であり、固定席数ではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamaguchi-city.jp/convention/hall/hall15.html",
+              "https://ishinhall.com/"
+            ],
+            "spaceName": "メインホール（最大収容）",
+            "value": 2000,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体の供用開始（2021年4月）とメインホール一般利用開始（2021年7月1日）は別の出来事。最大2,000人はレイアウトにより変動する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.yamaguchi.lg.jp/site/kaiken/102547.html",
+              "https://yamaguchi-city.jp/convention/hall/hall15.html",
+              "https://ishinhall.com/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第1グループ。施設全体の供用開始日は月精度。最大2,000人は可変レイアウトであり固定席数ではない。"
       }
     },
     {
@@ -48090,16 +48150,62 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1993年11月1日開館。下松市文化会館（スターピアくだまつ）。大ホールを運営者案内で確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県下松市中央町21番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0351152.html",
+            "https://www.starpiaa.or.jp/access/"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1993年11月1日：下松市文化会館（スターピアくだまつ）開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351152.html",
+              "https://www.starpiaa.or.jp/guide/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1993-11-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール総席数1,007席（固定席1,000席＋車椅子席7席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351152.html",
+              "https://www.starpiaa.or.jp/guide/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1007,
+            "unit": "seats",
+            "capacityType": "total_seats_including_auxiliary"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "正式施設名は「下松市文化会館（スターピアくだまつ）」。既存会場名「スターピアくだまつ大ホール」は公演記録上の名称として維持する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351152.html",
+              "https://www.starpiaa.or.jp/guide/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第1グループ。1,007席は固定1,000席と車椅子席7席の合計。"
       }
     },
     {
@@ -48116,16 +48222,130 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1977年5月8日開館。大・中ホールあり、使用ホールは未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県下関市竹崎町四丁目5番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.shimin-kaikan.com/",
+            "https://scpf.jp/top/rental/largehall/",
+            "https://www.zenkoubun.jp/search/hall_0351144.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1977年5月8日：下関市民会館開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimin-kaikan.com/",
+              "https://www.zenkoubun.jp/search/hall_0351144.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1977-05-08",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1997年：大規模改修工事。",
+            "type": "renovation",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.shimin-kaikan.com/"
+            ],
+            "eventCode": "major_renovation",
+            "date": "1997",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1998年4月1日：改修後再開館。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimin-kaikan.com/"
+            ],
+            "eventCode": "renovation_reopening",
+            "date": "1998-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2017年4月1日：耐震補強後再開館。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimin-kaikan.com/"
+            ],
+            "eventCode": "seismic_renovation_reopening",
+            "date": "2017-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール固定席1,399席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://scpf.jp/top/rental/largehall/"
+            ],
+            "spaceName": "大ホール（固定席）",
+            "value": 1399,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール可動席70席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://scpf.jp/top/rental/largehall/"
+            ],
+            "spaceName": "大ホール（可動席）",
+            "value": 70,
+            "unit": "seats",
+            "capacityType": "movable_seats"
+          },
+          {
+            "text": "大ホール合計1,469席（固定1,399席＋可動70席）。公立文化施設関連団体の1,475席とは資料差がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://scpf.jp/top/rental/largehall/"
+            ],
+            "spaceName": "大ホール（合計）",
+            "value": 1469,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "全国公立文化施設協会の掲載値は1,475席。運営者案内の1,469席（固定1,399＋可動70）と差があり、対象時点・算定方法は未解決。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351144.html",
+              "https://scpf.jp/top/rental/largehall/"
+            ]
+          },
+          {
+            "text": "1997年の改修工事年と1998年4月1日の改修後再開館日は別の出来事として記録。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.shimin-kaikan.com/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第1グループ。1,469席と公文協掲載1,475席の差は統合せず保持。"
       }
     },
     {
@@ -48142,16 +48362,73 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1971年8月25日開館。大・小ホールあり、使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県山口市中央二丁目5番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://yamaguchi-civichall.com/facilities/about",
+            "https://www.zenkoubun.jp/search/hall_0351143.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1971年8月25日：山口市民会館開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351143.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1971-08-25",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2005年：大規模リニューアル。",
+            "type": "renovation",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamaguchi-civichall.com/facilities/about"
+            ],
+            "eventCode": "major_renovation",
+            "date": "2005",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール1,500席（固定席1,410席＋可動席90席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://yamaguchi-civichall.com/facilities/about"
+            ],
+            "spaceName": "大ホール",
+            "value": 1500,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "公立文化施設関連団体の1,504席、市の別資料等にある「1,500席」「固定席1,500席」と現行運営者案内の内訳表記には差がある。固定1,410席＋可動90席の現行案内を登録し、他表記は未解決として保持。",
+            "verification": "conflict",
+            "sources": [
+              "https://yamaguchi-civichall.com/facilities/about",
+              "https://www.zenkoubun.jp/search/hall_0351143.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第1グループ。1,500席（固定1,410＋可動90）、1,504席、固定席1,500席の表記差は未解決。"
       }
     },
     {
@@ -48171,7 +48448,7 @@
       "verification": "confirmed",
       "note": "山口市の旧校地。公演場所詳細は未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：国立国会図書館典拠で1975年からの山口女子大学、1996年名称変更を確認。開催時の校地・会場は未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：大学公式同窓会沿革に1942年宮野桜畠の新校舎建築開始、大学公式校章解説に1975年山口女子大学発足と桜畠所在地の説明。既存大学沿革・NDL典拠と1980年11月3日登録公演を照合。山口市の校地単位、使用建物は未特定。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
         "categoryVerification": "uninspected",
@@ -48179,8 +48456,26 @@
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大学公式沿革等では、山口女子大学は1975年に発足し、1996年に山口県立大学へ名称変更したことを確認。これは大学の沿革であり、1980年11月3日の公演に使われた具体的建物の同定を意味しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.yamaguchi-pu.ac.jp/au/about/",
+              "https://www.yamaguchi-pu.ac.jp/au/ua/enkaku/",
+              "https://id.ndl.go.jp/auth/ndlna/00308814"
+            ]
+          },
+          {
+            "text": "1980年11月3日の公演で使用された建物・部屋・ホールおよび収容人数は未特定。桜圃会館は1996年完成のため、1980年公演の会場として扱わない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.yamaguchi-pu.ac.jp/au/ua/enkaku/",
+              "https://www.yamaguchi-pu.ac.jp/au/ua/mark/"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県追加対象ID050調査（2026-12-08）。大学沿革・旧校地の調査を実施したが、公演使用建物は未特定。旧南キャンパスの一部資産返還・跡地整備の詳細は調査報告に記録したが、当該資料の個別URLを再保存できていないため、構造化項目への転記は保留。category・operatingStatus・address・capacityは未設定。"
       }
     },
     {
@@ -48202,16 +48497,70 @@
       "verification": "provisional-location",
       "note": "【従前の備考】旧徳山市の表記を含む。大ホール指定は別集計。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1982年11月2日開館、1997年の地域創造資料に徳山市文化会館表記。旧名称と現名称の連続性が強く支持されるが、登録公演のホール区分未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県周南市徳山5854-41",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://s-bunka.jp/bunka/shisetsu.html",
+            "https://www.zenkoubun.jp/search/hall_0351142.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1982年11月2日：周南市文化会館（旧・徳山市文化会館）開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html",
+              "https://www.zenkoubun.jp/search/hall_0351142.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2003年4月21日：市町村合併に伴う館名変更（公文協掲載日）。",
+            "type": "renaming",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351142.html"
+            ],
+            "eventCode": "renaming",
+            "date": "2003-04-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "建物完成日は1982年10月10日。開館日1982年11月2日とは別の日付。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html"
+            ]
+          },
+          {
+            "text": "施設運営者は2027年2月から大規模改修に伴う休館を告知。周南市長会見資料でも2027・2028年度は使用できない旨を説明。調査時点では再開確定日未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/holeyoyaku.html",
+              "https://www.city.shunan.lg.jp/site/kaiken/146604.html",
+              "https://www.city.shunan.lg.jp/uploaded/life/128212_365475_misc.pdf#page=4"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第2グループ。2027年2月からの休館は公式予定。再開確定日は未確認。2029年5月ごろ・約79億円は報道ベースのため確定情報にしない。"
       }
     },
     {
@@ -48229,16 +48578,91 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1982年11月2日開館。運営者の施設概要で大ホールを確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県周南市徳山5854-41",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://s-bunka.jp/bunka/shisetsu.html",
+            "https://www.zenkoubun.jp/search/hall_0351142.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1982年11月2日：周南市文化会館開館。大ホール個別の独立開館日ではなく施設開館日。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html",
+              "https://www.zenkoubun.jp/search/hall_0351142.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1982-11-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール収容人員1,800人。固定席数とは異なる収容人員。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html"
+            ],
+            "spaceName": "大ホール（収容人員）",
+            "value": 1800,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          },
+          {
+            "text": "大ホール固定席1,647席（1階1,018席＋2階629席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html"
+            ],
+            "spaceName": "大ホール（固定席）",
+            "value": 1647,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール車椅子席4席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html"
+            ],
+            "spaceName": "大ホール（車椅子席）",
+            "value": 4,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "オーケストラピット160席は通常の固定席1,647席とは別構成。固定席・車椅子席・ピット席を単純合算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/shisetsu.html"
+            ]
+          },
+          {
+            "text": "施設の大規模改修に伴い2027年2月から休館予定。再開確定日は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://s-bunka.jp/bunka/holeyoyaku.html",
+              "https://www.city.shunan.lg.jp/site/kaiken/146604.html",
+              "https://www.city.shunan.lg.jp/uploaded/life/128212_365475_misc.pdf#page=4"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第2グループ。収容人員1,800人、固定席1,647席、車椅子席4席、オーケストラピット160席を区別。"
       }
     },
     {
@@ -48256,16 +48680,87 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補施設の正式名称は萩市民館。1968年10月5日開館。登録表記「萩市民会館」と当時の同一性は未確認のため保留。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県萩市大字江向495番地4",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hagi.lg.jp/soshiki/19/1621.html",
+            "https://www.zenkoubun.jp/search/hall_0351145.html"
+          ],
+          "note": "現行公式施設「萩市民館」の所在地。マスター上の「萩市民会館」との同一性は未解決。"
+        },
+        "timeline": [
+          {
+            "text": "1968年10月5日：現行公式施設「萩市民館」の開館日。既存公演記録上の「萩市民会館」との同一性は未解決。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/19/1621.html",
+              "https://www.zenkoubun.jp/search/hall_0351145.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-10-05",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール889席（固定784席＋可動100席＋車椅子席5席）。現行公式施設「萩市民館」の掲載値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/19/1621.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 889,
+            "unit": "seats",
+            "capacityType": "total_seats_including_auxiliary"
+          },
+          {
+            "text": "小ホール定員240人。現行公式施設「萩市民館」の掲載値。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/19/1621.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 240,
+            "unit": "persons",
+            "capacityType": "maximum_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "現行の萩市公式施設表記は「萩市民館」。既存マスター名「萩市民会館」との同一性は、当時資料を含めて未解決のため、verificationはprovisional-locationのまま維持。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/19/1621.html",
+              "https://www.zenkoubun.jp/search/hall_0351145.html"
+            ]
+          },
+          {
+            "text": "現行市公式施設概要は大ホール889席（固定784＋可動100＋車椅子5）。過去資料の884席とは差があり、対象時点・算定内訳は未解決。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/19/1621.html",
+              "https://www.zenkoubun.jp/search/hall_0351145.html"
+            ]
+          },
+          {
+            "text": "大ホールは2026年6月1日から使用中止。小ホール・会議室等は利用継続。施設全体の閉館ではない。応急工事の完了・再開日・改修か建替えかは未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hagi.lg.jp/soshiki/18/h70659.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第3グループ。掲載内容は現行公式施設「萩市民館」に関するもの。既存名「萩市民会館」との同一性は未解決。大ホールのみ2026-06-01から使用中止、施設全体の閉館ではない。"
       }
     },
     {
@@ -48284,16 +48779,81 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1960年10月15日開館。三友サルビアホールの愛称（2022年4月からとの当時報道、市公式で継続確認）。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "山口県防府市緑町一丁目9番1号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0351146.html",
+            "https://hcpf.sakura.ne.jp/facilities.html"
+          ],
+          "note": ""
+        },
+        "timeline": [
+          {
+            "text": "1960年10月15日：防府市公会堂開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0351146.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1960-10-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2025年4月1日～2028年3月31日：愛称「三友サルビアホール」のネーミングライツ契約期間。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hofu.yamaguchi.jp/soshiki/40/koukaidoune-minnguraitu.html"
+            ],
+            "eventCode": "naming_rights_contract",
+            "date": "2025-04-01",
+            "datePrecision": "day",
+            "endDate": "2028-03-31",
+            "endDatePrecision": "day"
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール総席数1,388席（固定席1,381席＋車椅子席7席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hcpf.sakura.ne.jp/facilities.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1388,
+            "unit": "seats",
+            "capacityType": "total_seats_including_auxiliary"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "1960年9月竣工。竣工月と1960年10月15日開館日は別の情報。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hcpf.sakura.ne.jp/facilities.html",
+              "https://www.zenkoubun.jp/search/hall_0351146.html"
+            ]
+          },
+          {
+            "text": "2019年1月～2020年3月に耐震改修工事。工事完了は2020年4月、再開館は2020年10月3日。工事完了と再開館を区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://hcpf.sakura.ne.jp/facilities.html",
+              "https://www.nagata.co.jp/news/news2011.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設情報の初回点検を実施。既存の会場情報・出典・座標は変更していない。 山口県施設情報調査（2026-12-08）第3グループ。現行1,388席を反映。愛称契約期間2025-04-01～2028-03-31。旧資料の定員値は出典・対象時点の再照合待ちとして構造化項目には転記しない。"
       }
     },
     {
