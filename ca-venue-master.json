@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "coverage": [
     "北海道",
     "青森県",
@@ -54194,16 +54194,90 @@
       "verification": "confirmed",
       "note": "地名の有無の表記差。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：熊本社交組合ガイドに八代のキャバレー白馬、報道に1958年開業と記載。正規販売元に2027年1月30日公演予定がある。運営者の開業原典・営業休止期間は未確定。予定記録の状態は変更しない。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式アーカイブで2025年12月6日、公式告知・主催者で2027年1月30日同会場。正規販売元に八代の表記。将来公演の状態は変更せず、営業休止期間・開業原典は未確定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：Chage公式2025年12月6日告知と2027年1月30日予定、主催者BEAおよび既存八代の所在地資料を照合。将来公演の実施は未確定、開業原典は保留。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "operatingStatus": "open",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "熊本県八代市本町1丁目13-9",
+          "label": "所在地",
+          "verification": "secondary_confirmed",
+          "sources": [
+            "https://8246.anshinnamachi.com/shop/cabaret-newhakuba",
+            "https://8sra.com/hakuba/"
+          ],
+          "note": "八代市の事業者紹介と八代社交飲食業組合の掲載に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "報道で1958年に開業した店舗として紹介されている。開業月日および当時の正式名称は未確認。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.nikkansports.com/m/general/news/amp/202609210000645.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1958",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "地震被害により一時休業したと報道されている。休業開始日の詳細は未確認。",
+            "type": "temporary_closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fnn.jp/articles/-/1103620",
+              "https://www.nikkansports.com/m/general/news/amp/202609210000645.html"
+            ],
+            "eventCode": "temporarily_closed",
+            "date": "2026-07",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "報道で8月中旬に営業再開したとされる。具体的な再開日は確定しない。",
+            "type": "reopening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.fnn.jp/articles/-/1103620",
+              "https://www.nikkansports.com/m/general/news/amp/202609210000645.html"
+            ],
+            "eventCode": "reopened",
+            "date": "2026-08",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "熊本社交組合ガイドブックには100席と掲載されているが、固定席数・着席最大数等の定義を確認できていないため、客席数としては登録しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://kumamotosyakou.com/guide/shop/%E3%82%AD%E3%83%A3%E3%83%90%E3%83%AC%E3%83%BC%E7%99%BD%E9%A6%AC/"
+            ]
+          },
+          {
+            "text": "八代社交飲食業組合は「キャバレー 白馬」、八代市の事業者紹介は「キャバレーニュー白馬」と表記する。既存のname・aliasesは変更しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://8sra.com/hakuba/",
+              "https://8246.anshinnamachi.com/shop/cabaret-newhakuba"
+            ]
+          },
+          {
+            "text": "八代市の事業者紹介には貸しホール・フロア利用案内があるが、施設カテゴリをlive_restaurant等に確定できる資料は不足している。",
+            "verification": "unverified",
+            "sources": [
+              "https://8246.anshinnamachi.com/shop/cabaret-newhakuba"
+            ]
+          }
+        ],
+        "sourceNote": "熊本県 Stage 1・2（2026-12-09）に基づく初回整理。所在地・1958年開業・2026年7月の一時休業と8月中旬の営業再開は二次資料で確認。カテゴリ、開業日の詳細、100席の仕様は未確定。"
       }
     },
     {
@@ -54221,16 +54295,165 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1968年1月6日開館。熊本市民会館（市民会館シアーズホーム夢ホール）。熊本城ホールとは別施設。ホール未指定は施設単位。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "熊本県熊本市中央区桜町1-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kumamoto.jp/dynamic/info/pub/detail.aspx?c_id=59&id=271",
+            "https://stage1kmj.jp/facilities"
+          ],
+          "note": "熊本市および施設公式案内に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "熊本市民会館の建物が完成。熊本市公式年表の表現に従い、完成として記録。",
+            "type": "completion",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kumamoto.jp/kiji00353325/5_53325_383105_up_P3KA2JSM.pdf#page=3"
+            ],
+            "eventCode": "building_completion",
+            "date": "1968-01-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "全国公立文化施設協会は同日を熊本市民会館の開館日として掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0431289.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1968-01-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "熊本市がネーミングライツ制度を導入。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kumamoto.jp/dynamic/info/pub/detail.aspx?c_id=59&id=271"
+            ],
+            "eventCode": "naming_rights_start",
+            "date": "2008",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "愛称「市民会館シアーズホーム夢ホール」の使用開始。",
+            "type": "renaming",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kumamoto.jp/dynamic/info/pub/detail.aspx?c_id=59&id=271"
+            ],
+            "eventCode": "naming_rights_period",
+            "date": "2016-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "熊本地震で大ホール天井部材の一部落下等の被害が発生。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149"
+            ],
+            "eventCode": "damage",
+            "date": "2016",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "復旧工事後に営業再開。資料で確認できる粒度に合わせて2018年1月とし、具体的な再開日は記録しない。",
+            "type": "reopening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kumamoto.jp/dynamic/info/pub/detail.aspx?c_id=59&id=271",
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149"
+            ],
+            "eventCode": "public_reopening",
+            "date": "2018-01",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,579席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149"
+            ],
+            "spaceName": "大ホール",
+            "value": 1579,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "大ホール：車椅子席12席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149"
+            ],
+            "spaceName": "大ホール",
+            "value": 12,
+            "unit": "seats",
+            "capacityType": "wheelchair_seats"
+          },
+          {
+            "text": "大ホール：固定席1,579席と車椅子席12席の合計1,591席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149",
+              "https://www.zenkoubun.jp/search/hall_0431289.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 1591,
+            "unit": "seats",
+            "capacityType": "total_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "正式名称は「熊本市民会館」。現行愛称は「市民会館シアーズホーム夢ホール」であり、正式名称の改称とは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kumamoto.jp/dynamic/info/pub/detail.aspx?c_id=59&id=271",
+              "https://stage1kmj.jp/facilities"
+            ]
+          },
+          {
+            "text": "施設公式案内の階別表記は1階825席・2階766席。市議会資料の固定席1,579席＋車椅子席12席と総数は一致するが、階別内訳の見せ方が異なるため、階別内訳は登録しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://stage1kmj.jp/facilities/main-hall",
+              "https://kumamoto-shigikai.jp/common/UploadFileDsp.aspx?c_id=51&flid=6619&id=475&sub_id=1#page=149"
+            ]
+          },
+          {
+            "text": "本レコードはホール指定なしの会場登録であり、大ホールの席数を施設全体の全室定員と誤認しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://stage1kmj.jp/facilities",
+              "https://stage1kmj.jp/facilities/main-hall"
+            ]
+          }
+        ],
+        "sourceNote": "熊本県 Stage 1・2（2026-12-09）に基づく。熊本市公式年表の建物完成日と公文協掲載の開館日を区別し、愛称・地震被害・営業再開を整理。大ホールは固定席1,579席＋車椅子席12席＝1,591席として記録。"
       }
     },
     {
@@ -54249,16 +54472,84 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：2019年12月1日メインホール開業。熊本市。熊本市民会館とは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "熊本県熊本市中央区桜町3番40号",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kumamoto-jo-hall.jp/facility/main_hall.html",
+            "https://www.kumamoto-jo-hall.jp/organizer/spec_main.html"
+          ],
+          "note": "熊本城ホール公式のメインホール案内に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "熊本城ホール メインホールが開業。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/news/detail3.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2019-12-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "メインホール通常配置：2,304席（1階1,738席、2階566席）。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/organizer/spec_main.html"
+            ],
+            "spaceName": "メインホール",
+            "value": 2304,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "車椅子席利用時の配置：2,300席（1階1,734席、うち車椅子席8席、2階566席）。通常配置2,304席とは別条件。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/organizer/spec_main.html"
+            ],
+            "spaceName": "メインホール",
+            "value": 2300,
+            "unit": "seats",
+            "capacityType": "layout_capacity"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "主催者向け資料に示される通常配置2,304席と車椅子席利用時2,300席は異なる配置条件の値であり、同一条件の定員差として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/organizer/spec_main.html"
+            ]
+          },
+          {
+            "text": "予約受付開始日2019年4月1日とメインホールの開業日2019年12月1日を混同しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/news/detail3.html"
+            ]
+          },
+          {
+            "text": "熊本市民会館（ID jp-kyushu-okinawa-055）とは別施設であり、公演記録を統合・移動しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kumamoto-jo-hall.jp/facility/main_hall.html"
+            ]
+          }
+        ],
+        "sourceNote": "熊本県 Stage 1・2（2026-12-09）に基づく。熊本城ホール公式告知でメインホールの2019-12-01開業を確認。通常配置2,304席と車椅子席利用時2,300席を別条件として記録。"
       }
     },
     {
@@ -54275,16 +54566,64 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1984年10月4日開館。正式名称は人吉市カルチャーパレス。大・小ホールあり、使用ホール未特定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "熊本県人吉市下城本町1578-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/20244",
+            "https://www.zenkoubun.jp/search/hall_0431297.html"
+          ],
+          "note": "人吉市公式施設案内および公文協掲載に基づく所在地。"
+        },
+        "timeline": [
+          {
+            "text": "人吉市カルチャーパレスが開館。市の一次資料で開館日の直接確認はできておらず、公文協掲載日を採用。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0431297.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1984-10-04",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "人吉市公式施設案内（2026年6月4日更新）は大ホールを「休止中」としている。施設全体の閉館を示す記載ではなく、小ホールは施設案内に掲載されている。大ホールの休止開始日・理由・再開予定は確認できていない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/20244",
+              "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/20254"
+            ]
+          },
+          {
+            "text": "プラネタリウムは老朽化により投影休止中と人吉市公式案内に記載されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/20244"
+            ]
+          },
+          {
+            "text": "大ホールの客席数は公文協掲載1,345席と人吉市公開の旧施設概要PDF掲載1,332席、小ホールは公文協掲載462席と同PDF掲載458席で資料相違がある。現行客席図との照合が未了のため、数値はcapacityへ登録しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0431297.html",
+              "https://www.city.hitoyoshi.lg.jp/resource.php?e=4ed1e304a1ceafab3df1cfb5d3ee3b4712935cde33ecfe99b80eee20e03115ca238e54d560695d0cbfdd618e5d0bb7ab",
+              "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/20254"
+            ]
+          }
+        ],
+        "sourceNote": "熊本県 Stage 1・2（2026-12-09）に基づく。人吉市公式案内で施設所在地と大ホール休止中を確認。施設全体の閉館とは扱わず、運営状態はopen候補。開館日は公文協掲載の二次資料確認。大・小ホール客席数は資料相違のため未登録。"
       }
     },
     {
