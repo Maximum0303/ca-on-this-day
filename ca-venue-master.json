@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "coverage": [
     "北海道",
     "青森県",
@@ -930,7 +930,7 @@
       "id": "jp-hokkaido-makomanai",
       "prefecture": "北海道",
       "municipality": "札幌市",
-      "name": "真駒内セキスイハイムアイスアリーナ",
+      "name": "真駒内セキスイハイムアイスアリーナ（真駒内屋内競技場）",
       "aliases": [
         "真駒内屋内競技場",
         "真駒内アイスアリーナ",
@@ -1846,7 +1846,7 @@
       "id": "jp-hokkaido-tsukisamu",
       "prefecture": "北海道",
       "municipality": "札幌市",
-      "name": "ケーズデンキ月寒ドーム（旧月寒アルファコートドーム）",
+      "name": "北海道立産業共進会場（月寒グリーンドーム）",
       "aliases": [
         "月寒アルファコートドーム"
       ],
@@ -2136,7 +2136,7 @@
       "id": "jp-hokkaido-mombetsu",
       "prefecture": "北海道",
       "municipality": "紋別市",
-      "name": "紋別市民会館 大ホール",
+      "name": "紋別市民会館・大ホール",
       "aliases": [
         "紋別市民会館 大ホール"
       ],
@@ -2214,7 +2214,7 @@
       "id": "jp-hokkaido-tokachi",
       "prefecture": "北海道",
       "municipality": "帯広市",
-      "name": "とかちプラザ レインボーホール",
+      "name": "とかちプラザ・レインボーホール",
       "aliases": [
         "帯広とかちプラザ・レインボーホール"
       ],
@@ -2372,7 +2372,7 @@
       "id": "jp-hokkaido-otaru",
       "prefecture": "北海道",
       "municipality": "小樽市",
-      "name": "小樽市民センター マリンホール",
+      "name": "小樽市民センター・マリンホール",
       "aliases": [
         "小樽市民センター・マリンホール"
       ],
@@ -2596,7 +2596,7 @@
       "id": "jp-hokkaido-artpark",
       "prefecture": "北海道",
       "municipality": "札幌市",
-      "name": "札幌芸術の森 野外ステージ",
+      "name": "札幌芸術の森・野外ステージ",
       "aliases": [
         "札幌芸術の森 野外ステージ"
       ],
@@ -3214,7 +3214,7 @@
       "id": "jp-hokkaido-rokkatei",
       "prefecture": "北海道",
       "municipality": "札幌市",
-      "name": "六花亭 きたこぶしホール",
+      "name": "六花亭札幌本店・きたこぶしホール",
       "aliases": [
         "六花亭 きたこぶしホール"
       ],
