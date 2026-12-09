@@ -29906,9 +29906,10 @@
       "id": "jp-chubu-052",
       "prefecture": "岐阜県",
       "municipality": "岐阜市",
-      "name": "CLUB-G",
+      "name": "club-G",
       "aliases": [
-        "CLUB-G"
+        "CLUB-G",
+        "club-G"
       ],
       "sources": [
         "https://eplus.jp/sf/venue/5000080",
@@ -29975,9 +29976,10 @@
       "id": "jp-chubu-053",
       "prefecture": "岐阜県",
       "municipality": "岐阜市",
-      "name": "岐阜市民会館",
+      "name": "ぎふしんフォーラム（岐阜市民会館）",
       "aliases": [
-        "岐阜市民会館"
+        "岐阜市民会館",
+        "ぎふしんフォーラム（岐阜市民会館）"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0210731.html",
