@@ -28566,7 +28566,9 @@
       "prefecture": "石川県",
       "municipality": "金沢市",
       "name": "金沢GOLD CREEK",
-      "aliases": [],
+      "aliases": [
+        "金沢GOLD CREEK"
+      ],
       "sources": [
         "https://www.gold-creek.live/aboutUs",
         "https://www.gold-creek.live/",
