@@ -13418,7 +13418,7 @@
       "id": "jp-kanto-togane",
       "prefecture": "千葉県",
       "municipality": "東金市",
-      "name": "東金市文化会館",
+      "name": "東金文化会館",
       "aliases": [
         "東金市文化会館"
       ],
@@ -13504,8 +13504,9 @@
       "id": "jp-kanto-makuhari-event",
       "prefecture": "千葉県",
       "municipality": "千葉市",
-      "name": "幕張イベントホール（幕張メッセ）",
+      "name": "幕張イベントホール",
       "aliases": [
+        "幕張イベントホール（幕張メッセ）",
         "幕張メッセイベントホール"
       ],
       "sources": [
@@ -13607,7 +13608,7 @@
       "id": "jp-kanto-makuhari-9-11",
       "prefecture": "千葉県",
       "municipality": "千葉市",
-      "name": "幕張メッセ 国際展示場9～11ホール",
+      "name": "幕張メッセ 国際展示場 展示ホール9～11",
       "aliases": [
         "幕張メッセ 国際展示場9～11ホール"
       ],
@@ -13768,9 +13769,10 @@
       "id": "jp-kanto-gyotoku",
       "prefecture": "千葉県",
       "municipality": "市川市",
-      "name": "行徳文化ホール I&I（市川市行徳公会堂）",
+      "name": "行徳文化ホールI&I",
       "aliases": [
-        "行徳文化ホール I&I"
+        "行徳文化ホール I&I",
+        "市川市行徳公会堂"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0122362.html",
@@ -13906,7 +13908,7 @@
       "id": "jp-kanto-mori21",
       "prefecture": "千葉県",
       "municipality": "松戸市",
-      "name": "森のホール21（松戸市文化会館）",
+      "name": "松戸市文化会館（森のホール21）",
       "aliases": [
         "森のホール21",
         "森のホール21 大ホール"
