@@ -55631,16 +55631,46 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：運営者公式でCAPARVO HALLを8階と確認。開業年・改修履歴は未取得。別階のSR HALL等と区別。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：運営者公式の8階CAPARVO HALLとChage公式2026年8月1日開催見送り・2027年1月29日振替案内が一致。公演状態は変更しない。 登録施設単位の確認。開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "complete",
+        "category": "live_house",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市東千石町3-41 キャパルボビル8階",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kagoshima-sr.jp/live-hall/caparvo-hall/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1999年オープン。運営者公式案内にオープン年を掲載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagoshima-sr.jp/live-hall/caparvo-hall/"
+            ],
+            "eventCode": "public_opening",
+            "date": "1999",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "運営者公式は「スタンディング450名クラス」「椅子席180名」と案内。いずれも目安表現であり、イベント条件で変動するため確定収容定員・固定席数として扱わない。キャパルボビル内のSR HALL（7階）・Live Heaven（3階）とは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.kagoshima-sr.jp/live-hall/caparvo-hall/",
+              "https://www.kagoshima-sr.jp/live-hall/"
+            ]
+          }
+        ],
+        "sourceNote": "施設案内は運営者公式で継続。450名クラス・椅子席180名は目安表現のためcapacityには登録しない。"
       }
     },
     {
@@ -55658,16 +55688,75 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：施設公式で1992年10月15日完成、10月20日一般公開。市公式で西原商会アリーナの愛称を確認。愛称開始日・改修休館期間は別途確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "partial",
+        "category": "arena",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市永吉1丁目30-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://nishihara-shokai-arena.jp/guide/outline",
+            "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/012.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1992年10月15日完成。完成日として記録し、一般公開日とは区別。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://nishihara-shokai-arena.jp/guide/outline"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1992-10-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1992年10月20日一般公開。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://nishihara-shokai-arena.jp/guide/outline"
+            ],
+            "eventCode": "public_opening",
+            "date": "1992-10-20",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "現愛称は「西原商会アリーナ」。鹿児島市公式資料で愛称を確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/arena-naming2.html",
+              "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/012.html"
+            ]
+          },
+          {
+            "text": "メインアリーナは2026年7月から2028年9月頃まで改修に伴う休止予定。休止対象はメインアリーナであり、施設全体の閉館・廃止を意味しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://nishihara-shokai-arena.jp/guide/outline",
+              "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/012.html"
+            ]
+          },
+          {
+            "text": "5,700名の移動観覧席システムは最大規模の案内であり、固定席数として登録しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://nishihara-shokai-arena.jp/guide/outline"
+            ]
+          }
+        ],
+        "sourceNote": "施設全体の運営状態はactive。メインアリーナの改修休止と全館閉館を混同しない。"
       }
     },
     {
@@ -55684,16 +55773,64 @@
       "verification": "confirmed",
       "note": "現 鹿児島国際大学。具体会場未確認。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：大学公式で1960年4月鹿児島経済大学に改称、1966年9月市内永吉町から下福元町へ移転、2000年4月鹿児島国際大学に改称。学内の使用施設未特定。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：大学公式の1966年下福元町移転、2000年改称と1980年登録公演を照合。校地単位、学内使用施設は未特定。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
+        "reviewStatus": "partial",
+        "category": "university",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "unconfirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1960年4月、鹿児島経済大学へ改称。大学公式沿革に記載。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iuk.ac.jp/gaiyou/history/"
+            ],
+            "eventCode": "renamed",
+            "date": "1960-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1966年9月、永吉町から下福元町へ移転。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iuk.ac.jp/gaiyou/history/"
+            ],
+            "eventCode": "relocated",
+            "date": "1966-09",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2000年4月、鹿児島国際大学へ改称。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iuk.ac.jp/gaiyou/history/"
+            ],
+            "eventCode": "renamed",
+            "date": "2000-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "大学・校地の沿革は確認できるが、登録公演に使用された講堂・ホール等の具体的施設は未特定。現在の大学所在地を旧公演会場の正確な住所として転記せず、学内施設名・席数も推定しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.iuk.ac.jp/gaiyou/history/"
+            ]
+          }
+        ],
+        "sourceNote": "大学組織・校地の沿革と具体的な公演会場を分離。旧名称の登録対象の運営状態・公演会場住所・容量は未確認。"
       }
     },
     {
@@ -55710,16 +55847,81 @@
       "verification": "confirmed",
       "note": "県文化センターの愛称。略称の鹿児島文化センターは同一性未確認のため別。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "complete",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市山下町5-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.pref.kagoshima.jp/shisetsu/kyouiku/002.html",
+            "https://www.houzanhall.com/facilities/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1966年11月15日開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.kagoshima.jp/shisetsu/kyouiku/002.html",
+              "https://www.zenkoubun.jp/search/hall_0461353.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-11-15",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2006年4月から「宝山ホール」の愛称を使用。施設名称の変更・開館ではなく愛称として記録。",
+            "type": "other",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.kagoshima.jp/shisetsu/kyouiku/002.html",
+              "https://www.houzanhall.com/question/"
+            ],
+            "eventCode": "renamed",
+            "date": "2006-04",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "ホール：1,502席。運営者公式の座席案内による。車椅子席4席を含むため別途加算しない。オーケストラピット使用時は97席減。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.houzanhall.com/seating/"
+            ],
+            "spaceName": "ホール",
+            "value": 1502,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "「宝山ホール」は旧鹿児島県文化センターの愛称。愛称使用開始は2006年4月。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.kagoshima.jp/shisetsu/kyouiku/002.html",
+              "https://www.houzanhall.com/question/"
+            ]
+          },
+          {
+            "text": "1,502席には車椅子席4席を含む。オーケストラピット使用時は97席減となる。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.houzanhall.com/seating/"
+            ]
+          }
+        ],
+        "sourceNote": "ID 082「鹿児島文化センター」との同一性は別途未確認。"
       }
     },
     {
@@ -55736,16 +55938,24 @@
       "verification": "provisional-location",
       "note": "【従前の備考】市民文化ホール等との同一性未確認。市町村のみ暫定。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：県の現行施設案内に市民文化センターという名称があるが、登録公演との同一性を裏付けないため候補資料のみ。既存ID維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "登録自治体は鹿児島市だが、既存の鹿児島県公式出典が示す「市民文化センター」の所在地は、いちき串木野市昭和通133-1。登録対象と出典掲載施設の自治体・施設同一性に不一致がある。鹿児島市内の施設への置換、住所・沿革・容量の転記は行わず、同定保留とする。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.kagoshima.jp/suisuinavi/10484.html"
+            ]
+          }
+        ],
+        "sourceNote": "登録名・登録自治体と既存出典の掲載施設が一致しない。公演当時資料による同定ができるまでカテゴリ・運営状態・住所・沿革・容量は未確認。"
       }
     },
     {
@@ -55762,16 +55972,49 @@
       "verification": "confirmed",
       "note": "ホール指定なしは第一・第二と区別。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
+        "reviewStatus": "complete",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市与次郎2丁目3-1",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html",
+            "https://www.k-kb.or.jp/shibun/shibunnp.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1983年2月6日開館。川商ホール（鹿児島市民文化ホール）の施設全体の開館日として記録。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html",
+              "https://www.city.kagoshima.lg.jp/gikai/seimuchousa/shigikai/koho/shisegaiyo/documents/siseigaiyou.pdf#page=141"
+            ],
+            "eventCode": "public_opening",
+            "date": "1983-02-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "本レコードはホール指定なしの施設全体レコード。第1ホール・第2ホールの個別席数は転記しない。市民ホール400席（全席移動席）は施設内の別区分であり、施設全体の容量に混在させない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
+            ]
+          }
+        ],
+        "sourceNote": "施設全体の情報を記録。ID 079・080の個別ホール席数とは分離し、ID統合は行わない。"
       }
     },
     {
@@ -55788,16 +56031,78 @@
       "verification": "confirmed",
       "note": "第2ホール指定。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "conflict",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市与次郎2丁目3-1（川商ホール内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html",
+            "https://www.k-kb.or.jp/shibun/shibunnp.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "親施設の川商ホールは1983年2月6日開館。第2ホール単独の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1983-02-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "第2ホール：運営者公式952席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html"
+            ],
+            "spaceName": "第2ホール",
+            "value": 952,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "第2ホール：全国公立文化施設協会データベース958席。運営者公式の952席と差があるため、別出典値として保持。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0461367.html"
+            ],
+            "spaceName": "第2ホール",
+            "value": 958,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "運営者公式の車椅子スペースは6台分。座席数に加算せず別枠として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html"
+            ]
+          },
+          {
+            "text": "第2ホールの席数は運営者公式952席、全国公立文化施設協会958席。差の理由は未確認であり、統一・平均化しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.zenkoubun.jp/search/hall_0461367.html"
+            ]
+          }
+        ],
+        "sourceNote": "親施設の開館日を記録。第2ホール単独の供用開始日は未確認。席数資料差を保持。"
       }
     },
     {
@@ -55816,16 +56121,86 @@
       "verification": "confirmed",
       "note": "第一ホールの表記差。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "conflict",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県鹿児島市与次郎2丁目3-1（川商ホール内）",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html",
+            "https://www.k-kb.or.jp/shibun/shibunnp.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "親施設の川商ホールは1983年2月6日開館。第1ホール単独の供用開始日は未確認。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1983-02-06",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "第1ホール：運営者公式1,990席。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html"
+            ],
+            "spaceName": "第1ホール",
+            "value": 1990,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "第1ホール：全国公立文化施設協会データベース1,998席。運営者公式の1,990席と差があるため、別出典値として保持。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0461367.html"
+            ],
+            "spaceName": "第1ホール",
+            "value": 1998,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "運営者公式の標準表記は「第1ホール」。マスターのnameフィールドはStage 3の対象外であるため変更せず、施設情報上の正式表記としてここに記録する。旧表記「第一ホール」は既存name・aliasesを保持する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
+            ]
+          },
+          {
+            "text": "運営者公式の車椅子スペースは8台分。座席数に加算せず別枠として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html"
+            ]
+          },
+          {
+            "text": "第1ホールの席数は運営者公式1,990席、全国公立文化施設協会1,998席。差の理由は未確認であり、統一・平均化しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.k-kb.or.jp/shibun/shibunnp.html",
+              "https://www.zenkoubun.jp/search/hall_0461367.html"
+            ]
+          }
+        ],
+        "sourceNote": "Stage 2提案にname表記変更案があるが、本工程の更新範囲はfacilityのみ。name・aliasesは不変更。公式標準表記はotherFactsに記録。席数資料差を保持。"
       }
     },
     {
@@ -55844,16 +56219,26 @@
       "verification": "provisional-location",
       "note": "鹿児島県文化センターの略称候補。市町村のみ暫定。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補の鹿児島県文化センターは1966年11月15日開館（全国公立文化施設協会）、愛称は宝山ホール（運営者公式）。登録名との同一性は公演当時資料未取得。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "候補施設は鹿児島県文化センター（現・宝山ホール）。候補施設自体は1966年11月15日開館・1,502席と確認できるが、登録名「鹿児島文化センター」と公演当時の同一性は未確認。候補施設の住所・沿革・席数を本レコードの確定情報として転記しない。ID 076へ統合しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0461353.html",
+              "https://www.houzanhall.com/question/",
+              "https://www.pref.kagoshima.jp/shisetsu/kyouiku/002.html"
+            ]
+          }
+        ],
+        "sourceNote": "登録対象と宝山ホール（旧鹿児島県文化センター）との同一性は未確認。カテゴリ・運営状態・住所・沿革・容量は確定登録しない。"
       }
     },
     {
@@ -55873,16 +56258,69 @@
       "verification": "confirmed",
       "note": "【従前の備考】現在の自治体名（薩摩川内市）で分類。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：市公式で旧川内市民会館1966年6月開館。川内文化ホールの2021年4月1日廃止方針も確認。改称・閉館日の連続性を再確認するまで暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：薩摩川内市公式の緞帳保存記事で1966年6月の旧川内市民会館開館と54年余の大ホールでの使用を確認。2021年市議会委員会記録にも川内文化ホールの緞帳について記述があるが原ページ画像取得に失敗。改称・閉館日の確定は引き続き保留。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：薩摩川内市公式の市誕生20年の歩みで2021年3月川内文化ホール閉館を確認。旧川内市民会館からの改称日を直接裏付ける資料は未取得。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：市公式の1966年6月旧川内市民会館開館と1981年登録公演の名称・時期が一致。後年の改称日が未確定でも当時の旧会館として確認。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1966年6月、旧川内市民会館開館。月精度。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.satsumasendai.lg.jp/soshiki/1008/4/2/2/95.html",
+              "https://satsumasendai.or.jp/relays/download/42/1150/221//?file=%2Ffiles%2Flibs%2F1816%2F202107051053101695.pdf#page=1"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "後年の川内文化ホールは2021年3月31日閉館。これは後年施設についての記録であり、旧川内市民会館の正確な閉館日と同一視しない。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.satsumasendai.lg.jp/soshiki/1043/1/1/15521.html",
+              "https://www.city.satsumasendai.lg.jp/soshiki/1042/2/10/1/14695.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2021-03-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "川内文化ホールは2021年4月1日廃止。閉館日とは別の行政上の廃止日として記録。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.satsumasendai.lg.jp/soshiki/1043/1/1/15521.html"
+            ],
+            "eventCode": "abolished",
+            "date": "2021-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧川内市民会館と後年の川内文化ホールの名称変遷・施設の連続性を直接示す資料は未取得。後年施設の閉館・廃止を旧会館の正確な閉館日と断定しない。所在地番地・容量・解体完了日は未確認。跡地の別用途施設「センノオト」の2024年4月29日開館は旧会館の再開・後継ホール開館とは扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.satsumasendai.lg.jp/soshiki/1043/1/1/15521.html",
+              "https://www.city.satsumasendai.lg.jp/soshiki/1008/4/2/2/95.html",
+              "https://www.city.satsumasendai.lg.jp/soshiki/1042/2/10/1/14695.html",
+              "https://www.city.satsumasendai.lg.jp/soshiki/1042/1/2/1/12877.html"
+            ]
+          }
+        ],
+        "sourceNote": "旧会館の開館と後年の川内文化ホールの閉館・廃止を分離。名称変遷・正確な閉館日・解体完了は未確認。"
       }
     },
     {
@@ -55901,16 +56339,26 @@
       "verification": "provisional-location",
       "note": "登録名を維持。現在の曽於市大隅文化会館の候補。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：曽於市公式の大隅文化会館は大隅町中之内9146番地。登録名の大隈町との表記差と開催時施設を確認するまで暫定。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "候補施設である曽於市公式の現行「大隅文化会館」は、曽於市大隅町中之内9146番地、1983年11月竣工、固定席960席・車椅子席4席。登録名「大隈町文化会館」と表記差があり、公演当時の会場表記・所在地との照合が未了のため、候補情報を本レコードの住所・沿革・容量として転記しない。「隈」を「隅」に置換しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.soo.kagoshima.jp/kurashi/koukyousisetu/bunnkasihisetu/oosumibunnka.html",
+              "https://www.pref.kagoshima.jp/ba07/kyoiku-bunka/shogai/shogai/syogaigaku/sisetu.html",
+              "https://www.pref.kagoshima.jp/suisuinavi/5543.html"
+            ]
+          }
+        ],
+        "sourceNote": "登録対象「大隈町文化会館」と現行候補「大隅文化会館」の同一性は未確認。カテゴリ・運営状態・住所・沿革・容量は確定登録しない。"
       }
     },
     {
@@ -55929,16 +56377,60 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：公立文化施設協会で1967年11月21日開館、市役所連絡先に登録名と同じ枕崎市民会館表記を確認。改修履歴は別途確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "complete",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "鹿児島県枕崎市千代田町114番地",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.city.makurazaki.lg.jp/soshiki/soumu/16355.html",
+            "https://www.city.makurazaki.lg.jp/soshiki/syougai/428.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1967年11月21日開館。全国公立文化施設協会データベース掲載情報。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0462097.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1967-11-21",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：904席。全国公立文化施設協会データベース掲載値。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0462097.html"
+            ],
+            "spaceName": "大ホール",
+            "value": 904,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "市公式ページで現行施設の所在地・利用案内を確認。開館日・席数は全国公立文化施設協会データベース情報であり、市公式一次資料による直接確認とは区別する。改修履歴・現在の座席構成の追加情報は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.makurazaki.lg.jp/soshiki/soumu/16355.html",
+              "https://www.city.makurazaki.lg.jp/soshiki/syougai/428.html",
+              "https://www.zenkoubun.jp/search/hall_0462097.html"
+            ]
+          }
+        ],
+        "sourceNote": "所在地・現行利用案内は市公式情報。開館日・904席は全国公立文化施設協会データベース情報として確認区分を分離。"
       }
     },
     {
