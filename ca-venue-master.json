@@ -55119,16 +55119,80 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：延岡市東浜砂町。全国公立文化施設協会による開館日は1985年11月13日。県の施設情報に大・小ホールを確認。既存の施設単位集計を維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "complete",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "宮崎県延岡市東浜砂町611-2",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0451341.html",
+            "https://www.sun.pref.miyazaki.lg.jp/facilities_view/1151.html",
+            "https://www.nobeoka-bunka.com/hall/main_hall/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1985年11月13日開館。全国公立文化施設協会の施設詳細に開館年月日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0451341.html",
+              "https://www.sun.pref.miyazaki.lg.jp/facilities_view/1151.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1985-11-13",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,306席。車椅子席6席は別枠。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nobeoka-bunka.com/hall/main_hall/"
+            ],
+            "spaceName": "大ホール",
+            "value": 1306,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          },
+          {
+            "text": "小ホール：固定席287席。車椅子席4席は別枠。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://nobeoka-bunka.com/hall/mini_hall/",
+              "https://www.sun.pref.miyazaki.lg.jp/facilities_view/1151.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 287,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "大ホールは固定席1,306席＋車椅子席6席、計1,312席と案内。小ホールは固定席287席＋車椅子席4席、計291席と案内。最大利用人数（大ホール1,368名、小ホール300名）は座席数とは異なるため、固定席数に加算しない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.nobeoka-bunka.com/hall/main_hall/",
+              "https://nobeoka-bunka.com/hall/mini_hall/"
+            ]
+          },
+          {
+            "text": "延岡市設置の文化施設。県施設情報に展示室、会議室、練習室、楽屋、駐車場600台等の設備を掲載。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.sun.pref.miyazaki.lg.jp/facilities_view/1151.html"
+            ]
+          }
+        ],
+        "sourceNote": "宮崎県 Stage 1・2点検に基づき施設情報を更新。開館日は全国公立文化施設協会登録、所在地は県施設情報、席数は施設公式案内を優先。固定席と車椅子席・最大利用人数を区別。"
       }
     },
     {
@@ -55148,16 +55212,59 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：宮崎市の年表で1965年完成、1983年のオペラ公演資料で施設名を確認。1996年開館の宮崎市民文化ホールとは別施設。正確な閉館日は未確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1965年（昭和40年）完成。宮崎市公式資料は市役所北側に完成したと記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.miyazaki.miyazaki.jp/fs/7/6/6/4/3/4/_/766434.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1965",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1996年9月30日閉館。市の年表資料に閉館日を掲載。",
+            "type": "closure",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://paperzz.com/doc/5874634/2016-%E5%AE%AE%E5%B4%8E%E5%B8%82%E8%A6%B3%E5%85%89%E8%A6%81%E8%A6%A7---%E5%AE%AE%E5%B4%8E%E7%9C%8C%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Copen"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "1996-09-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧宮崎市民会館。市役所北側に所在し、跡地には宮崎市民プラザが建設された。旧施設の正確な番地は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.miyazaki.miyazaki.jp/fs/7/6/6/4/3/4/_/766434.pdf",
+              "https://photoarchive.city.miyazaki.miyazaki.jp/photo/0546_30.html"
+            ]
+          },
+          {
+            "text": "約2,000席とする二次資料があるが、根拠とされる宮崎市広報（昭和40年4月23日臨時号）の原本記載を直接確認できていないため、容量値は登録しない。",
+            "verification": "unverified",
+            "sources": [
+              "https://alfee-shiryokan.sakura.ne.jp/venue.php?v=%E5%AE%AE%E5%B4%8E%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8"
+            ]
+          }
+        ],
+        "sourceNote": "旧宮崎市民会館。1965年完成・1996年9月30日閉館。住所番地と約2,000席の原本根拠は未確認のため未登録。後継の宮崎市民文化ホールとは別施設。"
       }
     },
     {
@@ -55175,16 +55282,88 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：1996年10月2日開館。宮崎市花山手東。旧宮崎市民会館とは別施設。ホール未指定は施設単位。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "complete",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "宮崎県宮崎市花山手東3丁目25-3",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.miyazakibunkahall.jp/visitor-info",
+            "https://www.miyazakibunkahall.jp/facilities/mainhall",
+            "https://www.sun.pref.miyazaki.lg.jp/facilities_view/445.html",
+            "https://www.city.miyazaki.miyazaki.jp/culture/facilities/12642.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1994年6月30日起工。施設公式案内に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miyazakibunkahall.jp/visitor-info"
+            ],
+            "eventCode": "construction_started",
+            "date": "1994-06-30",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "1996年10月2日開館。施設公式案内に記載。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miyazakibunkahall.jp/visitor-info"
+            ],
+            "eventCode": "public_opening",
+            "date": "1996-10-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール：固定席1,867席。車椅子スペース8、親子室7席は別枠として案内。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miyazakibunkahall.jp/facilities/mainhall"
+            ],
+            "spaceName": "大ホール",
+            "value": 1867,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "イベントホールは約300席。概数表現のため確定席数としてcapacityには登録しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.sun.pref.miyazaki.lg.jp/facilities_view/445.html"
+            ]
+          },
+          {
+            "text": "大ホールの車椅子スペース8、親子室7席は固定席1,867席と別枠で案内されている。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miyazakibunkahall.jp/facilities/mainhall"
+            ]
+          },
+          {
+            "text": "旧宮崎市民会館とは別施設。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.miyazakibunkahall.jp/visitor-info",
+              "https://www.city.miyazaki.miyazaki.jp/culture/facilities/12642.html"
+            ]
+          }
+        ],
+        "sourceNote": "宮崎市民文化ホール。公式施設案内に基づき所在地・起工日・開館日・大ホール固定席数を登録。イベントホールは約300席の概数として別記。"
       }
     },
     {
@@ -55204,16 +55383,48 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：県観光公式で野外ステージ、市公式で公園所在地を確認。ステージ供用開始時期は未確認。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：Chage公式および共演者公式告知に2018年3月21日都城市高城観音池公園野外ステージと明記。ステージの供用開始時期は未確定。開催状況の変更はしない。 公演の個別原典確認を意味しない。 ／ 開催地再評価（2026-11-28）：県観光公式・市公式の所在地、2018年3月21日Chage公式および共演者公式の同名野外ステージ告知を照合。開催状態は変更せず、供用開始時期は別課題。 既存資料に基づく登録施設単位の確認。公演開催状態・詳細沿革の確定とは別。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
+        "reviewStatus": "partial",
+        "category": "outdoor_venue",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "secondary_confirmed",
+        "address": {
+          "value": "宮崎県都城市高城町石山4195",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.kanko-miyazaki.jp/event/1696",
+            "https://www.city.miyakonojo.miyazaki.jp/site/kanko/10087.html"
+          ],
+          "note": "公園・イベント会場として公表されている所在地。野外ステージ単独の番地ではない。"
+        },
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "2026年の宮崎県公式観光イベント情報で「観音池公園野外ステージ」の利用を確認。イベント利用継続を根拠に現役相当と判定するが、恒常的な利用条件・管理主体は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.kanko-miyazaki.jp/event/1696"
+            ]
+          },
+          {
+            "text": "公園全体の所在地を登録。野外ステージ単独の供用開始年月、客席数・収容定員は確認できていない。公園全体の施設・敷地情報をステージ固有の設備・容量として扱わない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/site/kanko/10087.html"
+            ]
+          },
+          {
+            "text": "2018年3月21日の公演開催記録は既存出典に記載されるが、施設の供用開始日を示すものではない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://chage.jp/information/live/detail-246.php",
+              "https://zushi3.net/contents/144454"
+            ]
+          }
+        ],
+        "sourceNote": "高城観音池公園内の野外ステージ。2026年のイベント利用を確認し現役相当とした。公園住所を登録するがステージ固有番地ではない。供用開始・定員は未確認。"
       }
     },
     {
@@ -55231,16 +55442,95 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：都城市の旧市民会館は1966年竣工、2007年閉館。都城市の資料と東京文化財研究所の記録による。都城総合文化ホールとは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "conflict",
+        "category": "cultural_facility",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "source_discrepancy",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1966年（昭和41年）竣工。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/9533.html",
+              "https://p222187.ip.mirai.ne.jp/uploaded/attachment/13915.pdf"
+            ],
+            "eventCode": "construction_completed",
+            "date": "1966",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2007年3月閉館。都城市公式の詳細経緯ページは平成19年3月閉館と記載。一方、同市のメモリアル事業ページは平成18年閉館と記載するため、閉館時期には資料間の差がある。",
+            "type": "closure",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/9533.html",
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/28230.html"
+            ],
+            "eventCode": "permanently_closed",
+            "date": "2007-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2019年6月解体工事着手。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/9533.html"
+            ],
+            "eventCode": "demolition_started",
+            "date": "2019-06",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2020年3月解体工事完了。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/9533.html"
+            ],
+            "eventCode": "demolished",
+            "date": "2020-03",
+            "datePrecision": "month",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧施設所在地は「宮崎県都城市八幡町3街区」まで確認。正確な番地は未確認のため住所欄には登録しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://p222187.ip.mirai.ne.jp/uploaded/attachment/13915.pdf"
+            ]
+          },
+          {
+            "text": "都城市公式資料は文化ホール機能1,407席と記載。日本建築学会調査報告書は固定椅子1,500席・収容1,800人と記載。数値の定義・時点に差があり、単一の容量値に統合しない。",
+            "verification": "conflict",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/2174.html",
+              "https://p222187.ip.mirai.ne.jp/uploaded/attachment/13915.pdf"
+            ]
+          },
+          {
+            "text": "閉館時期について市公式メモリアル事業ページは平成18年閉館、詳細経緯ページは平成19年3月閉館と記載。詳細経緯ページの具体的な記述に沿って2007年3月をtimelineに記録し、資料差を保持。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/9533.html",
+              "https://www.city.miyakonojo.miyazaki.jp/soshiki/78/28230.html"
+            ]
+          }
+        ],
+        "sourceNote": "旧都城市民会館。1966年竣工、解体工事は2019年6月着手・2020年3月完了。閉館時期は市公式資料間に差があるためsource_discrepancy。席数も資料間で定義・数値が異なるためcapacityは登録しない。所在地は町・街区まで。"
       }
     },
     {
@@ -55258,16 +55548,70 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：2006年10月22日開館。正式名称は都城市総合文化ホール（MJ）。大ホール（きりしま）を確認。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "complete",
+        "category": "cultural_facility",
+        "operatingStatus": "open",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "宮崎県都城市北原町1106番地100",
+          "label": "所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://www.zenkoubun.jp/search/hall_0452283.html",
+            "https://mj-hall.jp/main-hall/",
+            "https://mj-hall.jp/facility-list/",
+            "https://www.sun.pref.miyazaki.lg.jp/facilities_view/680.html"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "2006年10月22日開館。全国公立文化施設協会の施設詳細に開館年月日を掲載。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0452283.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "2006-10-22",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール「きりしま」：1,461席。対象は大ホールのみ。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0452283.html",
+              "https://mj-hall.jp/main-hall/"
+            ],
+            "spaceName": "大ホール「きりしま」",
+            "value": 1461,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体の正式名称は「都城市総合文化ホール（MJ）」。本レコードの対象は大ホール「きりしま」のみ。中ホール「あさぎり」682席は別ホールのため含めない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://mj-hall.jp/main-hall/",
+              "https://mj-hall.jp/facility-list/"
+            ]
+          },
+          {
+            "text": "車椅子スペース8席の表記があるが、1,461席との包含関係がページ間で明瞭でないため、別記し二重加算しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://mj-hall.jp/main-hall/",
+              "https://mj-hall.jp/facility-list/"
+            ]
+          }
+        ],
+        "sourceNote": "都城市総合文化ホール（MJ）の大ホール「きりしま」。施設全体や中ホールの情報を混入させず、大ホール1,461席を登録。車椅子スペースの包含関係は未解消。"
       }
     },
     {
