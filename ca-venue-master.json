@@ -37349,7 +37349,7 @@
       "id": "jp-kinki-024",
       "prefecture": "京都府",
       "municipality": "京都市",
-      "name": "ロームシアター京都 メインホール",
+      "name": "ロームシアター京都・メインホール",
       "aliases": [
         "ロームシアター京都 メインホール"
       ],
@@ -37469,7 +37469,7 @@
       "id": "jp-kinki-025",
       "prefecture": "京都府",
       "municipality": "京都市",
-      "name": "京都コンサートホール 大ホール",
+      "name": "京都コンサートホール・大ホール",
       "aliases": [
         "京都コンサートホール 大ホール"
       ],
@@ -37686,9 +37686,10 @@
       "id": "jp-kinki-027",
       "prefecture": "京都府",
       "municipality": "京都市",
-      "name": "京都会館 第一ホール（旧施設）",
+      "name": "京都会館・第一ホール（旧施設）",
       "aliases": [
-        "京都会館第一ホール"
+        "京都会館第一ホール",
+        "京都会館 第一ホール（旧施設）"
       ],
       "sources": [
         "https://www.city.kyoto.lg.jp/bunshi/page/0000122424.html"
@@ -37786,9 +37787,10 @@
       "id": "jp-kinki-028",
       "prefecture": "京都府",
       "municipality": "京都市",
-      "name": "京都会館 第二ホール（旧名称）",
+      "name": "京都会館・第二ホール（旧名称）",
       "aliases": [
-        "京都会館第二ホール"
+        "京都会館第二ホール",
+        "京都会館 第二ホール（旧名称）"
       ],
       "sources": [
         "https://www.city.kyoto.lg.jp/bunshi/page/0000122424.html"
