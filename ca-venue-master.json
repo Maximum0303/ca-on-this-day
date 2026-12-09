@@ -30791,7 +30791,8 @@
       "name": "アクトシティ浜松",
       "aliases": [
         "アクトシティ浜松",
-        "アクトシティ浜松 大ホール"
+        "アクトシティ浜松 大ホール",
+        "アクトシティ浜松・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0220656.html",
@@ -30900,9 +30901,10 @@
       "id": "jp-chubu-064",
       "prefecture": "静岡県",
       "municipality": "静岡市",
-      "name": "グランシップ 大ホール・海",
+      "name": "グランシップ・大ホール・海",
       "aliases": [
-        "グランシップ 大ホール・海"
+        "グランシップ 大ホール・海",
+        "グランシップ・大ホール・海"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0220628.html",
@@ -31669,9 +31671,10 @@
       "id": "jp-chubu-074",
       "prefecture": "静岡県",
       "municipality": "静岡市",
-      "name": "静岡市民文化会館中ホール",
+      "name": "静岡市民文化会館・中ホール",
       "aliases": [
-        "静岡市民文化会館中ホール"
+        "静岡市民文化会館中ホール",
+        "静岡市民文化会館・中ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0220629.html",
