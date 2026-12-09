@@ -182,11 +182,12 @@
       "id": "jp-hokkaido-koseinenkin",
       "prefecture": "北海道",
       "municipality": "札幌市",
-      "name": "ニトリ文化ホール（旧北海道厚生年金会館）",
+      "name": "さっぽろ芸術文化の館（旧北海道厚生年金会館）",
       "aliases": [
         "北海道厚生年金会館",
         "ニトリ文化ホール",
-        "札幌厚生年金会館"
+        "札幌厚生年金会館",
+        "ニトリ文化ホール（旧北海道厚生年金会館）"
       ],
       "sources": [
         "https://www.city.sapporo.jp/s362/155519.html",
@@ -9856,9 +9857,11 @@
       "id": "jp-kanto-gunma-kenmin",
       "prefecture": "群馬県",
       "municipality": "前橋市",
-      "name": "群馬県民会館（旧ベイシア文化ホール）",
+      "name": "群馬県民会館（旧施設）",
       "aliases": [
-        "群馬県民会館"
+        "群馬県民会館",
+        "群馬県民会館（旧ベイシア文化ホール）",
+        "ベイシア文化ホール"
       ],
       "sources": [
         "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/006/index.html",
@@ -23776,7 +23779,7 @@
       "id": "jp-kanto-kanagawa-hall",
       "prefecture": "神奈川県",
       "municipality": "横浜市",
-      "name": "神奈川県民ホール",
+      "name": "神奈川県立県民ホール本館（旧施設）",
       "aliases": [
         "神奈川県民ホール",
         "神奈川県民ホール 大ホール",
@@ -24377,7 +24380,8 @@
       "municipality": "相模原市",
       "name": "グリーンホール相模大野",
       "aliases": [
-        "グリーンホール相模大野"
+        "グリーンホール相模大野",
+        "相模女子大学グリーンホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0140536.html",
@@ -27918,7 +27922,7 @@
       "id": "jp-chubu-009",
       "prefecture": "新潟県",
       "municipality": "新潟市",
-      "name": "新潟産業振興センター",
+      "name": "新潟市産業振興センター",
       "aliases": [
         "新潟産業振興センター"
       ],
@@ -28822,7 +28826,8 @@
       "aliases": [
         "石川厚生年金会館",
         "本多の森 北電ホール",
-        "本多の森ホール"
+        "本多の森ホール",
+        "北陸電力会館 本多の森ホール"
       ],
       "sources": [
         "https://www.rikuden.co.jp/esg_community/hondanomori.html"
@@ -29330,7 +29335,8 @@
       "name": "YCC県民文化ホール（山梨県立県民文化ホール）",
       "aliases": [
         "YCC県民文化ホール 大ホール（山梨県立県民文化ホール）",
-        "山梨県民文化ホール"
+        "山梨県民文化ホール",
+        "コラニー文化ホール"
       ],
       "sources": [
         "https://www.yamanashi-kbh.jp/about/outline/"
@@ -32146,7 +32152,7 @@
       "id": "jp-chubu-079",
       "prefecture": "静岡県",
       "municipality": "浜松市",
-      "name": "浜松市勤労会館Uホール",
+      "name": "浜松市勤労会館（旧施設）",
       "aliases": [
         "浜松市勤労会館Uホール"
       ],
@@ -38761,7 +38767,8 @@
       "name": "umeda TRAD（旧 umeda AKASO）",
       "aliases": [
         "umeda AKASO",
-        "umeda TRAD"
+        "umeda TRAD",
+        "バナナホール"
       ],
       "sources": [
         "https://umeda-trad.com/index_php/",
@@ -46226,9 +46233,10 @@
       "id": "jp-chugoku-shikoku-016",
       "prefecture": "岡山県",
       "municipality": "岡山市",
-      "name": "岡山市立市民文化ホール",
+      "name": "岡山市立市民文化ホール（旧施設）",
       "aliases": [
-        "岡山市民文化ホール"
+        "岡山市民文化ホール",
+        "岡山市立市民文化ホール"
       ],
       "sources": [
         "https://www.okayama-kanko.jp/okatabi/1230/page"
@@ -56109,11 +56117,12 @@
       "id": "jp-kyushu-okinawa-080",
       "prefecture": "鹿児島県",
       "municipality": "鹿児島市",
-      "name": "川商ホール 第一ホール（鹿児島市民文化ホール）",
+      "name": "川商ホール 第1ホール（鹿児島市民文化ホール）",
       "aliases": [
         "鹿児島市民文化ホール第一",
         "鹿児島市民文化第一ホール",
-        "川商ホール（鹿児島市民文化ホール）第一"
+        "川商ホール（鹿児島市民文化ホール）第一",
+        "川商ホール 第一ホール（鹿児島市民文化ホール）"
       ],
       "sources": [
         "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
