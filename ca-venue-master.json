@@ -28566,9 +28566,7 @@
       "prefecture": "石川県",
       "municipality": "金沢市",
       "name": "金沢GOLD CREEK",
-      "aliases": [
-        "金沢GOLD CREEK"
-      ],
+      "aliases": [],
       "sources": [
         "https://www.gold-creek.live/aboutUs",
         "https://www.gold-creek.live/",
@@ -28654,7 +28652,7 @@
       "id": "jp-chubu-024",
       "prefecture": "石川県",
       "municipality": "金沢市",
-      "name": "金沢歌劇座（旧 金沢市観光会館）",
+      "name": "金沢歌劇座",
       "aliases": [
         "金沢観光会館",
         "金沢市観光会館"
@@ -28826,7 +28824,7 @@
       "id": "jp-chubu-026",
       "prefecture": "石川県",
       "municipality": "金沢市",
-      "name": "本多の森北電ホール（旧 石川厚生年金会館）",
+      "name": "本多の森北電ホール",
       "aliases": [
         "石川厚生年金会館",
         "本多の森 北電ホール",
