@@ -15614,9 +15614,10 @@
       "id": "jp-kanto-akishima",
       "prefecture": "東京都",
       "municipality": "昭島市",
-      "name": "昭島市民会館",
+      "name": "FOSTERホール（昭島市民会館）",
       "aliases": [
-        "昭島市民会館"
+        "昭島市民会館",
+        "KOTORIホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0130477.html",
@@ -17630,9 +17631,10 @@
       "id": "jp-kanto-icho",
       "prefecture": "東京都",
       "municipality": "八王子市",
-      "name": "八王子市芸術文化会館いちょうホール",
+      "name": "八王子市芸術文化会館（いちょうホール）",
       "aliases": [
-        "八王子市芸術文化会館いちょうホール"
+        "八王子市芸術文化会館いちょうホール",
+        "いちょうホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0130493.html"
@@ -18188,7 +18190,7 @@
       "id": "jp-kanto-zepp-diver",
       "prefecture": "東京都",
       "municipality": "江東区",
-      "name": "Zepp DiverCity TOKYO",
+      "name": "Zepp DiverCity (TOKYO)",
       "aliases": [
         "Zepp DiverCity",
         "Zepp DiverCity TOKYO"
@@ -20667,7 +20669,7 @@
       "id": "jp-kanto-zepp-haneda",
       "prefecture": "東京都",
       "municipality": "大田区",
-      "name": "Zepp Haneda",
+      "name": "Zepp Haneda (TOKYO)",
       "aliases": [
         "Zepp Haneda"
       ],
