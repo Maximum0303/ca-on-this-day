@@ -44587,9 +44587,10 @@
       "id": "jp-kinki-105",
       "prefecture": "和歌山県",
       "municipality": "田辺市",
-      "name": "紀南文化会館 大ホール",
+      "name": "紀南文化会館・大ホール",
       "aliases": [
-        "紀南文化会館 大ホール"
+        "紀南文化会館 大ホール",
+        "紀南文化会館・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0301042.html"
@@ -44729,9 +44730,10 @@
       "id": "jp-kinki-107",
       "prefecture": "和歌山県",
       "municipality": "和歌山市",
-      "name": "和歌山県民文化会館 大ホール",
+      "name": "和歌山県民文化会館・大ホール",
       "aliases": [
-        "和歌山県民文化会館 大ホール"
+        "和歌山県民文化会館 大ホール",
+        "和歌山県民文化会館・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0301040.html"
