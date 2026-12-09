@@ -18089,7 +18089,8 @@
       "name": "J:COMホール八王子",
       "aliases": [
         "オリンパスホール八王子",
-        "J:COMホール八王子"
+        "J:COMホール八王子",
+        "八王子市民会館"
       ],
       "sources": [
         "https://www.hachiojibunka.or.jp/eventinfo/",
@@ -20058,7 +20059,7 @@
       "id": "jp-kanto-geigeki",
       "prefecture": "東京都",
       "municipality": "豊島区",
-      "name": "東京芸術劇場 大ホール",
+      "name": "東京芸術劇場 コンサートホール",
       "aliases": [
         "東京芸術劇場 大ホール"
       ],
