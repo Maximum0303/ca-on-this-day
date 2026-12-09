@@ -39396,10 +39396,11 @@
       "id": "jp-kinki-044",
       "prefecture": "大阪府",
       "municipality": "大阪市",
-      "name": "グランキューブ大阪 メインホール",
+      "name": "グランキューブ大阪・メインホール",
       "aliases": [
         "グランキューブ大阪 メインホール",
-        "大阪国際会議場（グランキューブ大阪）大ホール"
+        "大阪国際会議場（グランキューブ大阪）大ホール",
+        "グランキューブ大阪・メインホール"
       ],
       "sources": [
         "https://www.gco.co.jp/feature/",
@@ -40335,9 +40336,10 @@
       "id": "jp-kinki-054",
       "prefecture": "大阪府",
       "municipality": "大阪市",
-      "name": "リーガロイヤルホテル大阪 光琳の間",
+      "name": "リーガロイヤルホテル大阪・光琳の間",
       "aliases": [
-        "リーガロイヤルホテル大阪 光琳の間"
+        "リーガロイヤルホテル大阪 光琳の間",
+        "リーガロイヤルホテル大阪・光琳の間"
       ],
       "sources": [
         "https://www.rihga.co.jp/osaka/about/",
@@ -40449,9 +40451,10 @@
       "id": "jp-kinki-055",
       "prefecture": "大阪府",
       "municipality": "貝塚市",
-      "name": "貝塚・コスモスシアター 大ホール",
+      "name": "貝塚・コスモスシアター・大ホール",
       "aliases": [
-        "貝塚・コスモスシアター 大ホール"
+        "貝塚・コスモスシアター 大ホール",
+        "貝塚・コスモスシアター・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0270946.html"
@@ -41191,9 +41194,11 @@
       "id": "jp-kinki-065",
       "prefecture": "大阪府",
       "municipality": "大阪市",
-      "name": "大阪厚生年金会館 中ホール（旧施設）",
+      "name": "大阪厚生年金会館・中ホール（旧施設）",
       "aliases": [
-        "大阪厚生年金会館中ホール"
+        "大阪厚生年金会館中ホール",
+        "大阪厚生年金会館 中ホール（旧施設）",
+        "大阪厚生年金会館・中ホール（旧施設）"
       ],
       "sources": [
         "https://www.belca.or.jp/osakakou.htm"
@@ -41665,9 +41670,10 @@
       "id": "jp-kinki-073",
       "prefecture": "大阪府",
       "municipality": "大阪市",
-      "name": "帝国ホテル大阪 孔雀の間",
+      "name": "帝国ホテル大阪・孔雀の間",
       "aliases": [
-        "帝国ホテル大阪 孔雀の間"
+        "帝国ホテル大阪 孔雀の間",
+        "帝国ホテル大阪・孔雀の間"
       ],
       "sources": [
         "https://www.imperialhotel.co.jp/about/history",
@@ -42011,9 +42017,10 @@
       "id": "jp-kinki-077",
       "prefecture": "大阪府",
       "municipality": "箕面市",
-      "name": "箕面市立文化芸能劇場 大ホール",
+      "name": "箕面市立文化芸能劇場・大ホール",
       "aliases": [
-        "箕面市立文化芸能劇場 大ホール"
+        "箕面市立文化芸能劇場 大ホール",
+        "箕面市立文化芸能劇場・大ホール"
       ],
       "sources": [
         "https://www.city.minoh.lg.jp/katudou/openingivent.html",
