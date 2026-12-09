@@ -54645,16 +54645,69 @@
       "verification": "provisional-location",
       "note": "【従前の備考】旧称・末尾の表記差。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：全国公立文化施設協会は1998年10月18日開館、運営者の館長挨拶は1998年9月開館と記載。センターと大ホールの供用時期の区別を確認するまで暫定維持。 公演の個別原典確認を意味しない。 ／ 施設資料照合（2026-11-28）：NHK交響楽団資料アーカイブの書誌検索結果に1998年OASISひろば21オープン記念事業のグランシアタ公演チラシ。詳細ページの取得に失敗し開催日未確認。開館月の差は未解消。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "〒870-0029 大分県大分市高砂町2番33号",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://emo.or.jp/facilities/grand-theater/",
+            "https://emo.or.jp/rental/grand-theater/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1998年：iichiko総合文化センター開館。施設公式館長挨拶は「平成10年9月」、公文協は「1998年10月18日」と記載しており、月・日が相違する。ホール個別の供用開始日とは断定しない。",
+            "type": "opening",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://emo.or.jp/message/",
+              "https://www.zenkoubun.jp/search/hall_0441333.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1998",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "合計1,966席。施設公式概要の内訳は固定1,918席・脱着可能36席・車椅子専用12席。公式利用案内は通常座席1,954席＋車いす席12席と表現しており、内訳の表現差がある。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://emo.or.jp/facilities/grand-theater/",
+              "https://emo.or.jp/rental/grand-theater/"
+            ],
+            "spaceName": "グランシアタ",
+            "value": 1966,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "施設全体の開館月・日について公式館長挨拶と公文協の記載が相違。ホール個別の供用開始日とは区別する。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://emo.or.jp/message/",
+              "https://www.zenkoubun.jp/search/hall_0441333.html"
+            ]
+          },
+          {
+            "text": "座席内訳は施設公式概要と利用案内で表現が異なる。合計1,966席は共通するが、内訳の対応関係は独自に統合しない。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://emo.or.jp/facilities/grand-theater/",
+              "https://emo.or.jp/rental/grand-theater/"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。現行所在地・座席数は施設公式資料、開館時期は施設公式資料と公文協資料を照合。施設全体の開館時期の資料相違、ホール個別供用日、座席内訳の表現差を保留。"
       }
     },
     {
@@ -54672,16 +54725,72 @@
       "verification": "confirmed",
       "note": "【従前の備考】市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：1977年開館（後継の県立美術館公式沿革）。美術館と文化ホールの複合施設。旧施設の閉館年月日・ホール区分は追加確認待ち。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "complex",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "timeline": [
+          {
+            "text": "1977年開館とするOPAM公式沿革と、1978年開館とする大分県デジタルアーカイブ掲載広報記事が相違。開館年は確定しない。",
+            "type": "opening",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.opam.jp/about/history/ayumi_geikan.html",
+              "https://www.pref.oita.jp/site/archive/200644.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1977",
+            "datePrecision": "year",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2015年4月1日：大分県立芸術会館設置条例の廃止施行。実際の最終利用日・建物解体日とは区別する。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.pref.oita.jp/uploaded/attachment/2150178.pdf#page=21"
+            ],
+            "eventCode": "ordinance_repeal",
+            "date": "2015-04-01",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "文化ホール1,022席。座席構成は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.pref.oita.jp/site/archive/200644.html"
+            ],
+            "spaceName": "文化ホール",
+            "value": 1022,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "美術館と文化ホールを含む複合施設。後継の大分県立美術館（OPAM）と旧芸術会館を同一施設として扱わない。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.opam.jp/about/history/ayumi_geikan.html",
+              "https://www.pref.oita.jp/site/archive/200644.html"
+            ]
+          },
+          {
+            "text": "正確な所在地番地、最終利用日、建物解体完了日は未確認。条例廃止の施行日を実際の閉館日・解体日として扱わない。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.oita.jp/uploaded/attachment/2150178.pdf#page=21"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。OPAM公式沿革と県デジタルアーカイブ掲載記事で開館年が相違。条例廃止施行日を記録し、実際の最終利用日・解体日と区別。住所・解体完了日は未確認。"
       }
     },
     {
@@ -54699,16 +54808,66 @@
       "verification": "confirmed",
       "note": "施設資料照合（2026-11-28）：大分市の旧施設。NHK交響楽団の1966年10月13日落成記念公演資料と2013年閉館報道を照合。1966年開館、2013年10月31日閉館。ホルトホール大分等とは別施設。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "closed",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
         "address": null,
-        "timeline": [],
+        "timeline": [
+          {
+            "text": "1966年10月12日：開館。",
+            "type": "opening",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.oita.oita.jp/o029/shisejoho/kohokocho/koho/shihooita/documents/1612-h25-09-01.pdf#page=5"
+            ],
+            "eventCode": "public_opening",
+            "date": "1966-10-12",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          },
+          {
+            "text": "2013年10月31日：閉館。大分市公式広報に最終記念公演の日としても記載。",
+            "type": "closure",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.oita.oita.jp/o029/shisejoho/kohokocho/koho/shihooita/documents/1618-h25-12-01.pdf#page=9"
+            ],
+            "eventCode": "closed",
+            "date": "2013-10-31",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "旧施設は大分城址公園内に所在したとされるが、正確な番地・敷地範囲は未確認。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.pref.oita.jp/uploaded/attachment/2069565.pdf#page=3"
+            ]
+          },
+          {
+            "text": "2014年1月の解体開始は当時資料上の予定情報。解体実績・完了日、跡地利用は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://www.pref.oita.jp/uploaded/attachment/2069565.pdf#page=3"
+            ]
+          },
+          {
+            "text": "ホルトホール大分等の後継施設と旧大分文化会館は別施設として扱う。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city.oita.oita.jp/o029/shisejoho/kohokocho/koho/shihooita/documents/1612-h25-09-01.pdf#page=5",
+              "https://www.city.oita.oita.jp/o029/shisejoho/kohokocho/koho/shihooita/documents/1618-h25-12-01.pdf#page=9"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。開館日・閉館日は大分市公式広報で確認。解体は予定情報のみで実績未確認。旧住所・客席数・解体完了日は未確認。"
       }
     },
     {
@@ -54726,16 +54885,86 @@
       "verification": "provisional-location",
       "note": "【従前の備考】中津文化会館との同一性は未確認のため別グループ。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補の中津文化会館は1979年4月2日開館（全国公立文化施設協会）。登録名との同一性は公演時資料で未確認。中津市民会館とは統合しない。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大分県中津市豊田町14番地38",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://nakatsu-bunkakaikan.net/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1979年4月2日：中津文化会館の開館日（公文協掲載）。中津市資料の建設年度「昭和53年度」とは別の事実として扱う。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-04-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール898席（固定798席＋可動100席）。中津市資料による。公文協掲載の906席とは差があり、理由は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.city-nakatsu.jp/doc/2023052400060/file_contents/R3-9.pdf#page=30"
+            ],
+            "spaceName": "大ホール",
+            "value": 898,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          },
+          {
+            "text": "小ホール250席。公文協掲載値。一次資料未照合。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 250,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "中津市資料の建設年度は昭和53年度（1978年度）。1979年4月2日の開館日とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.city-nakatsu.jp/doc/2023052400060/file_contents/R3-9.pdf#page=30"
+            ]
+          },
+          {
+            "text": "公文協掲載の大ホール906席と中津市資料の898席（固定798席＋可動100席）は資料相違。差の理由は未確認。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ]
+          },
+          {
+            "text": "マスター上のID 064「中津市文化会館」とID 066「中津文化会館」は同一現行施設情報を参照している可能性がある。登録上の関係は未確定のため、ID統合・削除・公演記録移動は行わない。",
+            "verification": "unverified",
+            "sources": [
+              "https://nakatsu-bunkakaikan.net/",
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。現行所在地は施設公式、建設年度・大ホール898席は中津市資料、開館日・小ホール250席・大ホール906席は公文協。座席数の差とID 064/066の登録関係は保留。"
       }
     },
     {
@@ -54752,16 +54981,31 @@
       "verification": "provisional-location",
       "note": "【従前の備考】中津文化会館との同一性は未確認のため別グループ。 市町村の暫定分類。個別原典・施設同一性の追加確認が必要。 ／ 施設資料照合（2026-11-28）：候補の中津文化会館の資料は取得したが、登録名と同一の施設とする根拠は未確認。別ID維持。 公演の個別原典確認を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
+        "reviewStatus": "partial",
         "category": "unknown",
         "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
+        "categoryVerification": "unverified",
+        "operatingStatusVerification": "unverified",
         "address": null,
         "timeline": [],
         "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "otherFacts": [
+          {
+            "text": "1979年5月27日に「中津市民会館落成記念公演」が開催された記録が大分県交響楽団の公演記録にある。これは公演日であり、施設の開館日・落成日としては登録しない。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://oitasymphony.com/_src/85860461/OSO_RECORD.pdf?v=1734856474747#page=2"
+            ]
+          },
+          {
+            "text": "現行の中津文化会館との同一建物・同一敷地であること、正式名称変更の有無・時期、住所、現在の運営状態は未確認。",
+            "verification": "unverified",
+            "sources": [
+              "https://oitasymphony.com/_src/85860461/OSO_RECORD.pdf?v=1734856474747#page=2"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。大分県交響楽団の公演記録に「中津市民会館落成記念公演」の会場名・公演日を確認。施設の開館日・住所・現行施設との同一性は確定できないため未登録。"
       }
     },
     {
@@ -54778,16 +55022,86 @@
       "verification": "confirmed",
       "note": "1979年開館。 施設資料照合済み。個別公演の実施・ホール指定の確定を意味しない。",
       "facility": {
-        "reviewStatus": "uninspected",
-        "category": "unknown",
-        "operatingStatus": "unknown",
-        "categoryVerification": "uninspected",
-        "operatingStatusVerification": "uninspected",
-        "address": null,
-        "timeline": [],
-        "capacity": [],
-        "otherFacts": [],
-        "sourceNote": "施設情報は未点検。既存の会場情報・出典・座標は変更していない。"
+        "reviewStatus": "partial",
+        "category": "hall",
+        "operatingStatus": "active",
+        "categoryVerification": "primary_confirmed",
+        "operatingStatusVerification": "primary_confirmed",
+        "address": {
+          "value": "大分県中津市豊田町14番地38",
+          "label": "現行所在地",
+          "verification": "primary_confirmed",
+          "sources": [
+            "https://nakatsu-bunkakaikan.net/"
+          ]
+        },
+        "timeline": [
+          {
+            "text": "1979年4月2日：中津文化会館の開館日（公文協掲載）。中津市資料の建設年度「昭和53年度」とは別の事実として扱う。",
+            "type": "opening",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ],
+            "eventCode": "public_opening",
+            "date": "1979-04-02",
+            "datePrecision": "day",
+            "endDate": null,
+            "endDatePrecision": null
+          }
+        ],
+        "capacity": [
+          {
+            "text": "大ホール898席（固定798席＋可動100席）。中津市資料による。公文協掲載の906席とは差があり、理由は未確認。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.city-nakatsu.jp/doc/2023052400060/file_contents/R3-9.pdf#page=30"
+            ],
+            "spaceName": "大ホール",
+            "value": 898,
+            "unit": "seats",
+            "capacityType": "variable_seats"
+          },
+          {
+            "text": "小ホール250席。公文協掲載値。一次資料未照合。",
+            "verification": "secondary_confirmed",
+            "sources": [
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ],
+            "spaceName": "小ホール",
+            "value": 250,
+            "unit": "seats",
+            "capacityType": "fixed_seats"
+          }
+        ],
+        "otherFacts": [
+          {
+            "text": "中津市資料の建設年度は昭和53年度（1978年度）。1979年4月2日の開館日とは区別する。",
+            "verification": "primary_confirmed",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.city-nakatsu.jp/doc/2023052400060/file_contents/R3-9.pdf#page=30"
+            ]
+          },
+          {
+            "text": "公文協掲載の大ホール906席と中津市資料の898席（固定798席＋可動100席）は資料相違。差の理由は未確認。",
+            "verification": "source_discrepancy",
+            "sources": [
+              "https://www.city-nakatsu.jp/doc/2026022200011/file_contents/file_2026222012753_5.pdf#page=29",
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ]
+          },
+          {
+            "text": "マスター上のID 064「中津市文化会館」とID 066「中津文化会館」は同一現行施設情報を参照している可能性がある。登録上の関係は未確定のため、ID統合・削除・公演記録移動は行わない。",
+            "verification": "unverified",
+            "sources": [
+              "https://nakatsu-bunkakaikan.net/",
+              "https://www.zenkoubun.jp/search/hall_0441321.html"
+            ]
+          }
+        ],
+        "sourceNote": "大分県Stage 3。現行所在地は施設公式、建設年度・大ホール898席は中津市資料、開館日・小ホール250席・大ホール906席は公文協。座席数の差とID 064/066の登録関係は保留。"
       }
     },
     {
