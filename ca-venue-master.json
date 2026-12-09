@@ -33210,7 +33210,7 @@
       "id": "jp-chubu-093",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "愛知県芸術劇場 コンサートホール",
+      "name": "愛知県芸術劇場・コンサートホール",
       "aliases": [
         "愛知県芸術劇場 コンサートホール"
       ],
@@ -33285,7 +33285,7 @@
       "id": "jp-chubu-094",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "愛知県芸術劇場 小ホール",
+      "name": "愛知県芸術劇場・小ホール",
       "aliases": [
         "愛知県芸術劇場 小ホール"
       ],
@@ -33352,7 +33352,7 @@
       "id": "jp-chubu-095",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "愛知県芸術劇場 大ホール",
+      "name": "愛知県芸術劇場・大ホール",
       "aliases": [
         "愛知県芸術劇場 大ホール"
       ],
@@ -33772,11 +33772,12 @@
       "id": "jp-chubu-101",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "Niterra日本特殊陶業市民会館 ビレッジホール",
+      "name": "Niterra日本特殊陶業市民会館・ビレッジホール",
       "aliases": [
         "中京大学文化市民会館プルニエホール",
         "プルニエホール",
-        "名古屋市民会館 中ホール"
+        "名古屋市民会館 中ホール",
+        "Niterra日本特殊陶業市民会館 ビレッジホール"
       ],
       "sources": [
         "https://www.sundayfolk.com/info/sundy/105/"
@@ -34023,10 +34024,11 @@
       "id": "jp-chubu-104",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "Niterra日本特殊陶業市民会館 フォレストホール",
+      "name": "Niterra日本特殊陶業市民会館・フォレストホール",
       "aliases": [
         "日本特殊陶業市民会館 フォレストホール",
-        "名古屋市民会館 大ホール"
+        "名古屋市民会館 大ホール",
+        "Niterra日本特殊陶業市民会館 フォレストホール"
       ],
       "sources": [
         "https://www.city.nagoya.jp/kankou/bunka/1034457/1016004/1016032.html"
@@ -34332,7 +34334,7 @@
       "id": "jp-chubu-108",
       "prefecture": "愛知県",
       "municipality": "名古屋市",
-      "name": "名古屋国際会議場 センチュリーホール",
+      "name": "名古屋国際会議場・センチュリーホール",
       "aliases": [
         "名古屋センチュリーホール",
         "名古屋国際会議場 センチュリーホール"
