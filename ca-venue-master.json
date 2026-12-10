@@ -18089,7 +18089,8 @@
       "name": "J:COMホール八王子",
       "aliases": [
         "オリンパスホール八王子",
-        "J:COMホール八王子"
+        "J:COMホール八王子",
+        "八王子市民会館"
       ],
       "sources": [
         "https://www.hachiojibunka.or.jp/eventinfo/",
@@ -44904,9 +44905,10 @@
       "id": "jp-chugoku-shikoku-001",
       "prefecture": "鳥取県",
       "municipality": "鳥取市",
-      "name": "とりぎん文化会館 梨花ホール",
+      "name": "とりぎん文化会館・梨花ホール",
       "aliases": [
-        "とりぎん文化会館 梨花ホール"
+        "とりぎん文化会館 梨花ホール",
+        "とりぎん文化会館・梨花ホール"
       ],
       "sources": [
         "https://www.tottori-caf.or.jp/kenbun/facility/about/"
