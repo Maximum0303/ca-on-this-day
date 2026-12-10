@@ -22774,7 +22774,7 @@
       "id": "jp-kanto-sagami-women",
       "prefecture": "神奈川県",
       "municipality": "相模原市",
-      "name": "相模女子大",
+      "name": "相模女子大学",
       "aliases": [
         "相模女子大"
       ],
@@ -57393,9 +57393,10 @@
       "id": "jp-kanto-atomi-1981",
       "prefecture": "埼玉県",
       "municipality": "新座市",
-      "name": "跡見学園女子大学（新座キャンパス・暫定）",
+      "name": "跡見学園女子大学",
       "aliases": [
-        "跡見女子大"
+        "跡見女子大",
+        "跡見学園女子大学（新座キャンパス・暫定）"
       ],
       "sources": [
         "https://www.atomi.ac.jp/univ/about/philosophy/",
