@@ -51034,9 +51034,10 @@
       "id": "jp-kyushu-okinawa-008",
       "prefecture": "福岡県",
       "municipality": "福岡市",
-      "name": "グランド ハイアット福岡 ザ・グランド・ボールルーム",
+      "name": "グランド ハイアット 福岡・ザ・グランド・ボールルーム",
       "aliases": [
-        "グランド ハイアット福岡 ザ・グランド・ボールルーム"
+        "グランド ハイアット福岡 ザ・グランド・ボールルーム",
+        "グランド ハイアット 福岡・ザ・グランド・ボールルーム"
       ],
       "sources": [
         "https://www.grandhyattfukuoka.com/company/index.html"
@@ -51213,9 +51214,10 @@
       "id": "jp-kyushu-okinawa-011",
       "prefecture": "福岡県",
       "municipality": "筑後市",
-      "name": "サザンクス筑後 大ホール",
+      "name": "サザンクス筑後・大ホール",
       "aliases": [
-        "サザンクス筑後 大ホール"
+        "サザンクス筑後 大ホール",
+        "サザンクス筑後・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0401246.html"
@@ -51280,9 +51282,10 @@
       "id": "jp-kyushu-okinawa-012",
       "prefecture": "福岡県",
       "municipality": "中間市",
-      "name": "なかまハーモニーホール 大ホール",
+      "name": "なかまハーモニーホール・大ホール",
       "aliases": [
-        "なかまハーモニーホール 大ホール"
+        "なかまハーモニーホール 大ホール",
+        "なかまハーモニーホール・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0401247.html"
@@ -52772,9 +52775,11 @@
       "id": "jp-kyushu-okinawa-037",
       "prefecture": "福岡県",
       "municipality": "福岡市",
-      "name": "福岡市民会館 大ホール（旧施設）",
+      "name": "福岡市民会館・大ホール（旧施設）",
       "aliases": [
-        "福岡市民会館 大ホール"
+        "福岡市民会館 大ホール",
+        "福岡市民会館 大ホール（旧施設）",
+        "福岡市民会館・大ホール（旧施設）"
       ],
       "sources": [
         "https://www.fhs.co.jp/civichall/",
