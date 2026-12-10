@@ -33700,9 +33700,10 @@
       "id": "jp-chubu-100",
       "prefecture": "愛知県",
       "municipality": "大府市",
-      "name": "中京女子大学（現 至学館大学）",
+      "name": "中京女子大学",
       "aliases": [
-        "中京女子大"
+        "中京女子大",
+        "中京女子大学（現 至学館大学）"
       ],
       "sources": [
         "https://www.sgk.ac.jp/dousoukai/about/history.html",
