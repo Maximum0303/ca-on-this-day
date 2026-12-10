@@ -44903,10 +44903,9 @@
       "id": "jp-chugoku-shikoku-001",
       "prefecture": "鳥取県",
       "municipality": "鳥取市",
-      "name": "とりぎん文化会館・梨花ホール",
+      "name": "とりぎん文化会館 梨花ホール",
       "aliases": [
-        "とりぎん文化会館 梨花ホール",
-        "とりぎん文化会館・梨花ホール"
+        "とりぎん文化会館 梨花ホール"
       ],
       "sources": [
         "https://www.tottori-caf.or.jp/kenbun/facility/about/"
@@ -45694,10 +45693,11 @@
       "id": "jp-chugoku-shikoku-009",
       "prefecture": "島根県",
       "municipality": "益田市",
-      "name": "島根県芸術文化センター グラントワ 大ホール",
+      "name": "島根県芸術文化センター「グラントワ」・大ホール",
       "aliases": [
         "島根県芸術文化センター グラントワ 大ホール",
-        "島根県芸術文化センター「グラントワ」大ホール"
+        "島根県芸術文化センター「グラントワ」大ホール",
+        "島根県芸術文化センター「グラントワ」・大ホール"
       ],
       "sources": [
         "https://www.matsue-cvb.jp/grandtoit/"
