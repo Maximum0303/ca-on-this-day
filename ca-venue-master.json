@@ -47049,9 +47049,10 @@
       "id": "jp-chugoku-shikoku-024",
       "prefecture": "広島県",
       "municipality": "廿日市市",
-      "name": "はつかいち文化ホールさくらぴあ 大ホール",
+      "name": "はつかいち文化ホールさくらぴあ・大ホール",
       "aliases": [
-        "はつかいち文化ホールさくらぴあ 大ホール"
+        "はつかいち文化ホールさくらぴあ 大ホール",
+        "はつかいち文化ホールさくらぴあ・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0341131.html",
@@ -47198,11 +47199,13 @@
       "id": "jp-chugoku-shikoku-026",
       "prefecture": "広島県",
       "municipality": "福山市",
-      "name": "ふくやま芸術文化ホール（リーデンローズ） 大ホール",
+      "name": "ふくやま芸術文化ホール（リーデンローズ）・大ホール",
       "aliases": [
         "ふくやま芸術文化ホール リーデンローズ 大ホール",
         "ふくやまリーデンローズ 大ホール",
-        "リーデンローズ 大ホール"
+        "リーデンローズ 大ホール",
+        "ふくやま芸術文化ホール（リーデンローズ） 大ホール",
+        "ふくやま芸術文化ホール（リーデンローズ）・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0341128.html",
@@ -47356,9 +47359,10 @@
       "id": "jp-chugoku-shikoku-029",
       "prefecture": "広島県",
       "municipality": "広島市",
-      "name": "リーガロイヤルホテル広島 ロイヤルホール",
+      "name": "リーガロイヤルホテル広島・ロイヤルホール",
       "aliases": [
-        "リーガロイヤルホテル広島 ロイヤルホール"
+        "リーガロイヤルホテル広島 ロイヤルホール",
+        "リーガロイヤルホテル広島・ロイヤルホール"
       ],
       "sources": [
         "https://www.rihga.co.jp/hiroshima/company",
@@ -47579,9 +47583,11 @@
       "id": "jp-chugoku-shikoku-034",
       "prefecture": "広島県",
       "municipality": "広島市",
-      "name": "広島アステールプラザ 大ホール",
+      "name": "広島アステールプラザ・大ホール",
       "aliases": [
-        "広島アステールプラザ（大）"
+        "広島アステールプラザ（大）",
+        "広島アステールプラザ 大ホール",
+        "広島アステールプラザ・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0341109.html",
