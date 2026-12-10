@@ -52977,7 +52977,8 @@
       "municipality": "佐賀市",
       "name": "佐賀県体育館",
       "aliases": [
-        "佐賀県体育館"
+        "佐賀県体育館",
+        "市村記念体育館"
       ],
       "sources": [
         "https://www.san-ai-kai.jp/group/journal/scrap46.html",
@@ -53224,9 +53225,10 @@
       "id": "jp-kyushu-okinawa-042",
       "prefecture": "佐賀県",
       "municipality": "佐賀市",
-      "name": "佐賀城本丸歴史館",
+      "name": "佐賀県立佐賀城本丸歴史館",
       "aliases": [
-        "佐賀城本丸歴史館"
+        "佐賀城本丸歴史館",
+        "佐賀県立佐賀城本丸歴史館"
       ],
       "sources": [
         "https://saga-museum.jp/sagajou/about/history.html",
