@@ -49962,9 +49962,11 @@
       "id": "jp-chugoku-shikoku-075",
       "prefecture": "愛媛県",
       "municipality": "松山市",
-      "name": "愛媛県県民文化会館 メインホール",
+      "name": "愛媛県県民文化会館・メインホール",
       "aliases": [
-        "愛媛県県民文化会館メインホール"
+        "愛媛県県民文化会館メインホール",
+        "愛媛県県民文化会館 メインホール",
+        "愛媛県県民文化会館・メインホール"
       ],
       "sources": [
         "https://www.kenbun.jp/"
@@ -50111,9 +50113,10 @@
       "id": "jp-chugoku-shikoku-079",
       "prefecture": "愛媛県",
       "municipality": "松山市",
-      "name": "松山市民会館 大ホール",
+      "name": "松山市民会館・大ホール",
       "aliases": [
-        "松山市民会館 大ホール"
+        "松山市民会館 大ホール",
+        "松山市民会館・大ホール"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0381187.html"
