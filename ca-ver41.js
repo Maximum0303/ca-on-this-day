@@ -48,7 +48,7 @@ function state(e,reference=todayISO()){
    if(date<reference){
     if(broadcastSchedule(e))return {code:'broadcast_schedule',label:'放送日程確認済み',individuallyConfirmed:true};
     if(followUp(e))return {code:'review_closed',label:'事後確認終了（実施未確定）'};
-    if(isDocumentedBroadcast(e)&&elapsedDays(date,reference)>=7)return {code:'broadcast_schedule',label:'放送日程確認済み'};
+    if(isDocumentedBroadcast(e)&&elapsedDays(date,reference)>=2)return {code:'broadcast_schedule',label:'放送日程確認済み'};
     return {code:'review',label:'開催日経過・実施確認待ち'};
    }
    if(date===reference)return {code:'scheduled',label:'本日開催予定（実施未確認）'};
@@ -78,7 +78,7 @@ function styleBadge(b,view){
  b.classList.toggle('ca41-needs-review',view.code==='review');
  b.classList.toggle('ca2211-followup-closed',view.code==='review_closed');
  b.classList.toggle('ca241-broadcast-schedule',view.code==='broadcast_schedule');
- b.title=view.code==='review'?'日付が経過したことのみ判定。開催実施を確認した意味ではありません。':view.code==='review_closed'?'確認作業を終了した区分であり、実際に開催されたことを確認したものではありません。':view.code==='broadcast_schedule'?(view.individuallyConfirmed?'個別に放送日程を確認。実際の放送実施は未確認。':'資料により放送日程を確認。放送予定日から7日経過したため追加確認待ちの対象外。実際の放送は未確定。'):'';
+ b.title=view.code==='review'?'日付が経過したことのみ判定。開催実施を確認した意味ではありません。':view.code==='review_closed'?'確認作業を終了した区分であり、実際に開催されたことを確認したものではありません。':view.code==='broadcast_schedule'?(view.individuallyConfirmed?'個別に放送日程を確認。実際の放送実施は未確認。':'資料により放送日程を確認。放送予定日から2日経過したため追加確認待ちの対象外。実際の放送は未確定。'):'';
 }
 function patchResult(){
  const root=$('results');if(!root)return;
@@ -156,7 +156,7 @@ if(browse&&!$('ca41-review')){
  section.setAttribute('aria-label','開催実施の確認待ち');
  section.innerHTML=`<div class="ca41-review-head"><div><span class="kicker">SCHEDULE FOLLOW-UP</span><h3>開催日が過ぎた予定の確認</h3></div><strong id="ca41-review-count"></strong></div>
  <p>日付だけでは実施・延期・中止を判断できません。<strong>元の開催予定記録はそのまま維持</strong>し、「追加確認が必要」と「事後確認を終了（実施未確定）」を区別します。後者は、開催したことを意味しません。</p>
- <p class="ca241-broadcast-help">出典のあるテレビ・ラジオ放送（初回・総集編・特別番組・再放送など）は、原則として放送予定日から7日経過すると「放送日程確認済み」として確認待ちから外します。個別に日程を確認した記録は、その確認に基づいて分類します。実際の放送は未確定です。元の登録状態・資料・日付は維持します。登録された中止・延期・変更情報があるものや収録日などは個別確認します。</p>
+ <p class="ca241-broadcast-help">出典のあるテレビ・ラジオ放送（初回・総集編・特別番組・再放送など）は、原則として放送予定日の翌々日（2日経過）になると「放送日程確認済み」として確認待ちから外します。個別に日程を確認した記録は、その確認に基づいて分類します。実際の放送は未確定です。元の登録状態・資料・日付は維持します。登録された中止・延期・変更情報があるものや収録日などは個別確認します。</p>
  <details id="ca41-review-details"><summary>実施確認待ちの記録を表示 <span id="ca245-pending-count"></span></summary><p class="ca245-preview-note">最新5件まで表示します。</p><ol id="ca41-review-items"></ol><button type="button" id="ca41-review-more" class="btn btn-ghost" hidden>さらに表示</button></details>
  <details id="ca41-closed-details" class="ca2211-review-closed"><summary>事後確認を終了した記録（実施未確定） <span id="ca41-closed-count"></span></summary><p>開催後の実施報告が通常出ないイベントなど、追加調査をいったん終了した記録です。開催告知の確認と実際の開催確認は異なります。新しい根拠が見つかれば分類を見直します。</p><p class="ca245-preview-note">最新5件まで表示します。</p><ol id="ca41-closed-items"></ol><button type="button" id="ca245-closed-more" class="btn btn-ghost" hidden>全件を見る</button></details>
  <details id="ca245-broadcast-details"><summary>放送日程確認済みの記録 <span id="ca245-broadcast-count"></span></summary><p>放送日程の確認を終えた番組です。実際の放送実績を確定したものではありません。</p><p class="ca245-preview-note">最新5件まで表示します。</p><ol id="ca245-broadcast-items"></ol><button type="button" id="ca245-broadcast-more" class="btn btn-ghost" hidden>全件を見る</button></details>
@@ -222,7 +222,7 @@ function patchIndividualDetail(){
   add('確認日',String(follow.reviewedAt||'未設定'));
   add('終了理由',String(follow.reason||'理由の記録なし'));
  }else if(view.code==='broadcast_schedule'){
-  add('確認作業',view.individuallyConfirmed?'放送日程確認済み（個別確認）':'放送日程確認済み（7日経過により追加確認待ちの対象外）');
+  add('確認作業',view.individuallyConfirmed?'放送日程確認済み（個別確認）':'放送日程確認済み（2日経過により追加確認待ちの対象外）');
  }else{
   add('確認作業','追加の実施確認が必要');
  }
