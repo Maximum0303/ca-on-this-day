@@ -54354,7 +54354,9 @@
       "municipality": "熊本市",
       "name": "熊本市民会館（ホール指定なし）",
       "aliases": [
-        "熊本市民会館"
+        "熊本市民会館",
+        "市民会館シアーズホーム夢ホール",
+        "熊本市民会館（ホール指定なし）"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0431289.html",
@@ -54528,9 +54530,10 @@
       "id": "jp-kyushu-okinawa-056",
       "prefecture": "熊本県",
       "municipality": "熊本市",
-      "name": "熊本城ホール メインホール",
+      "name": "熊本城ホール・メインホール",
       "aliases": [
-        "熊本城ホール メインホール"
+        "熊本城ホール メインホール",
+        "熊本城ホール・メインホール"
       ],
       "sources": [
         "https://www.city.kumamoto.jp/kiji0035599/",
@@ -54624,9 +54627,10 @@
       "id": "jp-kyushu-okinawa-058",
       "prefecture": "熊本県",
       "municipality": "人吉市",
-      "name": "人吉カルチャーパレス",
+      "name": "人吉市カルチャーパレス",
       "aliases": [
-        "人吉カルチャーパレス"
+        "人吉カルチャーパレス",
+        "人吉市カルチャーパレス"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0431297.html"
