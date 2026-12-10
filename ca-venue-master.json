@@ -56647,7 +56647,8 @@
       "municipality": "北谷町",
       "name": "ライブハウスモッズ",
       "aliases": [
-        "ライブハウスモッズ"
+        "ライブハウスモッズ",
+        "ライブハウス モッズ"
       ],
       "sources": [
         "https://chatantourism.com/spot/livehouse-mods/",
@@ -56798,9 +56799,10 @@
       "id": "jp-kyushu-okinawa-091",
       "prefecture": "沖縄県",
       "municipality": "宜野湾市",
-      "name": "沖縄コンベンションセンター 展示棟",
+      "name": "沖縄コンベンションセンター・展示棟",
       "aliases": [
-        "沖縄コンベンションセンター 展示棟"
+        "沖縄コンベンションセンター 展示棟",
+        "沖縄コンベンションセンター・展示棟"
       ],
       "sources": [
         "https://www.bunka.go.jp/kindai/kenzoubutsu/research/okinawa/024/index.html",
@@ -56889,9 +56891,11 @@
       "id": "jp-kyushu-okinawa-092",
       "prefecture": "沖縄県",
       "municipality": "宜野湾市",
-      "name": "沖縄コンベンションセンター 劇場棟（登録名：沖縄コンベンション劇場）",
+      "name": "沖縄コンベンションセンター・劇場棟（登録名：沖縄コンベンション劇場）",
       "aliases": [
-        "沖縄コンベンション劇場"
+        "沖縄コンベンション劇場",
+        "沖縄コンベンションセンター 劇場棟（登録名：沖縄コンベンション劇場）",
+        "沖縄コンベンションセンター・劇場棟（登録名：沖縄コンベンション劇場）"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0471396.html",
@@ -57262,9 +57266,10 @@
       "id": "jp-kyushu-okinawa-098",
       "prefecture": "沖縄県",
       "municipality": "那覇市",
-      "name": "那覇文化芸術劇場なはーと 大劇場",
+      "name": "那覇文化芸術劇場なはーと・大劇場",
       "aliases": [
-        "那覇文化芸術劇場なはーと 大劇場"
+        "那覇文化芸術劇場なはーと 大劇場",
+        "那覇文化芸術劇場なはーと・大劇場"
       ],
       "sources": [
         "https://www.city.naha.okinawa.jp/kankou-bunka/bunkasinkou/1007403/1003541.html",
