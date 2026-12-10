@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -104356,126 +104356,156 @@
       "date": "2027-05-22",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "有明アリーナ",
       "prefecture": "東京都",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場16:30／開演17:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年5月22日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。"
+      "description": "2027年5月22日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。開場16:30／開演17:30。",
+      "startTime": "17:30"
     },
     {
       "id": "v41-2027-aska-arena-002",
       "date": "2027-05-23",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "有明アリーナ",
       "prefecture": "東京都",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場15:30／開演16:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年5月23日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。"
+      "description": "2027年5月23日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。開場15:30／開演16:30。",
+      "startTime": "16:30"
     },
     {
       "id": "v41-2027-aska-arena-003",
       "date": "2027-06-05",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "IGアリーナ",
       "prefecture": "愛知県",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場16:00／開演17:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年6月5日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。"
+      "description": "2027年6月5日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。開場16:00／開演17:30。",
+      "startTime": "17:30"
     },
     {
       "id": "v41-2027-aska-arena-004",
       "date": "2027-06-06",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "IGアリーナ",
       "prefecture": "愛知県",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場15:00／開演16:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年6月6日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。"
+      "description": "2027年6月6日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。開場15:00／開演16:30。",
+      "startTime": "16:30"
     },
     {
       "id": "v41-2027-aska-arena-005",
       "date": "2027-06-19",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場16:30／開演17:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年6月19日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。"
+      "description": "2027年6月19日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。開場16:30／開演17:30。",
+      "startTime": "17:30"
     },
     {
       "id": "v41-2027-aska-arena-006",
       "date": "2027-06-20",
       "artist": "ASKA",
       "category": "live",
-      "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA",
+      "title": "ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA",
       "status": "scheduled",
       "verification": "primary",
       "tourId": "aska-lock-on-plus-arena-2027",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
       "country": "日本",
-      "note": "2026年10月25日の公式発表で日程・会場を確認。開演時刻は当該発表では未記載。",
+      "note": "ASKA公式特設ページ掲載。開場15:30／開演16:30。公演実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on PLUS in ARENA開催発表",
           "url": "https://www.fellows.tokyo/news/detail/787"
+        },
+        {
+          "label": "ASKA公式：Lock-on PLUS in ARENA特設ページ",
+          "url": "https://www.fellows.tokyo/feature/lock_on_plus_2027"
         }
       ],
-      "description": "2027年6月20日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。"
+      "description": "2027年6月20日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。開場15:30／開演16:30。",
+      "startTime": "16:30"
     },
     {
       "id": "chage-2027-hosomichi-007",
