@@ -15193,7 +15193,9 @@
       "prefecture": "東京都",
       "municipality": "八王子市",
       "name": "八王子市民会館",
-      "aliases": [],
+      "aliases": [
+        "八王子市民会館"
+      ],
       "sources": [
         "https://www.city.hachioji.tokyo.jp/shisei/001/001/019/p026793_d/fil/9801shishi.pdf",
         "https://hachioji.keizai.biz/headline/1144/"
@@ -18087,8 +18089,7 @@
       "name": "J:COMホール八王子",
       "aliases": [
         "オリンパスホール八王子",
-        "J:COMホール八王子",
-        "八王子市民会館"
+        "J:COMホール八王子"
       ],
       "sources": [
         "https://www.hachiojibunka.or.jp/eventinfo/",
