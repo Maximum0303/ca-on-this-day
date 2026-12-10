@@ -52864,9 +52864,11 @@
       "id": "jp-kyushu-okinawa-038",
       "prefecture": "佐賀県",
       "municipality": "佐賀市",
-      "name": "ミズ ウェルビーホール（佐賀市文化会館）",
+      "name": "ミズ ウェルビー ホール（佐賀市文化会館）",
       "aliases": [
-        "ミズ ウェルビーホール（佐賀市文化会館）"
+        "ミズ ウェルビーホール（佐賀市文化会館）",
+        "ミズ ウェルビー ホール",
+        "佐賀市文化会館"
       ],
       "sources": [
         "https://www.zenkoubun.jp/search/hall_0411254.html"
@@ -56046,7 +56048,8 @@
       "municipality": "鹿児島市",
       "name": "川商ホール（鹿児島市民文化ホール・ホール指定なし）",
       "aliases": [
-        "鹿児島市民文化ホール"
+        "鹿児島市民文化ホール",
+        "川商ホール"
       ],
       "sources": [
         "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
@@ -56107,7 +56110,8 @@
       "aliases": [
         "鹿児島市民文化ホール第2ホール",
         "川商ホール 第2ホール（旧 鹿児島市民文化ホール）",
-        "川商ホール・第2ホール（旧 鹿児島市民文化ホール）"
+        "川商ホール・第2ホール（旧 鹿児島市民文化ホール）",
+        "川商ホール 第2ホール"
       ],
       "sources": [
         "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
@@ -56200,7 +56204,8 @@
         "川商ホール（鹿児島市民文化ホール）第一",
         "川商ホール 第一ホール（鹿児島市民文化ホール）",
         "川商ホール 第1ホール（鹿児島市民文化ホール）",
-        "川商ホール・第1ホール（鹿児島市民文化ホール）"
+        "川商ホール・第1ホール（鹿児島市民文化ホール）",
+        "川商ホール 第1ホール"
       ],
       "sources": [
         "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shisetsu/bunka/002.html"
