@@ -11359,7 +11359,23 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。旧館と現建物の沿革を区別。現建物の竣工日・開館日・設計者・ホール席数は施設公式資料で確認。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。旧館と現建物の沿革を区別。現建物の竣工日・開館日・設計者・ホール席数は施設公式資料で確認。",
+        "coordinates": null,
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点",
+            "datum": "不明",
+            "latitude": 35.85784,
+            "longitude": 139.65228,
+            "sourceUrl": "https://www.event-tenki.com/takasago-saitama/",
+            "supportingUrl": "https://www.saf.or.jp/saitama/access/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "高砂3-1-4一致。座標欄の値。公式アクセスは住所照合のみ。",
+            "reviewDecision": "所在地と会場の同定はできるが、座標の直接根拠が二次資料中心のため、現段階では公開用確定座標にしない。"
+          }
+        ]
       },
       "name_kana": "さいたまかいかん"
     },
@@ -11560,7 +11576,16 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。開館時期は運営者資料（1985年6月）と公文協（1985-08-01）で相違。2027-06-01休館は予定情報。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館時期は運営者資料（1985年6月）と公文協（1985-08-01）で相違。2027-06-01休館は予定情報。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 35.843523,
+          "longitude": 139.663484,
+          "datum": "不明",
+          "positionType": "避難場所としての施設代表点",
+          "sourceUrl": "https://opd.opendata-japan.com/facility_and_place_v5s?facility_id=GV-IHCP-JAZF-HFES",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "さいたましぶんかせんたー"
     },
@@ -11882,7 +11907,16 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。市資料・公文協資料で所在地、着工・竣工・開館、客席数を確認。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。市資料・公文協資料で所在地、着工・竣工・開館、客席数を確認。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 35.8174423,
+          "longitude": 139.6763654,
+          "datum": "世界測地系（表示）",
+          "positionType": "施設代表点",
+          "sourceUrl": "https://mapfan.com/spots/SC3AH%2CJ%2CNB",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "とだしぶんかかいかん"
     },
@@ -12176,7 +12210,16 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・住所・席数は公文協／施設資料。休館は越谷市の将来方針で、具体日程未確定。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・住所・席数は公文協／施設資料。休館は越谷市の将来方針で、具体日程未確定。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 35.873828,
+          "longitude": 139.7922972,
+          "datum": "世界測地系（表示）",
+          "positionType": "施設単位の代表点",
+          "sourceUrl": "https://mapfan.com/spots/SC3AH,J,700",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "こしがやこみゅにてぃせんたー（さんしてぃほーる）"
     },
@@ -12297,7 +12340,16 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・所在地・起工／竣工は市・施設資料、公文協の席数情報を照合。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館日・所在地・起工／竣工は市・施設資料、公文協の席数情報を照合。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 35.853343,
+          "longitude": 139.884798,
+          "datum": "不明",
+          "positionType": "施設代表点",
+          "sourceUrl": "https://www.navitime.co.jp/poi?spot=02301-e00093",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "みさとしぶんかかいかん"
     },
@@ -12862,7 +12914,16 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。開館・竣工・改修休館／再開を公式資料で確認。キューブホールはステージ迫りの使用条件によって318席／342席の差がある。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。開館・竣工・改修休館／再開を公式資料で確認。キューブホールはステージ迫りの使用条件によって318席／342席の差がある。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 35.800687,
+          "longitude": 139.472995,
+          "datum": "不明",
+          "positionType": "複合施設代表点",
+          "sourceUrl": "https://www.navitime.co.jp/poi?spot=02301-e00053",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "ところざわしみんぶんかせんたー みゅーず"
     },
@@ -12921,7 +12982,23 @@
             ]
           }
         ],
-        "sourceNote": "施設情報初回点検（2026-12-01）。百貨店公式施設案内・フロアガイドで8階のカトレアホールと用途を確認。開設時期・客席数は未確認。"
+        "sourceNote": "施設情報初回点検（2026-12-01）。百貨店公式施設案内・フロアガイドで8階のカトレアホールと用途を確認。開設時期・客席数は未確認。",
+        "coordinates": null,
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "百貨店建物の平面代表点",
+            "datum": "不明",
+            "latitude": 36.145972,
+            "longitude": 139.382028,
+            "sourceUrl": "https://ja.wikid.org/%E5%85%AB%E6%9C%A8%E6%A9%8B%E7%99%BE%E8%B2%A8%E5%BA%97",
+            "supportingUrl": "https://www.yagihashi.co.jp/floor/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "仲町74。公式フロアガイドで8階カトレアホールを確認。ホール内部の座標ではない。",
+            "reviewDecision": "所在地と会場の同定はできるが、座標の直接根拠が二次資料中心のため、現段階では公開用確定座標にしない。"
+          }
+        ]
       },
       "name_kana": "やぎはしひゃっかてん・かとれあほーる"
     },
