@@ -1231,7 +1231,16 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 42.9191,
+          "longitude": 143.198,
+          "datum": "不明",
+          "positionType": "公式アクセスマップ指定点",
+          "sourceUrl": "https://www.pmf.or.jp/jp/venue/obihiro/",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "おびひろしみんぶんかほーる"
     },
@@ -1698,7 +1707,16 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 43.0150186,
+          "longitude": 141.4100053,
+          "datum": "不明",
+          "positionType": "公式アクセスマップ指定点",
+          "sourceUrl": "https://www.sapporo-dome.co.jp/access/",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "だいわはうす ぷれみすとどーむ（さっぽろどーむ）"
     },
