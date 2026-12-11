@@ -643,7 +643,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "Googleマップ施設登録点",
+            "datum": "不明",
+            "latitude": 41.7830086,
+            "longitude": 140.7840424,
+            "sourceUrl": "https://www.google.com/maps/place/函館サーモン・まるなまホール/@41.783009,140.784042,1621m/data=!3m1!1e3!4m6!3m5!1s0x5f9ef48d36efa061:0x798eacbced9f9b72!8m2!3d41.7830086!4d140.7840424!16s%2Fg%2F11bc6yxmw_",
+            "supportingUrl": "https://www.mapion.co.jp/phonebook/M13007/01202/0010123456-001/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "公式サイトの「マップを開く」から遷移したGoogleマップ施設ページの !3d / !4d に記録された施設位置。住所（函館市湯川町1丁目32番1号）と施設名が一致。",
+            "reviewDecision": "施設登録点として有力な候補。航空写真・建物位置を次段階で照合するまで公開用確定座標にはしない。"
+          }
+        ]
       },
       "name_kana": "はこだてさーもん・まるなまほーる（はこだてしみんかいかん）"
     },
@@ -937,7 +952,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点",
+            "datum": "不明",
+            "latitude": 43.01028,
+            "longitude": 144.37278,
+            "sourceUrl": "https://wikipedia-is-dead.com/wiki/釧路市民文化会館",
+            "supportingUrl": "https://www.kushiro-bunka.or.jp/kaikan/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "釧路市民文化会館／コーチャンフォー釧路文化ホールの座標として北緯43度0分37秒・東経144度22分22秒の記載。住所は治水町12-10でGoogle Maps施設検索結果と一致。",
+            "reviewDecision": "施設名・住所の同一性は確認できるが、座標根拠が二次資料のため provisional。"
+          }
+        ]
       },
       "name_kana": "こーちゃんふぉーくしろぶんかほーる（くしろしみんぶんかかいかん）"
     },
@@ -1548,7 +1578,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点",
+            "datum": "不明",
+            "latitude": 43.049355,
+            "longitude": 141.35319,
+            "sourceUrl": "https://www.navitime.co.jp/poi?spot=02301-e00152",
+            "supportingUrl": "https://www.zepp.co.jp/hall/sapporo/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "NAVITIMEの施設ページに緯度経度が明記。住所は札幌市中央区南9条西4-4でZepp Sapporo公式案内と一致。",
+            "reviewDecision": "施設同定と座標記載は一致。建物航空写真との照合前のため provisional とし、公開用確定座標にはしない。"
+          }
+        ]
       },
       "name_kana": "ぜっぷさっぽろ"
     },
@@ -3285,7 +3330,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点",
+            "datum": "不明",
+            "latitude": 43.0651,
+            "longitude": 141.3601,
+            "sourceUrl": "https://tixvoy.com/en/venues/cube-garden",
+            "supportingUrl": "https://www.cubegarden.com/access/",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "会場情報ページに座標43.0651, 141.3601の記載。住所（札幌市中央区北2条東3丁目2-5）はGoogle Maps施設登録および会場公式アクセスと一致。",
+            "reviewDecision": "住所・施設の同一性は確認。座標の一次根拠と建物位置の照合が未了のため provisional。"
+          }
+        ]
       },
       "name_kana": "きゅーぶがーでん"
     },
