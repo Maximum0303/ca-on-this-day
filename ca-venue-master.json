@@ -1932,7 +1932,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 43.7982106,
+            "longitude": 143.8898444,
+            "sourceUrl": "https://mapfan.com/spots/SC3AH%2CJ%2CG0",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "北ガス市民ホール（北見市民会館）の名称でMapFanに登録。公式愛称・旧称と一致。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "きたがすしみんほーる（きたみしみんかいかん）"
     },
@@ -2127,7 +2142,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 43.027417,
+            "longitude": 141.4125,
+            "sourceUrl": "https://www.wikipedia-is-dead.com/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E7%94%A3%E6%A5%AD%E5%85%B1%E9%80%B2%E4%BC%9A%E5%A0%B4",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "旧北海道立産業共進会場（月寒グリーンドーム）の座標として掲載。旧施設の敷地位置候補。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "ほっかいどうりつさんぎょうきょうしんかいじょう（つきさむぐりーんどーむ）"
     },
@@ -2312,7 +2342,22 @@
           }
         ],
         "otherFacts": [],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 44.3566786,
+            "longitude": 143.352575,
+            "sourceUrl": "https://arealog.net/671661/",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "紋別市民会館の施設位置として掲載された基本座標。範囲座標の中心値。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "もんべつしみんかいかん・だいほーる"
     },
@@ -2471,7 +2516,22 @@
           }
         ],
         "otherFacts": [],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 42.9172506,
+            "longitude": 143.2006454,
+            "sourceUrl": "https://mapfan.com/spots/SCAQC%2CJ%2C7SGH0W",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "とかちプラザのMapFan施設座標。公式資料で2階にレインボーホールがあることを確認。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "とかちぷらざ・れいんぼーほーる"
     },
@@ -2564,7 +2624,22 @@
           }
         ],
         "otherFacts": [],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 43.1997275,
+            "longitude": 140.998005,
+            "sourceUrl": "https://arealog.net/671711/",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "小樽市民センター（マリンホール）、色内2-13-5の掲載座標。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "おたるしみんせんたー・まりんほーる"
     },
@@ -3165,7 +3240,22 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinateAudits": [
+          {
+            "status": "provisional",
+            "positionType": "施設代表点（候補）",
+            "datum": "不明",
+            "latitude": 43.063287,
+            "longitude": 141.355598,
+            "sourceUrl": "https://www.navitime.co.jp/poi?spot=02301-r072548",
+            "verifiedAt": "2026-12-11",
+            "mapImageVerified": false,
+            "publicDisplay": false,
+            "evidence": "札幌市中央区北1条西1丁目・札幌市民交流プラザ4Fの施設情報と一致。NAVITIME掲載の施設座標。",
+            "reviewDecision": "施設名・所在地に対応する座標候補を取得。地図画像・建物範囲との照合前のため、公開用確定座標にはせず候補として保持。"
+          }
+        ]
       },
       "name_kana": "さっぽろぶんかげいじゅつげきじょう ひたる"
     },
