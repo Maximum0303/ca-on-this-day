@@ -469,7 +469,16 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 43.775676224914804,
+          "longitude": 142.36070036888123,
+          "datum": "不明",
+          "positionType": "公式アクセスマップ指定点",
+          "sourceUrl": "https://maps.google.co.jp/maps?ll=43.775676224914804%2C142.36070036888122&z=17",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "あさひかわしこうかいどう"
     },
@@ -1360,7 +1369,16 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 43.77228073381415,
+          "longitude": 142.36545733386845,
+          "datum": "不明",
+          "positionType": "公式アクセスマップ指定点",
+          "sourceUrl": "https://maps.google.co.jp/maps?ll=43.77228073381415%2C142.36545733386845&z=17",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "あさひかわしみんぶんかかいかん"
     },
@@ -2143,7 +2161,16 @@
             ]
           }
         ],
-        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。"
+        "sourceNote": "北海道 Ver.4.1 施設情報点検（累積監査 Round 1–7）。旧施設情報スキーマ Ver.1.0 の確認結果を、現行 Ver.4.0.0 公開画面の施設表示形式へ変換。個々の事実の確認区分と出典URLを保持。座標・既存note・sources・verification・aliases・公演記録・ID・配列順は変更対象外。",
+        "coordinates": {
+          "status": "confirmed",
+          "latitude": 43.7601113,
+          "longitude": 142.35101540000002,
+          "datum": "不明",
+          "positionType": "公式アクセスマップ指定点",
+          "sourceUrl": "https://maps.google.co.jp/maps?ll=43.7601113%2C142.35101540000002&z=15",
+          "verifiedAt": "2026-12-11"
+        }
       },
       "name_kana": "あさひかわしたいせつくりすたるほーる"
     },
