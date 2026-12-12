@@ -104578,19 +104578,19 @@
       "date": "2026-12-12",
       "artist": "ASKA",
       "category": "media",
-      "title": "和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」コメント出演",
-      "status": "recorded",
+      "title": "和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」コメント出演予定",
+      "status": "scheduled",
       "verification": "primary",
       "broadcastStation": "和歌山放送",
       "startTime": "16:35",
-      "note": "番組放送時間は16:00～17:00。ASKAのコメントは16:35頃オンエア予定として告知。出演時刻は「頃」のため概時刻。",
+      "note": "番組放送時間は16:00～17:00。ASKAのコメントは16:35頃オンエア予定として告知。出演時刻は「頃」のため概時刻。放送・出演の実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式Fellows｜出演告知",
           "url": "https://www.fellows.tokyo/news/detail/824"
         }
       ],
-      "description": "2026年12月12日、和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」にASKAがコメント出演。番組は16:00～17:00に放送され、コメントは16:35頃オンエア予定と告知された。"
+      "description": "2026年12月12日、和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」にASKAがコメント出演する予定。番組は16:00～17:00に放送され、コメントは16:35頃オンエア予定と告知された。"
     },
     {
       "id": "media-aska-lock-on-radio-3-youtube",
@@ -104598,9 +104598,9 @@
       "artist": "ASKA",
       "category": "media",
       "title": "YouTubeラジオ「ASKA Lock-on Radio」第3回配信",
-      "status": "recorded",
+      "status": "scheduled",
       "verification": "primary",
-      "note": "公式告知にて確認。20:00公開。",
+      "note": "公式告知にて確認。20:00公開予定。配信の実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式｜個別放送案内",
@@ -104611,7 +104611,7 @@
           "url": "https://youtu.be/8I_IQmwopmM"
         }
       ],
-      "description": "2026年12月12日、ASKAのYouTubeラジオ番組「ASKA Lock-on Radio」第3回が20:00に配信された。",
+      "description": "2026年12月12日20:00、ASKAのYouTubeラジオ番組「ASKA Lock-on Radio」第3回が配信される予定。",
       "streamType": "recorded_audio",
       "streamAccess": "free",
       "streamPart": "main",
@@ -104626,10 +104626,10 @@
       "artist": "ASKA",
       "category": "media",
       "title": "YouTubeラジオ「ASKA Lock-on Radio」Fellows限定版 #3（アフタートーク）",
-      "status": "recorded",
+      "status": "scheduled",
       "verification": "primary",
-      "description": "「ASKA Lock-on Radio」第3回のFellows会員限定アフタートーク。公式案内では21:00から公開。",
-      "note": "公式公開案内に基づく記録。会員限定コンテンツ。",
+      "description": "「ASKA Lock-on Radio」第3回のFellows会員限定アフタートーク。公式案内では2026年12月12日21:00から公開予定。",
+      "note": "公式公開案内に基づく記録。会員限定コンテンツ。21:00公開予定。公開の実施は未確認。",
       "streamType": "recorded_audio",
       "streamAccess": "fanclub",
       "streamPart": "aftertalk",
