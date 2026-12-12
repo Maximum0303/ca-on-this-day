@@ -101926,7 +101926,8 @@
           "label": "ASKA公式配信案内",
           "url": "https://www.fellows.tokyo/blog/detail/1507/"
         }
-      ]
+      ],
+      "archiveStatus": "yes"
     },
     {
       "id": "v16-0083",
@@ -102451,7 +102452,8 @@
           "label": "ASKA公式配信案内",
           "url": "https://www.fellows.tokyo/news/detail/799"
         }
-      ]
+      ],
+      "archiveStatus": "yes"
     },
     {
       "id": "v16-0106",
@@ -102479,7 +102481,8 @@
       "streamGroupId": "aska-lock-on-radio-2",
       "streamPlatform": "YouTube（ASKA Official Channel）",
       "streamUrl": "https://youtu.be/gGnZNlx6L1A",
-      "startTime": "20:00"
+      "startTime": "20:00",
+      "archiveStatus": "yes"
     },
     {
       "id": "media-2026-20261113-shinsengumi-part2-jidaigeki",
@@ -104582,16 +104585,15 @@
       "status": "scheduled",
       "verification": "primary",
       "broadcastStation": "和歌山放送",
-      "startTime": "16:00",
-      "note": "番組全体の放送時間は16:00～17:00。ASKAのコメントは16:35頃オンエア予定として告知。出演時刻は「頃」のため概時刻。放送・出演の実施は未確認。",
+      "startTime": "16:35",
+      "note": "番組放送時間は16:00～17:00。ASKAのコメントは16:35頃オンエア予定として告知。出演時刻は「頃」のため概時刻。放送・出演の実施は未確認。",
       "sources": [
         {
           "label": "ASKA公式Fellows｜出演告知",
           "url": "https://www.fellows.tokyo/news/detail/824"
         }
       ],
-      "description": "2026年12月12日、和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」にASKAがコメント出演する予定。番組全体は16:00～17:00に放送され、ASKAのコメントは16:35頃オンエア予定と告知された。",
-      "endTime": "17:00"
+      "description": "2026年12月12日、和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」にASKAがコメント出演する予定。番組は16:00～17:00に放送され、コメントは16:35頃オンエア予定と告知された。"
     },
     {
       "id": "media-aska-lock-on-radio-3-youtube",
@@ -104619,7 +104621,8 @@
       "streamGroupId": "aska-lock-on-radio-3",
       "streamPlatform": "YouTube（ASKA Official Channel）",
       "streamUrl": "https://youtu.be/8I_IQmwopmM",
-      "startTime": "20:00"
+      "startTime": "20:00",
+      "archiveStatus": "yes"
     },
     {
       "id": "media-aska-lock-on-radio-3-fellows",
@@ -104643,7 +104646,8 @@
           "label": "ASKA公式配信案内",
           "url": "https://www.fellows.tokyo/news/detail/823"
         }
-      ]
+      ],
+      "archiveStatus": "yes"
     }
   ],
   "siteVersion": "2.9.30"
