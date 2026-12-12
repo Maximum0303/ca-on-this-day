@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-12",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -104572,6 +104572,77 @@
       "prefecture": "宮城県",
       "venue": "Rensa",
       "description": "2027年7月24日、RensaでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第104回にあたる。"
+    },
+    {
+      "id": "media-2026-20261212-aska-wbs-yuyu-music",
+      "date": "2026-12-12",
+      "artist": "ASKA",
+      "category": "media",
+      "title": "和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」コメント出演",
+      "status": "recorded",
+      "verification": "primary",
+      "broadcastStation": "和歌山放送",
+      "startTime": "16:35",
+      "note": "番組放送時間は16:00～17:00。ASKAのコメントは16:35頃オンエア予定として告知。出演時刻は「頃」のため概時刻。",
+      "sources": [
+        {
+          "label": "ASKA公式Fellows｜出演告知",
+          "url": "https://www.fellows.tokyo/news/detail/824"
+        }
+      ],
+      "description": "2026年12月12日、和歌山放送「Let's Enjoy! ゆうゆうミュージック♪」にASKAがコメント出演。番組は16:00～17:00に放送され、コメントは16:35頃オンエア予定と告知された。"
+    },
+    {
+      "id": "media-aska-lock-on-radio-3-youtube",
+      "date": "2026-12-12",
+      "artist": "ASKA",
+      "category": "media",
+      "title": "YouTubeラジオ「ASKA Lock-on Radio」第3回配信",
+      "status": "recorded",
+      "verification": "primary",
+      "note": "公式告知にて確認。20:00公開。",
+      "sources": [
+        {
+          "label": "ASKA公式｜個別放送案内",
+          "url": "https://www.fellows.tokyo/news/detail/823"
+        },
+        {
+          "label": "YouTube公式番組",
+          "url": "https://youtu.be/8I_IQmwopmM"
+        }
+      ],
+      "description": "2026年12月12日、ASKAのYouTubeラジオ番組「ASKA Lock-on Radio」第3回が20:00に配信された。",
+      "streamType": "recorded_audio",
+      "streamAccess": "free",
+      "streamPart": "main",
+      "streamGroupId": "aska-lock-on-radio-3",
+      "streamPlatform": "YouTube（ASKA Official Channel）",
+      "streamUrl": "https://youtu.be/8I_IQmwopmM",
+      "startTime": "20:00"
+    },
+    {
+      "id": "media-aska-lock-on-radio-3-fellows",
+      "date": "2026-12-12",
+      "artist": "ASKA",
+      "category": "media",
+      "title": "YouTubeラジオ「ASKA Lock-on Radio」Fellows限定版 #3（アフタートーク）",
+      "status": "recorded",
+      "verification": "primary",
+      "description": "「ASKA Lock-on Radio」第3回のFellows会員限定アフタートーク。公式案内では21:00から公開。",
+      "note": "公式公開案内に基づく記録。会員限定コンテンツ。",
+      "streamType": "recorded_audio",
+      "streamAccess": "fanclub",
+      "streamPart": "aftertalk",
+      "streamGroupId": "aska-lock-on-radio-3",
+      "streamPlatform": "Fellows公式サイト",
+      "streamUrl": "https://www.fellows.tokyo/movies/list/5/0/",
+      "startTime": "21:00",
+      "sources": [
+        {
+          "label": "ASKA公式配信案内",
+          "url": "https://www.fellows.tokyo/news/detail/823"
+        }
+      ]
     }
   ],
   "siteVersion": "2.9.30"
