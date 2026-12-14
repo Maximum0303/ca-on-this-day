@@ -103927,7 +103927,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-02-05",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）／ドリンク代別途。2026年12月8日確認。開催前の公演予定。",
@@ -103935,6 +103935,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -103942,7 +103946,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "静岡県",
       "venue": "LIVE ROXY SHIZUOKA",
-      "description": "2027年2月5日、LIVE ROXY SHIZUOKAでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第96回にあたる。"
+      "description": "2027年2月5日、LIVE ROXY SHIZUOKAでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第96回にあたる。"
     },
     {
       "id": "v41-2027-aska-lockon-011",
@@ -103971,7 +103975,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-02-12",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）。2026年12月8日確認。開催前の公演予定。",
@@ -103979,6 +103983,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -103986,7 +103994,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "愛知県",
       "venue": "ゆめたろうプラザ響きホール",
-      "description": "2027年2月12日、ゆめたろうプラザ響きホールでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第97回にあたる。"
+      "description": "2027年2月12日、ゆめたろうプラザ響きホールでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第97回にあたる。"
     },
     {
       "id": "v41-2027-aska-lockon-012",
@@ -104015,7 +104023,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-02-13",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）／ドリンク代別途。2026年12月8日確認。開催前の公演予定。",
@@ -104023,6 +104031,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104030,7 +104042,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "岐阜県",
       "venue": "CLUB-G",
-      "description": "2027年2月13日、CLUB-GでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第98回にあたる。"
+      "description": "2027年2月13日、CLUB-GでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第98回にあたる。"
     },
     {
       "id": "v41-2027-aska-lockon-013",
@@ -104279,7 +104291,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-03-19",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）。2026年12月8日確認。開催前の公演予定。",
@@ -104287,6 +104299,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104294,7 +104310,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "岡山県",
       "venue": "能楽堂ホールtenjin9",
-      "description": "2027年3月19日、能楽堂ホールtenjin9でChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第99回にあたる。"
+      "description": "2027年3月19日、能楽堂ホールtenjin9でChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第99回にあたる。"
     },
     {
       "id": "aska-20270320-hy-sky-fes-2027",
@@ -104327,7 +104343,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-04-24",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "全席指定。2026年12月8日確認。開催前の公演予定。",
@@ -104335,6 +104351,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104342,14 +104362,14 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "愛知県",
       "venue": "東別院テラスホール",
-      "description": "2027年4月24日、東別院テラスホールでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第100回にあたる。"
+      "description": "2027年4月24日、東別院テラスホールでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第100回にあたる。"
     },
     {
       "id": "chage-2027-hosomichi-006",
       "date": "2027-05-03",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "全席指定。2026年12月8日確認。開催前の公演予定。",
@@ -104357,6 +104377,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104364,7 +104388,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "埼玉県",
       "venue": "八木橋百貨店 カトレアホール",
-      "description": "2027年5月3日、八木橋百貨店 カトレアホールでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第101回にあたる。"
+      "description": "2027年5月3日、八木橋百貨店 カトレアホールでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第101回にあたる。"
     },
     {
       "id": "v41-2027-aska-arena-001",
@@ -104527,7 +104551,7 @@ window.CA_EVENT_DATA = {
       "date": "2027-07-16",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）／ドリンク代別途。2026年12月8日確認。開催前の公演予定。",
@@ -104535,6 +104559,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104542,14 +104570,14 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "大阪府",
       "venue": "Music club JANUS",
-      "description": "2027年7月16日、Music club JANUSでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第102回にあたる。"
+      "description": "2027年7月16日、Music club JANUSでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第102回にあたる。"
     },
     {
       "id": "chage-2027-hosomichi-008",
       "date": "2027-07-17",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）／ドリンク代別途。2026年12月8日確認。開催前の公演予定。",
@@ -104557,6 +104585,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104564,14 +104596,14 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "京都府",
       "venue": "磔磔",
-      "description": "2027年7月17日、磔磔でChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第103回にあたる。"
+      "description": "2027年7月17日、磔磔でChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第103回にあたる。"
     },
     {
       "id": "chage-2027-hosomichi-009",
       "date": "2027-07-24",
       "artist": "Chage",
       "category": "live",
-      "title": "Chageのずっと細道",
+      "title": "Chageのずっと細道 ～ 1977 ～",
       "status": "scheduled",
       "verification": "primary",
       "note": "自由席（整理番号順入場）／ドリンク代別途。2026年12月8日確認。開催前の公演予定。",
@@ -104579,6 +104611,10 @@ window.CA_EVENT_DATA = {
         {
           "label": "Chage公式公演案内",
           "url": "https://chage.jp/information/live/detail-900.php"
+        },
+        {
+          "label": "Chage公式ファンクラブ：公演案内",
+          "url": "https://chage.jp/information/fanclub/detail-903.php"
         }
       ],
       "tourId": "chage-zutto-hosomichi",
@@ -104586,7 +104622,7 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "prefecture": "宮城県",
       "venue": "Rensa",
-      "description": "2027年7月24日、RensaでChage「Chageのずっと細道 2027」開催予定。\nこの企画の通算第104回にあたる。"
+      "description": "2027年7月24日、RensaでChage「Chageのずっと細道 ～ 1977 ～」開催予定。\nこの企画の通算第104回にあたる。"
     },
     {
       "id": "media-2026-20261212-aska-wbs-yuyu-music",
@@ -104680,6 +104716,47 @@ window.CA_EVENT_DATA = {
       "streamPlatform": "YouTube（SATAbuilder's）",
       "streamUrl": "https://youtu.be/QHmLsx29I1w",
       "description": "2026年12月12日、Chageがバッドボーイズ佐田のYouTubeチャンネル「SATAbuilder's」にゲスト出演した動画『芸能界で数少ないお友達と、逆快適ドライブする総長』が公開された。"
+    },
+    {
+      "id": "media-2027-20270105-chage-radiookinawa-kimama-weekly",
+      "date": "2027-01-05",
+      "artist": "Chage",
+      "category": "media",
+      "title": "ラジオ沖縄「気ままにウィークリー」コメント出演",
+      "status": "scheduled",
+      "verification": "primary",
+      "broadcastStation": "ラジオ沖縄",
+      "startTime": "14:20",
+      "endTime": "14:30",
+      "note": "Chageのコメント出演。番組は毎週月〜金曜日14:20〜14:30放送。",
+      "sources": [
+        {
+          "label": "Chage公式：ラジオ出演情報",
+          "url": "https://chage.jp/information/media/detail-897.php"
+        }
+      ],
+      "description": "2027年1月5日、ラジオ沖縄「気ままにウィークリー」にChageがコメント出演する予定（14:20〜14:30）。"
+    },
+    {
+      "id": "v41-2027-chage-namba-golden-night-show",
+      "date": "2027-03-21",
+      "artist": "Chage",
+      "category": "live",
+      "title": "Shishido Kavka Presents大阪なんば ザ・ゴールデンナイトショー",
+      "status": "scheduled",
+      "verification": "primary",
+      "country": "日本",
+      "prefecture": "大阪府",
+      "venue": "なんばHatch",
+      "startTime": "17:00",
+      "note": "開場16:00／開演17:00。出演：シシド・カフカ、Chage、大黒摩季、シークレットゲスト。全席指定9,000円（税込）。入場時、別途ドリンク代600円が必要。未就学児童入場不可。",
+      "sources": [
+        {
+          "label": "Chage公式：公演開催告知",
+          "url": "https://chage.jp/information/live/detail-904.php"
+        }
+      ],
+      "description": "2027年3月21日、なんばHatchで「Shishido Kavka Presents大阪なんば ザ・ゴールデンナイトショー」が開催される予定。Chageが出演する。"
     }
   ],
   "siteVersion": "2.9.30"
