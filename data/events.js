@@ -1,7 +1,7 @@
 window.CA_EVENT_DATA = {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-15",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -103129,7 +103129,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "水戸市民会館 グロービスホール",
@@ -103137,14 +103137,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 22,
       "startTime": "18:00",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:00。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催実績確認・2026年12月15日確認】ASKA公式ブログ「水戸公演」終了（2026年12月10日付）で公演終了を確認。開演18:00。／【開催予定時点の記録】【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:00。現時点では開催予定であり、開催済みを意味しない。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ「水戸公演」終了（2026年12月10日付）",
+          "url": "https://www.fellows.tokyo/blog/detail/1619/"
         }
       ],
-      "description": "2026年12月10日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、水戸市民会館 グロービスホールで開催される予定。\nこのツアーの第22公演にあたる。"
+      "description": "2026年12月10日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」が水戸市民会館 グロービスホールで開催された。\nこのツアーの第22公演にあたる。"
     },
     {
       "id": "v16-0023",
@@ -103152,7 +103156,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "會津風雅堂",
@@ -103160,14 +103164,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 23,
       "startTime": "18:00",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:00。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催実績確認・2026年12月15日確認】ASKA公式ブログ「会津若松公演」終了（2026年12月11日付）で公演終了を確認。開演18:00。／【開催予定時点の記録】【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:00。現時点では開催予定であり、開催済みを意味しない。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ「会津若松公演」終了（2026年12月11日付）",
+          "url": "https://www.fellows.tokyo/blog/detail/1621/"
         }
       ],
-      "description": "2026年12月11日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、會津風雅堂で開催される予定。\nこのツアーの第23公演にあたる。"
+      "description": "2026年12月11日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」が會津風雅堂で開催された。\nこのツアーの第23公演にあたる。"
     },
     {
       "id": "v16-0024",
@@ -103175,7 +103183,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "やまぎん県民ホール（山形県総合文化芸術館）",
@@ -103183,14 +103191,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 24,
       "startTime": "17:00",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演17:00。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催実績確認・2026年12月15日確認】ASKA公式ブログ「山形公演」終了（2026年12月13日付）で公演終了を確認。開演17:00。／【開催予定時点の記録】【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演17:00。現時点では開催予定であり、開催済みを意味しない。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ「山形公演」終了（2026年12月13日付）",
+          "url": "https://www.fellows.tokyo/blog/detail/1625/"
         }
       ],
-      "description": "2026年12月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、やまぎん県民ホール（山形県総合文化芸術館）で開催される予定。\nこのツアーの第24公演にあたる。"
+      "description": "2026年12月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」がやまぎん県民ホール（山形県総合文化芸術館）で開催された。\nこのツアーの第24公演にあたる。"
     },
     {
       "id": "media-2026-20261216-shinsengumi-part1-jidaigeki",
