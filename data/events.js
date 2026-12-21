@@ -1,7 +1,7 @@
 window.CA_EVENT_DATA = {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-21",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -103567,7 +103567,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月8日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、福井フェニックス・プラザ エルピス 大ホールで開催される予定。"
+      "description": "2027年1月8日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、福井フェニックス・プラザ エルピス 大ホールで開催される予定。",
+      "performanceNo": 30
     },
     {
       "id": "v41-2027-chage-billboard-osaka-1st",
@@ -103633,7 +103634,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月10日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、新潟県民会館 大ホールで開催される予定。"
+      "description": "2027年1月10日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、新潟県民会館 大ホールで開催される予定。",
+      "performanceNo": 31
     },
     {
       "id": "v41-2027-chage-billboard-tokyo-1st",
@@ -103699,7 +103701,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月11日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、高崎芸術劇場 大劇場で開催される予定。"
+      "description": "2027年1月11日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、高崎芸術劇場 大劇場で開催される予定。",
+      "performanceNo": 32
     },
     {
       "id": "v41-2027-aska-lockon-004",
@@ -103721,7 +103724,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月15日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、市川市文化会館 大ホールで開催される予定。"
+      "description": "2027年1月15日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、市川市文化会館 大ホールで開催される予定。",
+      "performanceNo": 33
     },
     {
       "id": "v41-2027-aska-lockon-005",
@@ -103743,7 +103747,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月16日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、YCC県民文化ホール 大ホール（山梨県立県民文化ホール）で開催される予定。"
+      "description": "2027年1月16日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、YCC県民文化ホール 大ホール（山梨県立県民文化ホール）で開催される予定。",
+      "performanceNo": 34
     },
     {
       "id": "v41-2027-aska-lockon-006",
@@ -103765,7 +103770,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月22日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、よこすか芸術劇場で開催される予定。"
+      "description": "2027年1月22日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、よこすか芸術劇場で開催される予定。",
+      "performanceNo": 35
     },
     {
       "id": "v41-2027-aska-lockon-007",
@@ -103787,7 +103793,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月24日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、アクトシティ浜松 大ホールで開催される予定。"
+      "description": "2027年1月24日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、アクトシティ浜松 大ホールで開催される予定。",
+      "performanceNo": 36
     },
     {
       "id": "v41-2027-aska-lockon-008",
@@ -103809,7 +103816,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月29日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、KDDI維新ホールで開催される予定。"
+      "description": "2027年1月29日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、KDDI維新ホールで開催される予定。",
+      "performanceNo": 37
     },
     {
       "id": "v41-2027-chage-hosomichi-001",
@@ -103875,7 +103883,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年1月30日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、広島文化学園HBGホールで開催される予定。"
+      "description": "2027年1月30日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、広島文化学園HBGホールで開催される予定。",
+      "performanceNo": 38
     },
     {
       "id": "v41-2027-chage-hosomichi-002",
@@ -103920,7 +103929,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月4日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、盛岡市民文化ホール 大ホールで開催される予定。"
+      "description": "2027年2月4日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、盛岡市民文化ホール 大ホールで開催される予定。",
+      "performanceNo": 39
     },
     {
       "id": "chage-2027-hosomichi-001",
@@ -103968,7 +103978,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月6日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、仙台サンプラザホールで開催される予定。"
+      "description": "2027年2月6日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、仙台サンプラザホールで開催される予定。",
+      "performanceNo": 40
     },
     {
       "id": "chage-2027-hosomichi-002",
@@ -104016,7 +104027,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月12日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、東京国際フォーラム ホールAで開催される予定。"
+      "description": "2027年2月12日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、東京国際フォーラム ホールAで開催される予定。",
+      "performanceNo": 41
     },
     {
       "id": "chage-2027-hosomichi-003",
@@ -104064,7 +104076,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、東京国際フォーラム ホールAで開催される予定。"
+      "description": "2027年2月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、東京国際フォーラム ホールAで開催される予定。",
+      "performanceNo": 42
     },
     {
       "id": "v41-2027-aska-lockon-014",
@@ -104086,7 +104099,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月20日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、那覇文化芸術劇場なはーと 大劇場で開催される予定。"
+      "description": "2027年2月20日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、那覇文化芸術劇場なはーと 大劇場で開催される予定。",
+      "performanceNo": 43
     },
     {
       "id": "v41-2027-aska-lockon-015",
@@ -104108,7 +104122,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月21日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、那覇文化芸術劇場なはーと 大劇場で開催される予定。"
+      "description": "2027年2月21日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、那覇文化芸術劇場なはーと 大劇場で開催される予定。",
+      "performanceNo": 44
     },
     {
       "id": "v41-2027-aska-lockon-016",
@@ -104130,7 +104145,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月25日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、ミズ ウェルビーホール（佐賀市文化会館）で開催される予定。"
+      "description": "2027年2月25日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、ミズ ウェルビーホール（佐賀市文化会館）で開催される予定。",
+      "performanceNo": 45
     },
     {
       "id": "v41-2027-aska-lockon-017",
@@ -104152,7 +104168,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月26日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、iichikoグランシアタで開催される予定。"
+      "description": "2027年2月26日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、iichikoグランシアタで開催される予定。",
+      "performanceNo": 46
     },
     {
       "id": "v41-2027-aska-lockon-018",
@@ -104174,7 +104191,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年2月28日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、宮崎市民文化ホールで開催される予定。"
+      "description": "2027年2月28日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、宮崎市民文化ホールで開催される予定。",
+      "performanceNo": 47
     },
     {
       "id": "v41-2027-aska-lockon-019",
@@ -104196,7 +104214,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年3月4日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、新来島高知重工ホール（高知県立県民文化ホール）オレンジホールで開催される予定。"
+      "description": "2027年3月4日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、新来島高知重工ホール（高知県立県民文化ホール）オレンジホールで開催される予定。",
+      "performanceNo": 48
     },
     {
       "id": "v41-2027-aska-lockon-020",
@@ -104218,7 +104237,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年3月6日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、ふくやま芸術文化ホール リーデンローズ 大ホールで開催される予定。"
+      "description": "2027年3月6日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、ふくやま芸術文化ホール リーデンローズ 大ホールで開催される予定。",
+      "performanceNo": 49
     },
     {
       "id": "v41-2027-aska-lockon-021",
@@ -104240,7 +104260,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年3月7日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、島根県芸術文化センター「グラントワ」大ホールで開催される予定。"
+      "description": "2027年3月7日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、島根県芸術文化センター「グラントワ」大ホールで開催される予定。",
+      "performanceNo": 50
     },
     {
       "id": "v41-2027-aska-lockon-022",
@@ -104262,7 +104283,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年3月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、札幌文化芸術劇場 hitaruで開催される予定。"
+      "description": "2027年3月13日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、札幌文化芸術劇場 hitaruで開催される予定。",
+      "performanceNo": 51
     },
     {
       "id": "v41-2027-aska-lockon-023",
@@ -104284,7 +104306,8 @@ window.CA_EVENT_DATA = {
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
         }
       ],
-      "description": "2027年3月14日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、札幌文化芸術劇場 hitaruで開催される予定。"
+      "description": "2027年3月14日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、札幌文化芸術劇場 hitaruで開催される予定。",
+      "performanceNo": 52
     },
     {
       "id": "chage-2027-hosomichi-004",
@@ -104414,7 +104437,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年5月22日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。開場16:30／開演17:30。",
-      "startTime": "17:30"
+      "startTime": "17:30",
+      "performanceNo": 53
     },
     {
       "id": "v41-2027-aska-arena-002",
@@ -104440,7 +104464,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年5月23日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、有明アリーナで開催される予定。開場15:30／開演16:30。",
-      "startTime": "16:30"
+      "startTime": "16:30",
+      "performanceNo": 54
     },
     {
       "id": "v41-2027-aska-arena-003",
@@ -104466,7 +104491,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年6月5日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。開場16:00／開演17:30。",
-      "startTime": "17:30"
+      "startTime": "17:30",
+      "performanceNo": 55
     },
     {
       "id": "v41-2027-aska-arena-004",
@@ -104492,7 +104518,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年6月6日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、IGアリーナで開催される予定。開場15:00／開演16:30。",
-      "startTime": "16:30"
+      "startTime": "16:30",
+      "performanceNo": 56
     },
     {
       "id": "v41-2027-aska-arena-005",
@@ -104518,7 +104545,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年6月19日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。開場16:30／開演17:30。",
-      "startTime": "17:30"
+      "startTime": "17:30",
+      "performanceNo": 57
     },
     {
       "id": "v41-2027-aska-arena-006",
@@ -104544,7 +104572,8 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年6月20日、ASKAの「ASKA CONCERT TOUR 2027 “Lock-on” PLUS in ARENA」は、大阪城ホールで開催される予定。開場15:30／開演16:30。",
-      "startTime": "16:30"
+      "startTime": "16:30",
+      "performanceNo": 58
     },
     {
       "id": "chage-2027-hosomichi-007",
