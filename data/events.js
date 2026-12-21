@@ -104798,6 +104798,30 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年3月21日、なんばHatchで「Shishido Kavka Presents大阪なんば ザ・ゴールデンナイトショー」が開催される予定。Chageが出演する。"
+    },
+    {
+      "id": "media-20261216-chage-satabuilders-youtube-part2",
+      "date": "2026-12-16",
+      "artist": "Chage",
+      "category": "media",
+      "title": "YouTube「SATAbuilder's」『【Chage先輩】地元の話と名曲秘話と時々〇〇』ゲスト出演（後編）",
+      "status": "recorded",
+      "verification": "primary",
+      "note": "YouTube動画の公開日を記録。前編（2026年12月12日公開）に続く後編。動画タイトル・URLはユーザー提供情報に基づく。Chage公式スタッフXでも後編出演を告知。",
+      "sources": [
+        {
+          "label": "YouTube動画｜SATAbuilder's（後編）",
+          "url": "https://youtu.be/a7-HSI5dwPM"
+        },
+        {
+          "label": "Chage公式スタッフX｜YouTube出演告知（後編）",
+          "url": "https://x.com/Chage_jp_staff/status/2133210157895270905"
+        }
+      ],
+      "streamPlatform": "YouTube（SATAbuilder's）",
+      "streamUrl": "https://youtu.be/a7-HSI5dwPM",
+      "streamPart": "後編",
+      "description": "2026年12月16日、Chageがバッドボーイズ佐田のYouTube番組「SATAbuilder's」にゲスト出演した動画『【Chage先輩】地元の話と名曲秘話と時々〇〇』が公開された。12月12日公開の前編に続く後編。"
     }
   ],
   "siteVersion": "2.9.30"
