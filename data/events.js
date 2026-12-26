@@ -104838,6 +104838,145 @@ window.CA_EVENT_DATA = {
       "streamUrl": "https://youtu.be/a7-HSI5dwPM",
       "streamPart": "後編",
       "description": "2026年12月16日、Chageがバッドボーイズ佐田のYouTube番組「SATAbuilder's」にゲスト出演した動画『【Chage先輩】地元の話と名曲秘話と時々〇〇』が公開された。12月12日公開の前編に続く後編。"
+    },
+    {
+      "id": "media-20261230-aska-fmniigata-jins-radio-show-comment",
+      "date": "2026-12-30",
+      "artist": "ASKA",
+      "category": "media",
+      "title": "FM-NIIGATA「JIN’S RADIO SHOW」コメントO.A",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "ASKA公式サイトの2026年12月24日付MEDIA告知に基づく。放送日時は2026年12月30日（水）19:00〜20:55。コメント出演。",
+      "sources": [
+        {
+          "label": "ASKA公式サイト｜FM-NIIGATA「JIN’S RADIO SHOW」コメントO.A告知",
+          "url": "https://www.fellows.tokyo/news/detail/826"
+        }
+      ],
+      "broadcastStation": "FM-NIIGATA",
+      "broadcastProgram": "JIN’S RADIO SHOW",
+      "description": "2026年12月30日（水）19:00〜20:55、FM-NIIGATA「JIN’S RADIO SHOW」にてASKAのコメントがオンエアされる予定。"
+    },
+    {
+      "id": "chage-2027-go-around-001",
+      "date": "2027-10-08",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "CLUB CITTA’",
+      "prefecture": "神奈川県",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年10月8日、ChageLiveTour2027 Go AroundがCLUB CITTA’（神奈川県）で開催される予定。"
+    },
+    {
+      "id": "chage-2027-go-around-002",
+      "date": "2027-10-11",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "なんばHatch",
+      "prefecture": "大阪府",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年10月11日、ChageLiveTour2027 Go AroundがなんばHatch（大阪府）で開催される予定。"
+    },
+    {
+      "id": "chage-2027-go-around-003",
+      "date": "2027-10-23",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年10月23日、ChageLiveTour2027 Go AroundがZepp Fukuoka（福岡県）で開催される予定。"
+    },
+    {
+      "id": "chage-2027-go-around-004",
+      "date": "2027-10-31",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "仙台PIT",
+      "prefecture": "宮城県",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年10月31日、ChageLiveTour2027 Go Aroundが仙台PIT（宮城県）で開催される予定。"
+    },
+    {
+      "id": "chage-2027-go-around-005",
+      "date": "2027-11-09",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年11月9日、ChageLiveTour2027 Go AroundがZepp Nagoya（愛知県）で開催される予定。"
+    },
+    {
+      "id": "chage-2027-go-around-006",
+      "date": "2027-11-16",
+      "artist": "Chage",
+      "category": "live",
+      "title": "ChageLiveTour2027 Go Around",
+      "venue": "Zepp DiverCity (TOKYO)",
+      "prefecture": "東京都",
+      "country": "日本",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "Chage公式サイトで発表された2027年秋のバンドライブ公演。開催予定の記録。開場・開演時刻等は公式発表で確認でき次第追記。",
+      "sources": [
+        {
+          "label": "Chage公式サイト｜ChageLiveTour2027 Go Around 公演日・会場",
+          "url": "https://chage.jp/information/live/detail-908.php"
+        }
+      ],
+      "description": "2027年11月16日、ChageLiveTour2027 Go AroundがZepp DiverCity (TOKYO)（東京都）で開催される予定。"
     }
   ],
   "siteVersion": "2.9.30"
