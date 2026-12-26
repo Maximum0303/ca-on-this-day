@@ -1,7 +1,7 @@
 window.CA_EVENT_DATA = {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -103385,7 +103385,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "ベネックス長崎ブリックホール",
@@ -103393,14 +103393,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 27,
       "startTime": "18:30",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:30。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催確認・2026年12月26日】ASKA公式ブログ「長崎公演終了」（2026年12月23日公演の終了報告）により開催を確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ｜長崎公演終了",
+          "url": "https://www.fellows.tokyo/blog/detail/1640/"
         }
       ],
-      "description": "2026年12月23日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、ベネックス長崎ブリックホールで開催される予定。\nこのツアーの第27公演にあたる。"
+      "description": "2026年12月23日、ASKA CONCERT TOUR 2026-2027 “Lock-on” 長崎公演がベネックス長崎ブリックホールで開催された。"
     },
     {
       "id": "v16-0028",
@@ -103408,7 +103412,7 @@ window.CA_EVENT_DATA = {
       "artist": "ASKA",
       "category": "live",
       "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "aska-lock-on-2026-2027",
       "venue": "福岡サンパレス ホテル＆ホール",
@@ -103416,14 +103420,18 @@ window.CA_EVENT_DATA = {
       "country": "日本",
       "performanceNo": 28,
       "startTime": "18:30",
-      "note": "【開催予定・2026年11月17日時点】 【2025〜2026年記録点検】公式発表の2026年日程。開演18:30。現時点では開催予定であり、開催済みを意味しない。",
+      "note": "【開催確認・2026年12月26日】ASKA公式ブログ「福岡公演終了」（2026年12月25日公演の終了報告）により開催を確認。",
       "sources": [
         {
           "label": "ASKA公式：Lock-on特設サイト",
           "url": "https://www.fellows.tokyo/feature/lock_on_2026"
+        },
+        {
+          "label": "ASKA公式ブログ｜福岡公演終了",
+          "url": "https://www.fellows.tokyo/blog/detail/1642/"
         }
       ],
-      "description": "2026年12月25日、ASKAの「ASKA CONCERT TOUR 2026-2027 “Lock-on”」は、福岡サンパレス ホテル＆ホールで開催される予定。\nこのツアーの第28公演にあたる。"
+      "description": "2026年12月25日、ASKA CONCERT TOUR 2026-2027 “Lock-on” 福岡公演が福岡サンパレス ホテル＆ホールで開催された。"
     },
     {
       "id": "v16-0071",
@@ -103431,14 +103439,14 @@ window.CA_EVENT_DATA = {
       "artist": "Chage",
       "category": "live",
       "title": "Chage Billboard Live 68 to 69",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "chage-billboard-68-69-2026",
       "venue": "ビルボードライブ横浜",
       "prefecture": "神奈川県",
       "country": "日本",
       "startTime": "17:00",
-      "note": "【開催予定・2026年11月17日時点】 1st Stage 【2025〜2026年記録点検】2026年11月17日現在の開催予定。1st開演17:00。2027年の大阪・東京はこの版に含めない。",
+      "note": "【開催確認・2026年12月26日】Chage公式スタッフXが「30回目のビルボードライブ横浜公演、終了」と報告。12月25日の横浜公演（1st・2nd Stage）の終了報告として確認。",
       "sources": [
         {
           "label": "公式・主催者発表",
@@ -103447,9 +103455,13 @@ window.CA_EVENT_DATA = {
         {
           "label": "Billboard Live公式：横浜公演",
           "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745"
+        },
+        {
+          "label": "Chage公式スタッフX｜ビルボードライブ横浜公演終了報告",
+          "url": "https://x.com/Chage_jp_staff/status/2136489850128007558"
         }
       ],
-      "description": "2026年12月25日、Chageの「Chage Billboard Live 68 to 69」は、ビルボードライブ横浜で開催される予定。"
+      "description": "2026年12月25日、Chage Billboard Live 68 to 69のビルボードライブ横浜公演（1st Stage）が開催された。Chage公式スタッフが当日の公演終了を報告。"
     },
     {
       "id": "v16-0072",
@@ -103457,14 +103469,14 @@ window.CA_EVENT_DATA = {
       "artist": "Chage",
       "category": "live",
       "title": "Chage Billboard Live 68 to 69",
-      "status": "scheduled",
+      "status": "recorded",
       "verification": "primary",
       "tourId": "chage-billboard-68-69-2026",
       "venue": "ビルボードライブ横浜",
       "prefecture": "神奈川県",
       "country": "日本",
       "startTime": "20:00",
-      "note": "【開催予定・2026年11月17日時点】 2nd Stage 【2025〜2026年記録点検】2026年11月17日現在の開催予定。2nd開演20:00。2027年の大阪・東京はこの版に含めない。",
+      "note": "【開催確認・2026年12月26日】Chage公式スタッフXが「30回目のビルボードライブ横浜公演、終了」と報告。12月25日の横浜公演（1st・2nd Stage）の終了報告として確認。",
       "sources": [
         {
           "label": "公式・主催者発表",
@@ -103473,9 +103485,13 @@ window.CA_EVENT_DATA = {
         {
           "label": "Billboard Live公式：横浜公演",
           "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21745"
+        },
+        {
+          "label": "Chage公式スタッフX｜ビルボードライブ横浜公演終了報告",
+          "url": "https://x.com/Chage_jp_staff/status/2136489850128007558"
         }
       ],
-      "description": "2026年12月25日、Chageの「Chage Billboard Live 68 to 69」は、ビルボードライブ横浜で開催される予定。"
+      "description": "2026年12月25日、Chage Billboard Live 68 to 69のビルボードライブ横浜公演（2nd Stage）が開催された。Chage公式スタッフが当日の公演終了を報告。"
     },
     {
       "id": "v16-0029",
