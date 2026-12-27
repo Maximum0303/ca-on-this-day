@@ -1,7 +1,7 @@
 window.CA_EVENT_DATA = {
   "schemaVersion": 1,
   "notice": "掲載内容は変更される可能性があります。最新情報は公式をご確認ください。開催予定の記録は、実施を確認した場合に開催済みへ更新します。",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "events": [
     {
       "id": "milestone-1978-popcon15-formation-yearonly",
@@ -104977,6 +104977,25 @@ window.CA_EVENT_DATA = {
         }
       ],
       "description": "2027年11月16日、ChageLiveTour2027 Go AroundがZepp DiverCity (TOKYO)（東京都）で開催される予定。"
+    },
+    {
+      "id": "media-20270102-chage-rkb-dokoko2027",
+      "date": "2027-01-02",
+      "artist": "Chage",
+      "category": "media",
+      "title": "RKB毎日放送「あんたがたどこ高？2027～福岡県人で集まって高校時代を語ろうSP」出演",
+      "status": "scheduled",
+      "verification": "primary",
+      "note": "RKB毎日放送の番組公式ページで確認。2027年1月2日（土・祝）午後2時放送。出演者欄にChage（福岡第一高校）と記載。",
+      "sources": [
+        {
+          "label": "RKB毎日放送｜あんたがたどこ高？2027 番組公式ページ",
+          "url": "https://rkb.jp/tv/dokokou2027/"
+        }
+      ],
+      "broadcastStation": "RKB毎日放送",
+      "broadcastProgram": "あんたがたどこ高？2027～福岡県人で集まって高校時代を語ろうSP",
+      "description": "2027年1月2日（土・祝）午後2時、RKB毎日放送「あんたがたどこ高？2027～福岡県人で集まって高校時代を語ろうSP」にChageが出演する予定。出演者欄には「Chage（福岡第一高校）」と記載。"
     }
   ],
   "siteVersion": "2.9.30"
